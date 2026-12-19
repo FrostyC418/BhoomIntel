@@ -1,0 +1,51 @@
+[
+  {
+    "name": "Thankamani bus stand",
+    "reference": "C7-4799/2023",
+    "initial": "2024-09-11",
+    "published": "2025-04-28",
+    "initialIssue": "2916",
+    "issue": "1617",
+    "area": 0.0528,
+    "noticeUrl": "https://cdn.s3waas.gov.in/s3757b505cfd34c64c85ca5b5690ee5293/uploads/2024/09/2024091929.pdf",
+    "declarationUrl": "https://cdn.s3waas.gov.in/s3757b505cfd34c64c85ca5b5690ee5293/uploads/2025/04/2025043025.pdf",
+    "extension": null,
+    "days": 229
+  },
+  {
+    "name": "Ramakkalmedu \u00b7 Nirmalacity 220 kV substation",
+    "reference": "C7-5040/2023",
+    "initial": "2024-09-11",
+    "published": "2025-09-22",
+    "initialIssue": "2918",
+    "issue": "3381",
+    "area": 1.5466,
+    "noticeUrl": "https://cdn.s3waas.gov.in/s3757b505cfd34c64c85ca5b5690ee5293/uploads/2024/09/2024091858.pdf",
+    "declarationUrl": "https://cdn.s3waas.gov.in/s3757b505cfd34c64c85ca5b5690ee5293/uploads/2025/10/17612099607055.pdf",
+    "extension": {
+      "reference": "C7-5040/2023/DCIDK",
+      "expiry": "2025-09-10",
+      "months": 6,
+      "url": "https://cdn.s3waas.gov.in/s3757b505cfd34c64c85ca5b5690ee5293/uploads/2025/09/17576520999406.pdf"
+    },
+    "days": 376
+  },
+  {
+    "name": "Pappootty Hall\u2013Vengalloor Riverview Road",
+    "reference": "C7-5258/2023",
+    "initial": "2024-12-10",
+    "published": "2026-11-09",
+    "initialIssue": "3942",
+    "issue": "3018",
+    "area": 0.0118,
+    "noticeUrl": "https://cdn.s3waas.gov.in/s3757b505cfd34c64c85ca5b5690ee5293/uploads/2024/12/2024122427.pdf",
+    "declarationUrl": "https://cdn.s3waas.gov.in/s3757b505cfd34c64c85ca5b5690ee5293/uploads/2026/11/17950873928502.pdf",
+    "extension": {
+      "reference": "C7-5258/2023/DCIDK",
+      "expiry": "2025-12-09",
+      "months": 12,
+      "url": "https://cdn.s3waas.gov.in/s3757b505cfd34c64c85ca5b5690ee5293/uploads/2026/02/17713908143470.pdf"
+    },
+    "days": 699
+  }
+]

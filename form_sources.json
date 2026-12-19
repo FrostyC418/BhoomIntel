@@ -1,0 +1,87 @@
+[
+  {
+    "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2026/11/17948133529960.pdf",
+    "sha256": "023c71eb7840cbb126f9805e73878dfdd2b0fc5862e785a3bbba5ac883ee5690",
+    "stage": "Declaration"
+  },
+  {
+    "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2025/08/17544595207264.pdf",
+    "sha256": "44418074395abcd1c125bce1a456997da3bd57f60696f33e1adea7c8d7f9f9db",
+    "stage": "Declaration"
+  },
+  {
+    "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2025/07/17522329681482.pdf",
+    "sha256": "6b8c647a11225e4e3db7883dbdfb623b338666a2cc62ae067bf7221c2f19acb3",
+    "stage": "Declaration"
+  },
+  {
+    "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2025/05/2025051313.pdf",
+    "sha256": "1b0c6a58e868cd31cd74680d747d10a37a1308c3cf3d6987c5b67e75c16f1fce",
+    "stage": "Declaration"
+  },
+  {
+    "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2025/04/2025040191.pdf",
+    "sha256": "c1e6d664786b9336df321bb730c832da3504a14789039342f80b193623debb33",
+    "stage": "Declaration"
+  },
+  {
+    "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2025/01/2025010328.pdf",
+    "sha256": "3a9dceb2bba1dcb95d3fc9b0f11dc2471283ff16694b90611ac05fb7a2a167bc",
+    "stage": "Declaration"
+  },
+  {
+    "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2024/10/2024100918.pdf",
+    "sha256": "3e30b8adf43e959460f531e9bc6430acc93cea3f2add26a37b6ca39eda947737",
+    "stage": "Declaration"
+  },
+  {
+    "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2023/04/2023041328-1.pdf",
+    "sha256": "60352817c863a391666c9d309e5379b6f14afc26ca2baa551091353e828c1b11",
+    "stage": "Declaration"
+  },
+  {
+    "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2022/12/2022120153.pdf",
+    "sha256": "2635232cdf76dc2ba41f5c76bdfc35ea5d1b2515c46b34c5b90c4151828e19af",
+    "stage": "Declaration"
+  },
+  {
+    "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2022/11/2022111527.pdf",
+    "sha256": "05624488dbda5c11e135718a230d727dcc8e114247abacf416af6eea85b1eb28",
+    "stage": "Declaration"
+  },
+  {
+    "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2024/01/2024011852.pdf",
+    "sha256": "e15814be76ae08b91fb0a008484cbeab123a7b36554c06c897402b0d7d4a3ed9",
+    "stage": "Preliminary notice"
+  },
+  {
+    "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2023/12/2023120582.pdf",
+    "sha256": "b1389735baa8a7e876bc544c23eaa6cfa3a883b47453ac055b0604fbf9e13fb5",
+    "stage": "Preliminary notice"
+  },
+  {
+    "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2023/11/2023112890.pdf",
+    "sha256": "a0318a317d307e243da23c8b0d7a2ee69f39e5b0639340e675443c73f0a4e309",
+    "stage": "Preliminary notice"
+  },
+  {
+    "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2023/03/2023030781.pdf",
+    "sha256": "3b3c5cf1034a937c157d54a03dc8d5834dd11a96170b86dca244b20c45ef00ea",
+    "stage": "Preliminary notice"
+  },
+  {
+    "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2022/08/2022082032.pdf",
+    "sha256": "fb7bb8ca3a09770b58c4cd27dc0b74737a72d9a59dc444aedcb819a6cb6d476b",
+    "stage": "Preliminary notice"
+  },
+  {
+    "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2022/04/2022040457.pdf",
+    "sha256": "f843270aec740fc1b7a776afa1bd31fda271b20fac0d26b33b7cb5005e9ca136",
+    "stage": "Preliminary notice"
+  },
+  {
+    "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2021/02/2021022677.pdf",
+    "sha256": "75adef04fcb187431619fda6af129afc0f6b11da951c234e036a985b24d5ba90",
+    "stage": "Preliminary notice"
+  }
+]

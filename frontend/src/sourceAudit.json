@@ -1,0 +1,205 @@
+{
+  "districts": [
+    {
+      "name": "Alappuzha",
+      "count": 652,
+      "first": "2022-03-08",
+      "last": "2026-12-18"
+    },
+    {
+      "name": "Kozhikode",
+      "count": 285,
+      "first": "2018-05-24",
+      "last": "2026-11-10"
+    }
+  ],
+  "documents": 937,
+  "indexed": 69,
+  "uniqueHashes": 67,
+  "unclear": 5,
+  "leads": [
+    {
+      "district": "Kozhikode",
+      "reference": "DCKKD/10620/2022",
+      "documents": [
+        {
+          "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2025/09/17587976123359.pdf",
+          "page": 1,
+          "title": "CHETHUKADAV- MEDICAL COLLEGE- 19(1) EXTENSION",
+          "date": "2025-09-23"
+        },
+        {
+          "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2026/02/17714821868118.pdf",
+          "page": 3,
+          "title": "L A CHETHUKADAV- MEDICAL COLLEGE 19(1) EXTENSION",
+          "date": "2026-02-11"
+        }
+      ]
+    }
+  ],
+  "categories": {
+    "Award": 4,
+    "Declaration": 44,
+    "Expert review": 84,
+    "Extension": 69,
+    "Impact study": 112,
+    "Other notice": 507,
+    "Preliminary notice": 70,
+    "Rehabilitation": 47
+  },
+  "kerala": 26,
+  "highway": 1212,
+  "timelines": [
+    {
+      "id": 1,
+      "name": "Basai Darapur",
+      "award": "2005-04-07",
+      "possession": "2005-05-16",
+      "days": 39,
+      "page": 4,
+      "serial": 7,
+      "annexPage": 1,
+      "notification": "2004-04-01",
+      "declaration": "2004-11-10",
+      "outstanding": "Nil",
+      "transfer": "2011-08-05",
+      "partial": false,
+      "deadline": null
+    },
+    {
+      "id": 2,
+      "name": "Tikri Kalan",
+      "award": "2008-05-01",
+      "possession": "2010-09-27",
+      "days": 879,
+      "page": 4,
+      "serial": 9,
+      "annexPage": 2,
+      "notification": "2006-06-15",
+      "declaration": "2007-06-14",
+      "outstanding": "67-01",
+      "transfer": "2011-10-21",
+      "partial": true,
+      "deadline": null
+    },
+    {
+      "id": 4,
+      "name": "Nasirpur",
+      "award": "2008-06-30",
+      "possession": "2009-04-13",
+      "days": 287,
+      "page": 4,
+      "serial": 15,
+      "annexPage": 3,
+      "notification": "2006-05-02",
+      "declaration": "2007-02-05",
+      "outstanding": "4-08",
+      "transfer": null,
+      "partial": true,
+      "deadline": null
+    },
+    {
+      "id": 6,
+      "name": "Pooth Khurd",
+      "award": "2012-09-05",
+      "possession": "2012-10-04",
+      "days": 29,
+      "page": 4,
+      "serial": 2,
+      "annexPage": 1,
+      "notification": "2009-09-09",
+      "declaration": "2010-09-08",
+      "outstanding": "29-09",
+      "transfer": "2015-09-22",
+      "partial": true,
+      "deadline": null
+    },
+    {
+      "id": 7,
+      "name": "Singhola",
+      "award": "2008-05-15",
+      "possession": "2012-09-18",
+      "days": 1587,
+      "page": 4,
+      "serial": 3,
+      "annexPage": 1,
+      "notification": "2006-05-15",
+      "declaration": "2007-05-14",
+      "outstanding": "Nil",
+      "transfer": "2012-09-18",
+      "partial": false,
+      "deadline": null
+    },
+    {
+      "id": 8,
+      "name": "Mehrauli",
+      "award": "2013-12-27",
+      "possession": "2013-12-30",
+      "days": 3,
+      "page": 4,
+      "serial": 4,
+      "annexPage": 1,
+      "notification": "2011-07-21",
+      "declaration": "2012-07-19",
+      "outstanding": "0-10",
+      "transfer": null,
+      "partial": true,
+      "deadline": null
+    },
+    {
+      "id": 10,
+      "name": "Khhichripur",
+      "award": "2009-06-11",
+      "possession": "2012-09-14",
+      "days": 1191,
+      "page": 4,
+      "serial": 11,
+      "annexPage": 2,
+      "notification": "2006-11-22",
+      "declaration": "2007-06-12",
+      "outstanding": "Nil",
+      "transfer": null,
+      "partial": false,
+      "deadline": null
+    },
+    {
+      "id": 11,
+      "name": "Okhla",
+      "award": "2003-06-25",
+      "possession": "2007-06-14",
+      "days": 1450,
+      "page": 4,
+      "serial": 13,
+      "annexPage": 2,
+      "notification": "2000-07-13",
+      "declaration": "2001-06-27",
+      "outstanding": "Nil",
+      "transfer": "2007-06-18",
+      "partial": false,
+      "deadline": null
+    },
+    {
+      "id": 18,
+      "name": "Madanpur Dabas",
+      "award": "2005-07-12",
+      "possession": "2006-11-30",
+      "days": 506,
+      "page": 5,
+      "serial": 18,
+      "annexPage": 3,
+      "notification": "2003-03-21",
+      "declaration": "2004-03-18",
+      "outstanding": "131-01",
+      "transfer": null,
+      "partial": true,
+      "deadline": null
+    }
+  ],
+  "inputs": {
+    "nhai.json": "322c28c63373cd99b0f3744cf2ba2d1460f704db9f5c4a25a01b7e03398af6f6",
+    "evidence.json": "a02eec74d7cc03fb0bf3c87cc5362eed12dc7b98b7a002edcb828615f04a6d5c",
+    "order_index.json": "0ba2089f3f9fef2cbdb129ae43ca383c335148286ba53fb4f044c6a8983c52c6",
+    "Alappuzha.json": "41119af1a1ec0aed268b13680f3dc857c9b6738660cd3d57ac67e2e9ba1fbe37",
+    "Kozhikode.json": "a3748113e82a60da804378503d845ded5b383d35781d93d8cc9f16ecdd32a72c"
+  }
+}

@@ -1,0 +1,561 @@
+{
+  "languages": [
+    "mal",
+    "eng"
+  ],
+  "items": [
+    {
+      "title": "Land Acquisition \u2013 Development of Pappootty Hall-Vengalloor Riverview Road \u2013 Section 19(1) Declaration \u2013 Regarding the publication of the Gazette notification",
+      "district": "Idukki",
+      "url": "https://cdn.s3waas.gov.in/s3757b505cfd34c64c85ca5b5690ee5293/uploads/2026/11/17950873928502.pdf",
+      "sha256": "3e5a6b2effc237259962e0b5b0bc1113f46638fd68facfe0adc4139e24e1dc87",
+      "page": 1,
+      "dates": [
+        "2024-12-03",
+        "2024-12-10"
+      ],
+      "references": [
+        "C7-5258/2023/DCDK",
+        "DCIDK/5258/2026-C7"
+      ],
+      "confidence": 73
+    },
+    {
+      "title": "Land Acquisition \u2013 Development of Pappootty Hall-Vengalloor Riverview Road \u2013 Section 19(1) Declaration \u2013 Regarding the publication of the Gazette notification",
+      "district": "Idukki",
+      "url": "https://cdn.s3waas.gov.in/s3757b505cfd34c64c85ca5b5690ee5293/uploads/2026/11/17950873928502.pdf",
+      "sha256": "3e5a6b2effc237259962e0b5b0bc1113f46638fd68facfe0adc4139e24e1dc87",
+      "page": 2,
+      "dates": [
+        "2024-03-26",
+        "2024-12-03",
+        "2026-10-30"
+      ],
+      "references": [
+        "C7-5256/2023/DCIDK",
+        "DCIDK/5258/2023-C7"
+      ],
+      "confidence": 83
+    },
+    {
+      "title": "Thankamani Bus Stand Development \u2013 The Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013 \u2013 19(1) Declararion \u2013 reg.",
+      "district": "Idukki",
+      "url": "https://cdn.s3waas.gov.in/s3757b505cfd34c64c85ca5b5690ee5293/uploads/2025/04/2025043025.pdf",
+      "sha256": "124ad858ad4ac02b670ab45b8ecf2240b69cae195897b4742c1a4db52da2f97e",
+      "page": 1,
+      "dates": [
+        "2024-09-05"
+      ],
+      "references": [
+        "C7-4799/2023",
+        "DCIDK/4799/2023-C7"
+      ],
+      "confidence": 76
+    },
+    {
+      "title": "Thankamani Bus Stand Development \u2013 The Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013 \u2013 19(1) Declararion \u2013 reg.",
+      "district": "Idukki",
+      "url": "https://cdn.s3waas.gov.in/s3757b505cfd34c64c85ca5b5690ee5293/uploads/2025/04/2025043025.pdf",
+      "sha256": "124ad858ad4ac02b670ab45b8ecf2240b69cae195897b4742c1a4db52da2f97e",
+      "page": 2,
+      "dates": [
+        "2024-02-12",
+        "2024-09-05",
+        "2024-09-11"
+      ],
+      "references": [],
+      "confidence": 88
+    },
+    {
+      "title": "Pappootty Hall Vengalloor River View Road Development \u2013 Thodupuzha Taluk, Thodupuzha Village \u2013 11(1) Preliminary notification",
+      "district": "Idukki",
+      "url": "https://cdn.s3waas.gov.in/s3757b505cfd34c64c85ca5b5690ee5293/uploads/2024/12/2024122427.pdf",
+      "sha256": "e461d539ab22fc8d3f62e6a0f0e019cf82d9d57a240e8dedad20087f994a66a1",
+      "page": 1,
+      "dates": [
+        "2015-12-04"
+      ],
+      "references": [
+        "C7-5258/2023/DCIDK"
+      ],
+      "confidence": 77
+    },
+    {
+      "title": "Pappootty Hall Vengalloor River View Road Development \u2013 Thodupuzha Taluk, Thodupuzha Village \u2013 11(1) Preliminary notification",
+      "district": "Idukki",
+      "url": "https://cdn.s3waas.gov.in/s3757b505cfd34c64c85ca5b5690ee5293/uploads/2024/12/2024122427.pdf",
+      "sha256": "e461d539ab22fc8d3f62e6a0f0e019cf82d9d57a240e8dedad20087f994a66a1",
+      "page": 2,
+      "dates": [
+        "2015-02-04"
+      ],
+      "references": [],
+      "confidence": 89
+    },
+    {
+      "title": "Construction of KC Bridge & Approach Road \u2013 Preliminary Notification \u2013 DC Proceedings.",
+      "district": "Alappuzha",
+      "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2023/11/2023110964.pdf",
+      "sha256": "128b3d18af068a8dff340fdc615a79dd4140042cb28ffedd32a7575593a92466",
+      "page": 1,
+      "dates": [
+        "2023-08-18",
+        "2023-11-07"
+      ],
+      "references": [
+        "DCALP/2510/2022-G3"
+      ],
+      "confidence": 83
+    },
+    {
+      "title": "Construction of KC Bridge & Approach Road \u2013 Preliminary Notification \u2013 DC Proceedings.",
+      "district": "Alappuzha",
+      "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2023/11/2023110964.pdf",
+      "sha256": "128b3d18af068a8dff340fdc615a79dd4140042cb28ffedd32a7575593a92466",
+      "page": 2,
+      "dates": [],
+      "references": [
+        "DCALP/2510/2022-G3"
+      ],
+      "confidence": 85
+    },
+    {
+      "title": "Kuttanad Taluk \u2013 Construction of Chalechira Bridge & Approach Road \u2013 Objection on preliminary notification \u2013 DC Proceedings.",
+      "district": "Alappuzha",
+      "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2024/01/2024010920.pdf",
+      "sha256": "10e28e70b7b2ad2d11e56f4083614d83ec14bcd816dcbc9dea40180bff5bca42",
+      "page": 1,
+      "dates": [
+        "2023-09-21",
+        "2023-12-02",
+        "2024-01-08"
+      ],
+      "references": [
+        "DCALP/11751/2022-G3"
+      ],
+      "confidence": 82
+    },
+    {
+      "title": "Land Acquisition \u2013 Kainakary church road & Approach road construction \u2013 Objection to the preliminary notification.",
+      "district": "Alappuzha",
+      "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2025/05/2025050912.pdf",
+      "sha256": "c75ce9760b173c1f62b038ff89bb023096a925485710f20d99e2faa21c6f1ee1",
+      "page": 1,
+      "dates": [],
+      "references": [
+        "DCALP/9697/2021-G3"
+      ],
+      "confidence": 83
+    },
+    {
+      "title": "Land Acquisition \u2013 Kainakary church road & Approach road construction \u2013 Objection to the preliminary notification.",
+      "district": "Alappuzha",
+      "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2025/05/2025050912.pdf",
+      "sha256": "c75ce9760b173c1f62b038ff89bb023096a925485710f20d99e2faa21c6f1ee1",
+      "page": 2,
+      "dates": [],
+      "references": [
+        "DCALP/9697/2021-G3"
+      ],
+      "confidence": 83
+    },
+    {
+      "title": "Land Acquisition \u2013 Jeemangalam bridge & Approach road construction \u2013 Objection to the preliminary notification.",
+      "district": "Alappuzha",
+      "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2025/05/2025050949.pdf",
+      "sha256": "96b85ddb313d4c4310a040b4f9da06de4d1d22f543eebf8de845de252fdda82b",
+      "page": 1,
+      "dates": [
+        "2023-11-30"
+      ],
+      "references": [
+        "DCALP/6608/2022-G3"
+      ],
+      "confidence": 83
+    },
+    {
+      "title": "Land Acquisition \u2013 Jeemangalam bridge & Approach road construction \u2013 Objection to the preliminary notification.",
+      "district": "Alappuzha",
+      "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2025/05/2025050949.pdf",
+      "sha256": "96b85ddb313d4c4310a040b4f9da06de4d1d22f543eebf8de845de252fdda82b",
+      "page": 2,
+      "dates": [],
+      "references": [
+        "DCALP/6608/2022-G3"
+      ],
+      "confidence": 82
+    },
+    {
+      "title": "Land acquisition \u2013 Kuttanad Taluk construction of the Mankombu flyover \u2013 objection to the preliminary notification.",
+      "district": "Alappuzha",
+      "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2025/05/2025051262.pdf",
+      "sha256": "0ef8cc2ba6c67e1aadf7ee7296d851b81e82f25c589ee355e2f1c2ceeed874d1",
+      "page": 1,
+      "dates": [
+        "2024-08-08"
+      ],
+      "references": [
+        "DCALP/12114/2023-G3"
+      ],
+      "confidence": 82
+    },
+    {
+      "title": "Land acquisition \u2013 Kuttanad Taluk construction of the Mankombu flyover \u2013 objection to the preliminary notification.",
+      "district": "Alappuzha",
+      "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2025/05/2025051262.pdf",
+      "sha256": "0ef8cc2ba6c67e1aadf7ee7296d851b81e82f25c589ee355e2f1c2ceeed874d1",
+      "page": 2,
+      "dates": [],
+      "references": [
+        "DCALP/12114/2023-G3"
+      ],
+      "confidence": 88
+    },
+    {
+      "title": "Land Acquisition \u2013 Construction of Kallottu Thara Bridge and approach road in Kuttanad Taluk \u2013 Objections to the preliminary notification \u2013 Final decision \u2013 Issuance of appropriate Government order \u2013 Proceedings of the District Collector.",
+      "district": "Alappuzha",
+      "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2026/07/17835875735357.pdf",
+      "sha256": "68de6ac88c43cc5ab72d59da1ec04f71f5dcf386a7cc558e4e84ac40a806e44f",
+      "page": 1,
+      "dates": [
+        "2025-12-27",
+        "2026-06-05"
+      ],
+      "references": [
+        "DCALP/2512/2022/G3"
+      ],
+      "confidence": 83
+    },
+    {
+      "title": "Land Acquisition \u2013 Construction of Kallottu Thara Bridge and approach road in Kuttanad Taluk \u2013 Objections to the preliminary notification \u2013 Final decision \u2013 Issuance of appropriate Government order \u2013 Proceedings of the District Collector.",
+      "district": "Alappuzha",
+      "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2026/07/17835875735357.pdf",
+      "sha256": "68de6ac88c43cc5ab72d59da1ec04f71f5dcf386a7cc558e4e84ac40a806e44f",
+      "page": 2,
+      "dates": [],
+      "references": [],
+      "confidence": 81
+    },
+    {
+      "title": "LA \u2013 Tuneri ITI \u2013 11(1) Notification",
+      "district": "Kozhikode",
+      "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2018/12/2018120527.pdf",
+      "sha256": "dac4d4cb98e887cb371f9785af1438a345514b500de75214f634c1ce6e914ad6",
+      "page": 1,
+      "dates": [
+        "2015-12-04"
+      ],
+      "references": [],
+      "confidence": 75
+    },
+    {
+      "title": "LA \u2013 Tuneri ITI \u2013 11(1) Notification",
+      "district": "Kozhikode",
+      "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2018/12/2018120527.pdf",
+      "sha256": "dac4d4cb98e887cb371f9785af1438a345514b500de75214f634c1ce6e914ad6",
+      "page": 2,
+      "dates": [],
+      "references": [],
+      "confidence": 57
+    },
+    {
+      "title": "LA- CWRDM-Panathuthazham -Bell mouth-11(1)Notification",
+      "district": "Kozhikode",
+      "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2019/01/2019011855.pdf",
+      "sha256": "289a65c476cfae0bb5d98a1810eb2dc38f06ae27443b613b164f2ab989acc891",
+      "page": 1,
+      "dates": [],
+      "references": [],
+      "confidence": 44
+    },
+    {
+      "title": "LA- CWRDM-Panathuthazham -Bell mouth-11(1)Notification",
+      "district": "Kozhikode",
+      "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2019/01/2019011855.pdf",
+      "sha256": "289a65c476cfae0bb5d98a1810eb2dc38f06ae27443b613b164f2ab989acc891",
+      "page": 2,
+      "dates": [],
+      "references": [],
+      "confidence": 40
+    },
+    {
+      "title": "11(1) Notification \u2013 Widening of Francis road junction \u2013 Manakave road",
+      "district": "Kozhikode",
+      "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2019/02/2019020680.pdf",
+      "sha256": "2b799085ecc57ad43f6942deaa9f4105e237a55c8f1e074e93699ec10108a8b4",
+      "page": 1,
+      "dates": [],
+      "references": [],
+      "confidence": 67
+    },
+    {
+      "title": "11(1) Notification \u2013 Widening of Francis road junction \u2013 Manakave road",
+      "district": "Kozhikode",
+      "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2019/02/2019020680.pdf",
+      "sha256": "2b799085ecc57ad43f6942deaa9f4105e237a55c8f1e074e93699ec10108a8b4",
+      "page": 2,
+      "dates": [],
+      "references": [],
+      "confidence": 59
+    },
+    {
+      "title": "LA \u2013 11(1) notification \u2013 Moorad ROB",
+      "district": "Kozhikode",
+      "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2019/09/2019091631.pdf",
+      "sha256": "3d01e54b745ffa405f2b2c3dd3988850ff2a4ae4e48e87f95c7c518c75d83269",
+      "page": 1,
+      "dates": [
+        "2015-12-04"
+      ],
+      "references": [],
+      "confidence": 82
+    },
+    {
+      "title": "LA \u2013 11(1) notification \u2013 Moorad ROB",
+      "district": "Kozhikode",
+      "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2019/09/2019091631.pdf",
+      "sha256": "3d01e54b745ffa405f2b2c3dd3988850ff2a4ae4e48e87f95c7c518c75d83269",
+      "page": 2,
+      "dates": [],
+      "references": [],
+      "confidence": 75
+    },
+    {
+      "title": "LA CHERUKULAM \u2013 AMSAKATCHERI ROAD 11(1) NOTIFICATION",
+      "district": "Kozhikode",
+      "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2020/11/2020112551.pdf",
+      "sha256": "21bc8667726c54c464f4a79c32ec23e06123db6e46c7018ec8abf88faeef7d05",
+      "page": 1,
+      "dates": [
+        "2012-09-03"
+      ],
+      "references": [],
+      "confidence": 77
+    },
+    {
+      "title": "LA CHERUKULAM \u2013 AMSAKATCHERI ROAD 11(1) NOTIFICATION",
+      "district": "Kozhikode",
+      "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2020/11/2020112551.pdf",
+      "sha256": "21bc8667726c54c464f4a79c32ec23e06123db6e46c7018ec8abf88faeef7d05",
+      "page": 2,
+      "dates": [
+        "2015-12-04"
+      ],
+      "references": [],
+      "confidence": 85
+    },
+    {
+      "title": "Kuttiady bypass \u2013 11(1) Notification",
+      "district": "Kozhikode",
+      "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2023/03/2023031515.pdf",
+      "sha256": "afd1209b262dc37b2f293338fea14557770f12e941b85c12c14443ba6f4d01c0",
+      "page": 1,
+      "dates": [
+        "2012-05-05",
+        "2015-12-04",
+        "2023-01-12"
+      ],
+      "references": [],
+      "confidence": 78
+    },
+    {
+      "title": "Kuttiady bypass \u2013 11(1) Notification",
+      "district": "Kozhikode",
+      "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2023/03/2023031515.pdf",
+      "sha256": "afd1209b262dc37b2f293338fea14557770f12e941b85c12c14443ba6f4d01c0",
+      "page": 2,
+      "dates": [
+        "2065-12-04"
+      ],
+      "references": [],
+      "confidence": 88
+    },
+    {
+      "title": "Construction of Madathilkkadav Bridge \u2013 19 (1) Order extending the period of notification",
+      "district": "Alappuzha",
+      "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2023/07/20230725100-1.pdf",
+      "sha256": "df12757bbf3cc675973acad2153a2318d1b1352d334d13c31ce936c12bc0db5e",
+      "page": 1,
+      "dates": [
+        "2023-07-15",
+        "2023-07-21",
+        "2023-07-24"
+      ],
+      "references": [],
+      "confidence": 77
+    },
+    {
+      "title": "Construction of Madathilkkadav Bridge \u2013 19 (1) Order extending the period of notification",
+      "district": "Alappuzha",
+      "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2023/07/20230725100-1.pdf",
+      "sha256": "df12757bbf3cc675973acad2153a2318d1b1352d334d13c31ce936c12bc0db5e",
+      "page": 2,
+      "dates": [],
+      "references": [],
+      "confidence": 71
+    },
+    {
+      "title": "Construction of Madathilkkadav Bridge \u2013 19 (1) Order extending the period of notification",
+      "district": "Alappuzha",
+      "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2023/07/20230725100-1.pdf",
+      "sha256": "df12757bbf3cc675973acad2153a2318d1b1352d334d13c31ce936c12bc0db5e",
+      "page": 3,
+      "dates": [
+        "2023-07-14"
+      ],
+      "references": [
+        "G2/1209/2020"
+      ],
+      "confidence": 90
+    },
+    {
+      "title": "For extending the width of the road in Valil colony, Mavelikkara Thekkekkara",
+      "district": "Alappuzha",
+      "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2022/03/2022031638.pdf",
+      "sha256": "1fdafb9d02bbe4d0ae0f484741362f4563b7d143e85c8a9b129cd336546b02af",
+      "page": 1,
+      "dates": [],
+      "references": [],
+      "confidence": 67
+    },
+    {
+      "title": "For extending the width of the road in Valil colony, Mavelikkara Thekkekkara",
+      "district": "Alappuzha",
+      "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2022/03/2022031638.pdf",
+      "sha256": "1fdafb9d02bbe4d0ae0f484741362f4563b7d143e85c8a9b129cd336546b02af",
+      "page": 2,
+      "dates": [],
+      "references": [],
+      "confidence": 77
+    },
+    {
+      "title": "For extending the width of the road in Valil colony, Mavelikkara Thekkekkara",
+      "district": "Alappuzha",
+      "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2022/03/2022031638.pdf",
+      "sha256": "1fdafb9d02bbe4d0ae0f484741362f4563b7d143e85c8a9b129cd336546b02af",
+      "page": 3,
+      "dates": [],
+      "references": [],
+      "confidence": 78
+    },
+    {
+      "title": "L.A MAVOOR- NIT- KODUVALLY ROAD- 19(1) EXTENSION",
+      "district": "Kozhikode",
+      "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2026/09/17889333593590.pdf",
+      "sha256": "6b40dc349b827e93a70af8a206b22153ef4971b29a6bc7df7a75c34abe31cd3e",
+      "page": 1,
+      "dates": [
+        "2025-09-23",
+        "2026-08-15",
+        "2026-08-19"
+      ],
+      "references": [
+        "DCKKD/8275/2022-B4"
+      ],
+      "confidence": 84
+    },
+    {
+      "title": "L.A MAVOOR- NIT- KODUVALLY ROAD- 19(1) EXTENSION",
+      "district": "Kozhikode",
+      "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2026/09/17889333593590.pdf",
+      "sha256": "6b40dc349b827e93a70af8a206b22153ef4971b29a6bc7df7a75c34abe31cd3e",
+      "page": 2,
+      "dates": [
+        "2026-08-15"
+      ],
+      "references": [],
+      "confidence": 87
+    },
+    {
+      "title": "L.A MAVOOR- NIT- KODUVALLY ROAD- 19(1) EXTENSION",
+      "district": "Kozhikode",
+      "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2026/09/17889333593590.pdf",
+      "sha256": "6b40dc349b827e93a70af8a206b22153ef4971b29a6bc7df7a75c34abe31cd3e",
+      "page": 3,
+      "dates": [],
+      "references": [
+        "DCKKD/8275/2022-B4"
+      ],
+      "confidence": 85
+    },
+    {
+      "title": "L A MANANCHIRA- VELLIMADUKUNNU ROAD- 19(1) EXTENSION",
+      "district": "Kozhikode",
+      "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2026/07/17836745942323.pdf",
+      "sha256": "478dd8305f5ce58f92456eb4fdc0fb5850c651fe98fc38d989588cbed011dd91",
+      "page": 1,
+      "dates": [
+        "2026-06-03",
+        "2026-06-09",
+        "2026-06-16",
+        "2026-07-10"
+      ],
+      "references": [
+        "DCKKD/9899/2020-B4",
+        "REV-B2/64/2021-REV"
+      ],
+      "confidence": 80
+    },
+    {
+      "title": "L A MANANCHIRA- VELLIMADUKUNNU ROAD- 19(1) EXTENSION",
+      "district": "Kozhikode",
+      "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2026/07/17836745942323.pdf",
+      "sha256": "478dd8305f5ce58f92456eb4fdc0fb5850c651fe98fc38d989588cbed011dd91",
+      "page": 2,
+      "dates": [],
+      "references": [
+        "REV-B2/64/2021-REV"
+      ],
+      "confidence": 91
+    },
+    {
+      "title": "L A CHETHUKADAV- MEDICAL COLLEGE 19(1) EXTENSION",
+      "district": "Kozhikode",
+      "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2026/02/17714821868118.pdf",
+      "sha256": "4ae1bdc39111815928b08619d473bf1c77e3a7bd5aaff805e8888f835b1a53e6",
+      "page": 1,
+      "dates": [
+        "2025-08-25",
+        "2026-01-29",
+        "2026-02-07",
+        "2026-02-11",
+        "2026-02-15",
+        "2027-02-15"
+      ],
+      "references": [
+        "DCKKD/10620/2022-B4"
+      ],
+      "confidence": 85
+    },
+    {
+      "title": "L A CHETHUKADAV- MEDICAL COLLEGE 19(1) EXTENSION",
+      "district": "Kozhikode",
+      "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2026/02/17714821868118.pdf",
+      "sha256": "4ae1bdc39111815928b08619d473bf1c77e3a7bd5aaff805e8888f835b1a53e6",
+      "page": 2,
+      "dates": [
+        "2026-01-29",
+        "2026-02-07",
+        "2026-02-11"
+      ],
+      "references": [
+        "DCKKD/10620/2022-B4"
+      ],
+      "confidence": 87
+    },
+    {
+      "title": "L A CHETHUKADAV- MEDICAL COLLEGE 19(1) EXTENSION",
+      "district": "Kozhikode",
+      "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2026/02/17714821868118.pdf",
+      "sha256": "4ae1bdc39111815928b08619d473bf1c77e3a7bd5aaff805e8888f835b1a53e6",
+      "page": 3,
+      "dates": [
+        "2026-02-11"
+      ],
+      "references": [
+        "DCKKD/10620/2022/B4"
+      ],
+      "confidence": 85
+    }
+  ]
+}

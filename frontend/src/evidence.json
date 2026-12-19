@@ -1,0 +1,552 @@
+{
+  "kerala": [
+    {
+      "id": 1,
+      "name": "Chengala to Neeleshwaram",
+      "nh": "66",
+      "status": "On-going",
+      "total": 167.71,
+      "available": 125.76,
+      "required": 41.94,
+      "stages": [
+        "0.00",
+        "0.00",
+        "0.00",
+        "0.00"
+      ],
+      "deposit": 525.29,
+      "check": false,
+      "page": 13
+    },
+    {
+      "id": 2,
+      "name": "Neeleshwaram to Thaliparambha",
+      "nh": "66",
+      "status": "On-going",
+      "total": 181.57,
+      "available": 75.71,
+      "required": 105.85,
+      "stages": [
+        "0.00",
+        "0.00",
+        "0.00",
+        "0.00"
+      ],
+      "deposit": 1363.75,
+      "check": false,
+      "page": 13
+    },
+    {
+      "id": 3,
+      "name": "Thaliparambha to Muzhapilangad",
+      "nh": "66",
+      "status": "On-going",
+      "total": 135.95,
+      "available": 23.56,
+      "required": 112.39,
+      "stages": [
+        "0.03",
+        "0.00",
+        "0.00",
+        "0.00"
+      ],
+      "deposit": 1137.2,
+      "check": false,
+      "page": 14
+    },
+    {
+      "id": 4,
+      "name": "Azhiyur to Vengalam",
+      "nh": "66",
+      "status": "On-going",
+      "total": 183.6,
+      "available": 108.7,
+      "required": 108.81,
+      "stages": [
+        "0.00",
+        "0.00",
+        "0.00",
+        "0.00"
+      ],
+      "deposit": 1645.54,
+      "check": true,
+      "page": 14
+    },
+    {
+      "id": 7,
+      "name": "Kappririkkad-Thalikulam",
+      "nh": "66",
+      "status": "On-going",
+      "total": 169.74,
+      "available": 60.37,
+      "required": 109.37,
+      "stages": [
+        "0.00",
+        "0.00",
+        "0.00",
+        "0.00"
+      ],
+      "deposit": 2592.85,
+      "check": false,
+      "page": 14
+    },
+    {
+      "id": 8,
+      "name": "Thalikulam-Kodungallur",
+      "nh": "66",
+      "status": "On-going",
+      "total": 144.64,
+      "available": 48.58,
+      "required": 96.06,
+      "stages": [
+        "0.00",
+        "0.00",
+        "0.00",
+        "0.00"
+      ],
+      "deposit": 2504.08,
+      "check": false,
+      "page": 14
+    },
+    {
+      "id": 9,
+      "name": "Kodungallur-Edappally",
+      "nh": "66",
+      "status": "On-going",
+      "total": 112.53,
+      "available": 112.53,
+      "required": 0.0,
+      "stages": [
+        "0.00",
+        "0.00",
+        "0.00",
+        "0.00"
+      ],
+      "deposit": 1472.35,
+      "check": false,
+      "page": 14
+    },
+    {
+      "id": 10,
+      "name": "Aroor-Thuravoor",
+      "nh": "66",
+      "status": "On-going",
+      "total": 170.55,
+      "available": 170.55,
+      "required": 0.0,
+      "stages": [
+        "0.00",
+        "0.00",
+        "0.00",
+        "0.00"
+      ],
+      "deposit": 1374.34,
+      "check": false,
+      "page": 14
+    },
+    {
+      "id": 11,
+      "name": "Thuravoor-Paravoor",
+      "nh": "66",
+      "status": "On-going",
+      "total": 1.41,
+      "available": 1.24,
+      "required": 0.18,
+      "stages": [
+        "0.58",
+        "0.58",
+        "0.01",
+        "0.64"
+      ],
+      "deposit": 52.98,
+      "check": false,
+      "page": 14
+    },
+    {
+      "id": 12,
+      "name": "Kochi \u2013 Munnar",
+      "nh": "85",
+      "status": "On-going",
+      "total": 4.8,
+      "available": 4.65,
+      "required": 0.14,
+      "stages": [
+        "4.88",
+        "0.37",
+        "0.55",
+        "0.39"
+      ],
+      "deposit": 19.15,
+      "check": false,
+      "page": 14
+    },
+    {
+      "id": 13,
+      "name": "Muvattupuzha -Kothamangalam Bypass",
+      "nh": "Bypass",
+      "status": "Proposed",
+      "total": null,
+      "available": null,
+      "required": null,
+      "stages": [
+        "NA",
+        "NA",
+        "NA",
+        "NA"
+      ],
+      "deposit": null,
+      "check": false,
+      "page": 14
+    },
+    {
+      "id": 14,
+      "name": "Willingdon Island to Kundanoor",
+      "nh": "966B",
+      "status": "Proposed",
+      "total": null,
+      "available": null,
+      "required": null,
+      "stages": [
+        "NA",
+        "NA",
+        "NA",
+        "NA"
+      ],
+      "deposit": null,
+      "check": false,
+      "page": 15
+    },
+    {
+      "id": 15,
+      "name": "Paravoor-Kottukulanagara",
+      "nh": "66",
+      "status": "On-going",
+      "total": 168.75,
+      "available": 112.92,
+      "required": 55.83,
+      "stages": [
+        "55.83",
+        "55.83",
+        "55.73",
+        "55.50"
+      ],
+      "deposit": 1756.55,
+      "check": false,
+      "page": 15
+    },
+    {
+      "id": 16,
+      "name": "Kottukulangara -Kollam Bypass",
+      "nh": "66",
+      "status": "On-going",
+      "total": 141.75,
+      "available": 100.43,
+      "required": 41.32,
+      "stages": [
+        "41.32",
+        "41.32",
+        "41.20",
+        "41.11"
+      ],
+      "deposit": 1599.3,
+      "check": false,
+      "page": 15
+    },
+    {
+      "id": 17,
+      "name": "Arayankavu -Edamon",
+      "nh": "744",
+      "status": "Proposed",
+      "total": 60.8,
+      "available": 2.0,
+      "required": 58.8,
+      "stages": [
+        "Nil",
+        "Nil",
+        "Nil",
+        "Nil"
+      ],
+      "deposit": null,
+      "check": false,
+      "page": 15
+    },
+    {
+      "id": 18,
+      "name": "Edamon -Kadambattukonam",
+      "nh": "744",
+      "status": "Proposed",
+      "total": 180.58,
+      "available": 0.0,
+      "required": 180.58,
+      "stages": [
+        "116.93",
+        "102.01",
+        "Nil",
+        "Nil"
+      ],
+      "deposit": null,
+      "check": false,
+      "page": 15
+    },
+    {
+      "id": 19,
+      "name": "Punalur Bypass",
+      "nh": "Bypass",
+      "status": "Proposed",
+      "total": 36.99,
+      "available": 0.0,
+      "required": 36.99,
+      "stages": [
+        "Nil",
+        "Nil",
+        "Nil",
+        "Nil"
+      ],
+      "deposit": null,
+      "check": false,
+      "page": 15
+    },
+    {
+      "id": 20,
+      "name": "Kollam Bypass to Kadambattukonam",
+      "nh": "66",
+      "status": "On-going",
+      "total": 24.02,
+      "available": 0.0,
+      "required": 24.02,
+      "stages": [
+        "24.02",
+        "24.02",
+        "24.02",
+        "24.02"
+      ],
+      "deposit": 1068.52,
+      "check": false,
+      "page": 15
+    },
+    {
+      "id": 21,
+      "name": "Kadambattukonam to Kazhakuttam",
+      "nh": "66",
+      "status": "On-going",
+      "total": 71.22,
+      "available": 71.22,
+      "required": 71.22,
+      "stages": [
+        "71.22",
+        "71.22",
+        "71.22",
+        "71.22"
+      ],
+      "deposit": 1546.29,
+      "check": true,
+      "page": 15
+    },
+    {
+      "id": 22,
+      "name": "Vizhinjam-Navaikulam Outer Ring Road",
+      "nh": "866",
+      "status": "Proposed",
+      "total": 315.28,
+      "available": 0.0,
+      "required": 315.28,
+      "stages": [
+        "315.28",
+        "100.86",
+        "0.00",
+        "0.00"
+      ],
+      "deposit": 0.0,
+      "check": false,
+      "page": 15
+    },
+    {
+      "id": 23,
+      "name": "Kozhikode -Palakkad",
+      "nh": "966",
+      "status": "Proposed",
+      "total": 571.01,
+      "available": 0.0,
+      "required": 571.01,
+      "stages": [
+        "571.007Ha",
+        "549.352Ha",
+        "542.105Ha",
+        "503.535Ha"
+      ],
+      "deposit": 4226.5,
+      "check": false,
+      "page": 16
+    },
+    {
+      "id": 24,
+      "name": "Angamaly -Kundanoor",
+      "nh": "544",
+      "status": "Proposed",
+      "total": null,
+      "available": null,
+      "required": null,
+      "stages": [
+        "NA",
+        "NA",
+        "NA",
+        "NA"
+      ],
+      "deposit": null,
+      "check": false,
+      "page": 16
+    },
+    {
+      "id": 25,
+      "name": "Kodungallur-Angamaly",
+      "nh": "544",
+      "status": "Proposed",
+      "total": null,
+      "available": null,
+      "required": null,
+      "stages": [
+        "NA",
+        "NA",
+        "NA",
+        "NA"
+      ],
+      "deposit": null,
+      "check": false,
+      "page": 16
+    },
+    {
+      "id": 26,
+      "name": "Connectivity of Kannur Airport from NH-66",
+      "nh": "-",
+      "status": "Proposed",
+      "total": null,
+      "available": null,
+      "required": null,
+      "stages": [
+        "NA",
+        "NA",
+        "NA",
+        "NA"
+      ],
+      "deposit": null,
+      "check": false,
+      "page": 16
+    },
+    {
+      "id": 27,
+      "name": "connectivity from Ramanattukara to Calicut International Airport",
+      "nh": "-",
+      "status": "Proposed",
+      "total": null,
+      "available": null,
+      "required": null,
+      "stages": [
+        "NA",
+        "NA",
+        "NA",
+        "NA"
+      ],
+      "deposit": null,
+      "check": false,
+      "page": 16
+    },
+    {
+      "id": 28,
+      "name": "Fort Vypin to Matysyafed Tourist Office",
+      "nh": "-",
+      "status": "Proposed",
+      "total": null,
+      "available": null,
+      "required": null,
+      "stages": [
+        "NA",
+        "NA",
+        "NA",
+        "NA"
+      ],
+      "deposit": null,
+      "check": false,
+      "page": 16
+    }
+  ],
+  "delhi": [
+    {
+      "id": 1,
+      "name": "Basai Darapur",
+      "award": "2005-04-07",
+      "possession": "2005-05-16",
+      "days": 39,
+      "page": 4
+    },
+    {
+      "id": 2,
+      "name": "Tikri Kalan",
+      "award": "2008-05-01",
+      "possession": "2010-09-27",
+      "days": 879,
+      "page": 4
+    },
+    {
+      "id": 4,
+      "name": "Nasirpur",
+      "award": "2008-06-30",
+      "possession": "2009-04-13",
+      "days": 287,
+      "page": 4
+    },
+    {
+      "id": 6,
+      "name": "Pooth Khurd",
+      "award": "2012-09-05",
+      "possession": "2012-10-04",
+      "days": 29,
+      "page": 4
+    },
+    {
+      "id": 7,
+      "name": "Singhola",
+      "award": "2008-05-15",
+      "possession": "2012-09-18",
+      "days": 1587,
+      "page": 4
+    },
+    {
+      "id": 8,
+      "name": "Mehrauli",
+      "award": "2013-12-27",
+      "possession": "2013-12-30",
+      "days": 3,
+      "page": 4
+    },
+    {
+      "id": 10,
+      "name": "Khhichripur",
+      "award": "2009-06-11",
+      "possession": "2012-09-14",
+      "days": 1191,
+      "page": 4
+    },
+    {
+      "id": 11,
+      "name": "Okhla",
+      "award": "2003-06-25",
+      "possession": "2007-06-14",
+      "days": 1450,
+      "page": 4
+    },
+    {
+      "id": 18,
+      "name": "Madanpur Dabas",
+      "award": "2005-07-12",
+      "possession": "2006-11-30",
+      "days": 506,
+      "page": 5
+    }
+  ],
+  "keralaUrl": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AS279_0Gemvd.pdf?source=lsapps",
+  "delhiUrl": "https://cag.gov.in/uploads/download_audit_report/2016/Annexure_Union_Report_31_2016_Land_Management_in_DDA_PA.pdf",
+  "hashes": {
+    "kerala.pdf": "0f40a7029798eaf7cc186b1c989e72a3c154b5248cb1b9c4a22d258a81e753ea",
+    "dda.pdf": "f8e8f88ff0bba7227be57ea6eb55aa85bc64eba2c0e946c342c2749e40309c2a"
+  }
+}

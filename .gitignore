@@ -1,0 +1,36 @@
+*.sqlite3*
+.pdf-tools/
+__pycache__/
+.env
+.venv/
+
+.retired-demo/
+.notices/
+
+.operators.json
+.operators.tmp
+
+# Local environment and generated output (including future subprojects)
+.env.*
+!.env.example
+.venv*/
+*.py[cod]
+.pytest_cache/
+.coverage
+node_modules/
+dist/
+dist-ssr/
+build/
+*.log
+
+# Downloaded source reports (see README) and scratch review screenshots
+/dda.pdf
+/kerala.pdf
+/nhai.pdf
+/nhidcl.pdf
+/check.png
+/dda4.png
+/dda5.png
+/kerala11.png
+/nh-check.png
+/source-check.png

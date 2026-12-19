@@ -1,0 +1,136 @@
+﻿#root:has(.register){overflow:auto}
+#root>.register {background:#f3f6f8;min-height:100%;color:#142d45;font:14px/1.5 "Segoe UI",sans-serif;width:100%}
+.register nav,.register .heading,.register .sub,.register .tools,.register .pager,.register nav b,.register a,.register button,.register label{display:flex;align-items:center;gap:10px}
+.register nav,.register .heading,.register .sub{justify-content:space-between}
+.register nav{background:#102b43;color:white;padding:15px max(4%,calc(50% - 690px))}
+.register nav b{font-size:20px;letter-spacing:-.5px}
+.register nav b svg{color:#ffc16d}
+.register nav a{color:white}
+.register .shell{width:92%;max-width:1380px;margin:auto;padding:26px 0}
+.register small{font-size:11px;font-weight:700;letter-spacing:1px;color:#087568}
+.register h1{font-size:clamp(24px,3vw,34px);font-weight:700;letter-spacing:-1px;margin-bottom:3px}
+.register a,.register button{color:#11665f;font-size:13px;font-weight:600;cursor:pointer}
+.register a:hover{text-decoration:underline}
+.register button:disabled{cursor:default;opacity:.4}
+.register .primary{background:#09695f;color:white;padding:11px 17px;border-radius:8px}
+.register .metrics,.register .listing,.register article,.register .empty{border:1px solid #d7e1e6;background:white;border-radius:12px;box-shadow:0 3px 8px #193e5805}
+.register .metrics{display:grid;grid-template-columns:repeat(4,1fr);margin:22px 0}
+.register .metrics div{padding:17px 6%;font-size:12px;color:#506577;border-right:1px solid #e1e9ed}
+.register .metrics div:last-child{border:none}
+.register strong{display:block;font-size:clamp(17px,1.85vw,26px);color:#142d45;letter-spacing:-.5px;margin:3px 0}
+.register .tools{flex-wrap:wrap}
+.register .tools label,.register select,.register .pager button{background:white;border:1px solid #cedae1;border-radius:7px;padding:9px 12px}
+.register .tools label{flex:1;min-width:245px}
+.register .tools input{width:100%;min-width:0}
+.register select{max-width:20%;height:41px}
+.register .sub{font-size:12px;color:#526577;margin:13px 0 18px;flex-wrap:wrap}
+.register input{accent-color:#09695f}
+.register .workspace{display:grid;grid-template-columns:1.4fr 1fr;gap:20px;align-items:start}
+.register .listing{overflow:hidden}
+.register .pager{padding:10px 18px;font-size:13px}
+.register .pager b{margin-right:auto}
+.register .scroll{height:clamp(480px,65vh,900px);overflow:auto}
+.register .scroll button{width:100%;padding:16px 18px;border-top:1px solid #e1e9ed;text-align:left;justify-content:space-between;color:#142d45;gap:18px}
+.register .scroll button:hover{background:#f5f9fa}
+.register .scroll button[aria-pressed=true]{background:#e5f5f1;box-shadow:inset 4px 0 #087568}
+.register .scroll b{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-weight:600;margin-top:5px}
+.register .scroll small{letter-spacing:.2px}
+.register .scroll span+span{white-space:nowrap;text-align:right}
+.register em{display:block;font-style:normal;font-weight:400;font-size:12px;color:#54687a;margin-top:4px}
+.register article,.register .empty{padding:22px;overflow-wrap:anywhere}
+.register article .sub{margin-top:0}
+.register h2{font-weight:650;font-size:18px;line-height:1.4}
+.register p{color:#526577;margin:7px 0;font-size:13px}
+.register dl{margin:16px 0}
+.register dl div{border-top:1px solid #e1e9ed;padding:8px 0;display:grid;grid-template-columns:40% 60%;font-size:13px}
+.register dt{color:#526577}
+.register dd{text-align:right;font-weight:600}
+.register .interval{background:#edf5fa;padding:13px;font-weight:650;border-radius:8px;margin-bottom:16px}
+.register .interval p{font-weight:400;margin-bottom:0}
+@media(max-width:820px){
+ .register .workspace{display:block}
+ .register article{margin-top:14px}
+ .register .metrics{grid-template-columns:1fr 1fr}
+ .register .metrics div{border-bottom:1px solid #e1e9ed}
+ .register .tools label{flex-basis:100%}
+ .register select{max-width:47%;flex:auto;min-width:0;font-size:13px}
+ .register .heading{align-items:start;flex-wrap:wrap}
+ .register .scroll{height:320px}
+ .register .scroll button{padding:12px;gap:6px}
+ .register nav a{font-size:11px}
+ .register nav b{font-size:17px}
+}
+@media print{
+ html,body,#root:has(.register){height:auto;overflow:visible}
+ .register nav,.register .shell>:not(.workspace),.register .listing,.register article button{display:none}
+ .register .workspace{display:block}
+ .register article{border:0}
+}
+.register .scroll { position:relative; }
+.register .back-results { display:none; }
+.register .review-note { padding:9px 12px; background:#fff4da; color:#844300; font-size:13px; border-radius:6px; }
+.register article:focus { outline:none; }
+.register .scroll button:focus-visible { outline-offset:-4px; }
+@media screen and (max-width:820px) {
+  .register .back-results { display:flex; margin-bottom:16px; }
+  .register article { scroll-margin-top:8px; }
+}
+.register .heading p {font-size:15px;margin:0;color:#415a70}
+.register .heading {flex-wrap:wrap}
+.register .heading a {width:fit-content}
+.register .finder {margin-top:20px}
+.register .tools label,.register .tools select,.register .more {height:45px;border-radius:8px}
+.register .tools label:focus-within {outline:2px solid #117568}
+.register .tools input {outline:none;font-size:15px}
+.register .more {background:white;padding:0 14px;border:1px solid #cedae1}
+.register .more[aria-expanded=true],.register .examples button:hover {background:#d7eee8}
+.register .examples,.register .extra:not([hidden]),.register .guide summary,.register .dates {display:flex;align-items:center;flex-wrap:wrap;gap:9px}
+.register .examples,.register .extra,.register .guide {font-size:13px;color:#445f72}
+.register .examples {margin-top:10px}
+.register .examples button {padding:4px 11px;border-radius:20px;background:#e1eeef}
+.register .extra {padding:14px;background:#e7eff2;margin-top:10px;border-radius:8px;justify-content:space-between}
+.register .extra label {flex-wrap:wrap;max-width:100%}
+.register .extra select {max-width:100%;min-width:0}
+.register .extra input {width:16px;height:16px}
+.register .metrics {margin:16px 0 10px}
+.register .metrics div {padding:12px 6%;font-size:13px}
+.register .guide {margin:0 0 16px}
+.register .guide summary {cursor:pointer;width:fit-content;color:#09695f;font-weight:600}
+.register .guide summary:after {content:'+'}
+.register .guide[open] summary:after {content:'-'}
+.register .guide p {max-width:90ch;font-size:14px}
+.register .pager select {max-width:50%;height:36px;padding:4px 8px;font-size:13px}
+.register .pager {flex-wrap:wrap}
+.register .scroll b,.register .name,.register dl div {font-size:14px}
+.register .name {color:#314c61;line-height:1.6}
+.register .scroll small {font-size:12px}
+.register .scroll i {color:#86520a;background:#fff0cd;margin-left:6px;padding:2px 6px;font-style:normal;border-radius:4px}
+.register .scroll button {font-size:14px}
+.register article h2 {font-size:21px;letter-spacing:-.4px}
+.register .dates {justify-content:space-between;font-weight:400;font-size:12px;color:#435b70}
+.register .dates b {display:block;color:#142d45;font-size:14px}
+.register .interval p {border-top:1px solid #ccdee9;padding-top:9px;margin-top:10px}
+.register .empty button {margin-top:10px}
+@media(max-width:1000px){
+ .register .workspace {grid-template-columns:1.1fr 1fr}
+ .register .pager {padding:10px;gap:6px}
+ .register .pager button {padding:8px}
+}
+@media(max-width:820px){
+ .register .shell {padding-top:16px}
+ .register .heading p {font-size:14px}
+ .register .tools input {font-size:16px}
+ .register .tools {gap:8px}
+ .register .tools select {flex:1;max-width:100%;width:0}
+ .register .more {padding:0 8px;gap:5px}
+ .register .metrics div {min-width:0;font-size:12px}
+ .register .metrics strong {font-size:clamp(14px,4.2vw,19px)}
+ .register .pager select {flex:1;min-width:0;padding:4px}
+ .register .scroll button {font-size:12px}
+ .register .scroll b {-webkit-line-clamp:3}
+ .register .extra label:last-child {flex-wrap:nowrap}
+ .register .extra input {flex:none}
+ .register article {padding:15px}
+ .register nav a {gap:3px}
+}
+.register nav { flex-wrap:wrap }
