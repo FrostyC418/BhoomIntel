@@ -44,7 +44,23 @@ The tracker checks deadlines against the current date in India. A past deadline 
 
 Optional plan fields: families, latitude and longitude (supply both coordinates or neither), and targets keyed by Notification, Survey, Objections, Declaration or Compensation. For every planned stage, every observation must include the same key under milestones, with an actual date or null if explicitly still open. Observations can include pending approvals as approvals. Only open projects with supplied locations appear on the optional OpenStreetMap view. Opening the map requests tiles for the viewed area from a third party.
 
-Separate exploratory logistic classifiers use pre-deadline reports for each milestone and handover. Completion or a report still open after the target establishes an outcome. Projects have equal total weight. A chronological holdout reserves the newest fifth by first report date (including ties); training outcomes must be known before that split. At least 50 eligible projects, 30 train, 10 test, both classes in each and a better Brier score than the historical training rate are required. The latest eligible report at or after the split drives each open forecast. Models refit on reads. Repeated holdout use, incomplete reporting and selection bias limit conclusions; independent calibration and validation are still needed. No synthetic records enter this pipeline.
+The ledger reports documented outcomes with an earlier observation, but does not fit models or publish probabilities. These counts are not the number of cases eligible for independent validation.
+
+## Offline deadline validation (Phase 7)
+
+The target is late completion against the **original** deadline, inclusive: actual completion on or before it is on time; later completion or a dated report explicitly still open after it is late. A lapsed deadline with no later evidence is unresolved. Evaluate each milestone and full handover separately. The statutory declaration research pilot does not substitute for a ledger milestone or handover cohort.
+
+For a reviewed ledger-format cohort, freeze its membership, target population, split date and last date for outcome evidence before inspecting the holdout. Include unresolved cases, including proceedings with no progress reports. Do not tune on the holdout; after inspecting results, use a new independent cohort for another validation. The tool cannot certify that input evidence has been reviewed or that an evaluation set is untouched.
+
+```powershell
+python validate_deadlines.py reviewed-cohort.json --target Handover --cutoff YYYY-MM-DD --close YYYY-MM-DD
+```
+
+The input is a JSON array. Each row contains `group` (the same ID for all related proceedings), `plan` (the ledger plan, including its source), `plan_available_on` (when the original plan was available), and `reports` (an array of objects with `observation` in ledger format and `available_on` on the reviewed source timeline). Keep the ledger evidence field tied to the cited source page. An original plan or progress fact cannot be backdated from a later outcome document. A raw ledger export lacks reviewed availability dates and group IDs and cannot be used directly.
+
+Protocol v1 takes one snapshot per proceeding, 30 days before its original deadline, using the latest observation available on that date. Later anchor dates form the holdout; related groups present in the holdout are kept out of training, and training outcomes must be available strictly before the cutoff. At least 30 training groups and 10 evaluated holdout groups, with both labels on each side, are minimum screening thresholds. The JSON reports input, known-outcome and evaluation coverage, Brier scores for logistic regression and the historical training rate on identical cases, count and observed rate per populated calibration bin, and median days of lead before the earlier of completion or the original deadline (floored at zero). Metrics weight each proceeding equally and omit unresolved outcomes rather than treating them as misses.
+
+The evaluator never enables live forecasts. The three selected Idukki proceedings are insufficient for independent testing; Brier score, calibration and validation lead time are therefore unavailable for that pilot. Review coverage, selection bias and the resulting evidence before any future release.
 
 ## Verify
 
@@ -114,3 +130,17 @@ To recheck source PDFs (network required on first use), run python collect_stage
 Of 44 histories, 18 link both PDFs, eight require review and 36 are eligible. Only 21 had five prior published outcomes including one in the same district. No Idukki case met that condition. All models use the same chronological tests; later declarations never supply earlier training outcomes. The new features use the initial notice date, initial document length (an imperfect proxy affected by archival coverage), prior district sample counts and median durations, and the median of the five most recent published intervals. Missing values and scaling use only each training set. Counts are sample counts, not administrative workloads.
 
 Mean absolute errors in days: median 350.3, basic ridge 331.3, expanded ridge 292.6, random forest 329.2. Three raw expanded ridge estimates were negative; after inspecting those results we applied a one-day floor (unbounded MAE 294.8). This is exploratory, not an untouched validation set. Published pairs omit unresolved cases and overrepresent shorter completed intervals near the archive cutoff. Do not use these estimates to classify projects as late or to infer handover risk.
+
+## Declaration deadline pilot
+
+The [Evidence lab](http://127.0.0.1:8000/?research=1) reports a separate, read-only pilot for the three previously reviewed Idukki proceedings. The target is Gazette publication of a Section 19(1) declaration by the original Section 19(7) statutory deadline, inclusive. It is not a promised project date, a legal compliance determination, or a handover outcome.
+
+- **Thankamani (C7-4799/2023):** Gazette 2916 anchors the original statutory baseline. The 3 January 2025 hearing notice (PDF p. 1) cites the same case file and Gazette. The 28 April 2025 declaration was on time against the derived 10 September baseline; no case-specific expiry or revision was verified.
+- **Ramakkalmedu (C7-5040/2023):** Gazette 3101 (PDF pp. 1–2) records the original 10 September 2025 deadline and a six-month extension to 10 March 2026. Gazette 3381 (PDF p. 1) cites the original notice and establishes publication on 22 September 2025.
+- **Pappootty Hall (C7-5258/2023):** Gazette 3990 (PDF pp. 1–2) records the original 9 December 2025 deadline and a twelve-month extension to 9 December 2026. Gazette 3018 (PDF p. 1) cites the original notice and establishes publication on 9 November 2026.
+
+The extended dates are calculated from the terms in the orders; they do not replace the original targets. For Thankamani, the unextended baseline uses the same district convention shown in those orders: twelve calendar months from the preliminary Gazette publication, ending the day before the anniversary. The date printed on a signed order is not used as its availability date. Gazette mastheads provide publication dates; district listing dates are retained separately. Requiring district listing dates for availability excludes the two extension-based rows because both district copies were listed after their original deadlines. Availability in the Gazette does not establish when the district website carried the file.
+
+**Coverage:** 3/3 declaration candidates meet the Gazette-based evidence rule (1 on time, 2 late against the original deadline, 0 unresolved, 0 excluded). Both late cases published within the documented extension. The district-only check retains 1/3 (2 excluded). All 3/3 handover candidates are unresolved and excluded: this batch establishes neither original handover deadlines nor full possession outcomes. A selected batch of published declarations cannot estimate a delay rate.
+
+To reproduce the review, follow the page links in the Evidence lab and compare the editions against [the Idukki PDF manifest](idukki_sources.json) and [the hearing notice pin](frontend/src/declarationCohort.json). Verify hashes with `Get-FileHash`, and compare the proceedings references, Gazette issues and dates on each cited page. Run `node --test src/declarationCohort.test.js` from the frontend to check chronology and the availability sensitivity. The cohort never feeds the ledger or its classifiers.

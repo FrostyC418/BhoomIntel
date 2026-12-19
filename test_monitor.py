@@ -57,18 +57,11 @@ class MonitoringTests(unittest.TestCase):
             with self.assertRaises(ValidationError):
                 a.Entry.model_validate(item)
 
-    def test_updated_report_changes_forecast(self):
-        items = {i:case(str(i), date(2018,1,1)+timedelta(days=20*i), i%2==0, True)
-                 for i in range(60)}
+    def test_updated_report_does_not_turn_into_a_known_outcome(self):
         pending = case('open', date(2022,1,1), True)
-        items[61] = pending
-        _, before = a.evaluate(items)
         first = pending.observations[0]
         later = first.model_copy(update=dict(observed=first.observed+timedelta(days=10),
                                              possessed=9, cases=0))
-        items[61] = a.Entry(plan=pending.plan, observations=[first,later])
-        info, after = a.evaluate(items)
-        self.assertEqual(info['eligible'],60)
-        self.assertEqual(after[61]['as_of'],later.observed)
-        self.assertLess(after[61]['percent'],before[61]['percent'])
-        self.assertIn('Legal cases',before[61]['drivers'])
+        info = a.model_availability({1: a.Entry(plan=pending.plan, observations=[first,later])})
+        self.assertEqual(info['eligible'],0)
+        self.assertFalse(info['published'])

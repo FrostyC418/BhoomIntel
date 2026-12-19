@@ -62,16 +62,11 @@ class LedgerTests(unittest.TestCase):
             with self.assertRaises(ValidationError):
                 a.Entry.model_validate(item)
 
-    def test_temporal_holdout_and_no_future_leakage(self):
+    def test_ledger_does_not_publish_exploratory_model(self):
         items={i:case(str(i),date(2018,1,1)+timedelta(days=20*i),i%2==0,True) for i in range(60)}
-        items[61]=case("open",date(2022,1,1))
-        info,scores=a.evaluate(items)
+        info=a.model_availability(items)
         self.assertEqual(info["eligible"],60)
-        self.assertEqual(info["test"],12)
-        self.assertLess(info["train"],48)
-        self.assertTrue(info["published"])
-        self.assertEqual(list(scores),[61])
-        self.assertFalse(a.evaluate({k:v for k,v in items.items() if k<49})[0]["published"])
+        self.assertFalse(info["published"])
 
 if __name__=="__main__":
     unittest.main()

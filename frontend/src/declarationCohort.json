@@ -1,0 +1,45 @@
+{
+  "C7-4799/2023": {
+    "originalDue": "2025-09-10",
+    "deadlineBasis": "Section 19(7) baseline derived from Gazette 2916 using the district's 12-month expiry convention. No case-specific expiry verified.",
+    "noticeListed": "2024-09-11",
+    "declarationListed": "2025-04-30",
+    "observation": {
+      "availableOn": "2025-01-03",
+      "listedOn": "2025-01-03",
+      "basis": "District listing",
+      "detail": "Draft rehabilitation and resettlement package hearing notice, file DCIDK/4799/2023-C7, citing Gazette 2916.",
+      "url": "https://cdn.s3waas.gov.in/s3757b505cfd34c64c85ca5b5690ee5293/uploads/2025/01/2025010354.pdf",
+      "page": 1,
+      "sha256": "19cac77c78fc352cd3a1e5f4383b3ada24ec620453198c5e165c4531e3903260"
+    }
+  },
+  "C7-5040/2023": {
+    "originalDue": "2025-09-10",
+    "deadlineBasis": "Section 19(7) baseline from Gazette 2918, explicitly confirmed by the extension order.",
+    "noticeListed": "2024-09-11",
+    "declarationListed": "2025-10-23",
+    "observation": {
+      "availableOn": "2025-08-29",
+      "listedOn": "2025-09-11",
+      "basis": "Gazette publication",
+      "detail": "Gazette 3101, G.O.(P) 337/2025/RD: six-month extension.",
+      "page": 2
+    },
+    "revisedDue": "2026-03-10"
+  },
+  "C7-5258/2023": {
+    "originalDue": "2025-12-09",
+    "deadlineBasis": "Section 19(7) baseline from Gazette 3942, explicitly confirmed by the extension order.",
+    "noticeListed": "2024-12-24",
+    "declarationListed": "2026-11-19",
+    "observation": {
+      "availableOn": "2025-11-11",
+      "listedOn": "2026-02-18",
+      "basis": "Gazette publication",
+      "detail": "Gazette 3990, G.O.(P) 450/2025/RD: twelve-month extension.",
+      "page": 2
+    },
+    "revisedDue": "2026-12-09"
+  }
+}

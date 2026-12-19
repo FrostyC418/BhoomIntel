@@ -1,4 +1,4 @@
-﻿"""Local acquisition ledger. Never imports the synthetic model or its labels."""
+"""Local acquisition ledger. Never imports the synthetic model or its labels."""
 import json
 import os
 import sqlite3
@@ -140,12 +140,6 @@ def schedule(plan,row):
         variance=(row.completed-plan.deadline).days if row.completed else None)
 
 
-FEATURES = ("Time used", "Land in possession", "Compensation paid", "Documents complete",
-            "Legal cases", "Land area", "Planned duration", "Rehabilitation",
-            "Rehabilitation unreported", "Pending approvals", "Approvals unreported",
-            "Affected families", "Family count unreported")
-
-
 def features(plan, row, deadline):
     duration = (deadline-plan.start).days
     return [(row.observed-plan.start).days/duration, row.possessed/plan.area, row.paid/100,
@@ -154,70 +148,20 @@ def features(plan, row, deadline):
             plan.families or 0, int(plan.families is None)]
 
 
-def evaluate(entries, stage=None):
-    # A project belongs to only one split. Weight its reports to sum to one.
-    cases, pending = [], {}
-    for key, entry in entries.items():
-        plan = entry.plan
-        deadline = plan.deadline if stage is None else plan.targets.get(stage)
+def model_availability(entries, stage=None):
+    eligible = 0
+    for entry in entries.values():
+        deadline = entry.plan.deadline if stage is None else entry.plan.targets.get(stage)
         if not deadline:
             continue
-        records = entry.observations
-        snapshots = []
-        for row in records:
-            finished = row.completed if stage is None else row.milestones[stage]
-            if finished or row.observed > deadline:
-                if snapshots:
-                    late = finished is None or finished > deadline
-                    cases.append((snapshots[0][0], row.observed, key, snapshots, int(late)))
+        earlier = False
+        for row in entry.observations:
+            actual = row.completed if stage is None else row.milestones[stage]
+            if actual or row.observed > deadline:
+                eligible += int(earlier)
                 break
-            if row.observed < deadline:
-                snapshots.append((row.observed, features(plan, row, deadline)))
-        else:
-            if snapshots and records[-1].observed < deadline:
-                pending[key] = snapshots[-1]
-    cases.sort()
-    info = dict(eligible=len(cases), status="Collecting outcomes", published=False)
-    if len(cases) < 50:
-        return info, {}
-    cutoff = cases[int(.8*len(cases))][0]
-    train = [r for r in cases if r[1] < cutoff]
-    test = [r for r in cases if r[0] >= cutoff]
-    info.update(train=len(train), test=len(test), cutoff=cutoff)
-    if len(train)<30 or len(test)<10 or any(len({r[4] for r in group})<2 for group in [train,test]):
-        info["status"]="Need more time-separated on-time and late cases"
-        return info, {}
-    from sklearn.linear_model import LogisticRegression
-    from sklearn.preprocessing import StandardScaler
-    from sklearn.metrics import brier_score_loss
-
-    def samples(group):
-        return list(zip(*[(x, y, 1/len(history)) for _,_,_,history,y in group for _,x in history]))
-
-    X, y, weights = samples(train)
-    scaler = StandardScaler().fit(X, sample_weight=weights)
-    fit = LogisticRegression(max_iter=500).fit(scaler.transform(X), y, sample_weight=weights)
-    X_test, truth, weights = samples(test)
-    predictions = fit.predict_proba(scaler.transform(X_test))[:,1]
-    rate = sum(r[4] for r in train)/len(train)
-    loss = brier_score_loss(truth, predictions, sample_weight=weights)
-    baseline = brier_score_loss(truth, [rate]*len(truth), sample_weight=weights)
-    info.update(brier=round(loss,4),baseline=round(baseline,4),status="Holdout evaluation")
-    if loss>=baseline:
-        info["status"]="No improvement over historical rate"
-        return info, {}
-    info.update(status="Exploratory progress model",published=True)
-    scores={}
-    for key,(observed,values) in pending.items():
-        if observed < cutoff:
-            continue
-        x = scaler.transform([values])
-        probability = fit.predict_proba(x)[0,1]
-        terms = sorted(zip(FEATURES, x[0]*fit.coef_[0]), key=lambda t:-t[1])
-        scores[key] = dict(percent=round(100*probability,1), as_of=observed,
-                           drivers=[name for name,value in terms if value>0][:3])
-    return info,scores
-
+            earlier |= row.observed < deadline
+    return dict(eligible=eligible, status="No independently validated forecast", published=False)
 
 def status_at(deadline, observed, completed, today):
     if completed:
@@ -234,17 +178,16 @@ def ledger():
     with database() as db:
         raw=read_entries(db)
     entries={k:Entry.model_validate(v) for k,v in raw.items()}
-    info,scores=evaluate(entries)
+    info=model_availability(entries)
     today=datetime.now(IST).date()
-    stages={s:evaluate(entries,s) for s in STAGES if any(s in e.plan.targets for e in entries.values())}
-    info["stages"]={s:result[0] for s,result in stages.items()}
+    stages={s:model_availability(entries,s) for s in STAGES if any(s in e.plan.targets for e in entries.values())}
+    info["stages"]=stages
     rows=[]
     for key,e in entries.items():
         last=e.observations[-1]
         handover=status_at(e.plan.deadline,last.observed,last.completed,today)
-        prediction=scores.get(key) if handover=="Open" else None
         timeline=[]
-        for name,(meta,forecasts) in stages.items():
+        for name in stages:
             if name not in e.plan.targets:
                 continue
             target=e.plan.targets[name]
@@ -252,13 +195,13 @@ def ledger():
             status=status_at(target,last.observed,done,today)
             timeline.append(dict(name=name,deadline=target,completed=done,days_left=(target-today).days,
                 status="Verify completion" if status=="Verify handover" else status,
-                prediction=forecasts.get(key) if status=="Open" else None))
+                prediction=None))
         pace=schedule(e.plan,last)
         if handover=="Open":
             handover=pace["status"]
         rows.append(dict(id=key,**raw[key],schedule=pace,current_status=handover,
-                         risk=prediction["percent"] if prediction else None,
-                         drivers=prediction["drivers"] if prediction else [],milestones=timeline,
+                         risk=None,
+                         drivers=[],milestones=timeline,
                          days_left=(e.plan.deadline-today).days))
     return dict(projects=rows,model=info,as_of=today)
 

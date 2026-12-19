@@ -45,7 +45,7 @@ export function Forecast({entry:x}){
     {x.risk!=null?<div className="notice"><strong>{x.risk}% · {x.risk>=65?'High':x.risk>=35?'Moderate':'Low'} handover delay risk</strong>
       Exploratory estimate using the {last.observed} report.
       {x.drivers.length>0&&<p>Factors increasing model log-odds relative to training averages: {x.drivers.join(', ')}. These are associations, not causes.</p>}</div>:
-      !last.completed&&x.days_left>0&&<p>Handover probability unavailable. See Model checks for training coverage.</p>}
+      !last.completed&&x.days_left>0&&<p>Handover probability unavailable. See Model checks for evidence coverage.</p>}
     {x.milestones?.length>0&&<div className="tablebox"><table><thead><tr><th>Milestone</th><th>Target</th><th>Actual / status</th><th>Delay risk</th></tr></thead>
       <tbody>{x.milestones.map(m=><tr key={m.name}><th>{m.name}</th><td>{m.deadline}</td><td>{m.completed} {soon(m)?'Due in '+m.days_left+' days':m.status}</td><td>{m.prediction?m.prediction.percent+'%':'Not scored'}{m.prediction?.drivers?.length>0&&<small>Risk factors: {m.prediction.drivers.join(', ')}</small>}</td></tr>)}</tbody></table></div>}
   </>

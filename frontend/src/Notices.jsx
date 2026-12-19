@@ -62,7 +62,7 @@ export default function Notices({api,start,data,openTracker}){
         <p>{projects.length?projects.length+' tracked · '+projects.filter(x=>x.risk!=null).length+' handover forecasts':'Start from a notice below. Add the original handover deadline and a dated progress report to check the schedule.'}</p>
         <button onClick={()=>openTracker(null)}>Open tracker →</button><AlertSwitch projects={projects}/></div>
       <div><small>HANDOVER MODEL</small><h2>{data?.model.status??'Unavailable'}</h2>
-        <p>{data?data.model.eligible+' eligible outcomes · 50 required before validation.':'Waiting for records.'} Notice dates alone cannot establish a delay.</p></div>
+        <p>{data?data.model.eligible+' documented outcomes with earlier reports.':'Waiting for records.'} Notice dates alone cannot establish a delay.</p></div>
     </div>
     {alerts.slice(0,5).map(x=><button className="alertrow" key={x.id} onClick={()=>openTracker(x.id)}>{x.plan.name} · {alertReason(x)} →</button>)}
     <div className="heading"><h2>Acquisition evidence · Kerala and Maharashtra</h2>

@@ -93,12 +93,9 @@ function Checks({data}){
   return <div className="checks">
     <EvidenceAudit data={data}/><Experiment/>
     <h2>Land handover · local projects</h2>
-    <p>{model ? model.status+' · '+model.eligible+' projects with known outcomes.' : 'Connect to the local database to see evaluation status.'}</p>
-    <p>Each project contributes equally across dated reports before its deadline. Only completed projects or confirmed misses with earlier observations provide labels. The model considers time, possession, compensation, documents, disputes, area, duration, rehabilitation, approvals and affected families.</p>
-    {Object.entries(model?.stages??{}).map(([name,info])=><p key={name}><b>{name}:</b> {info.status} · {info.eligible} outcomes {info.brier!=null&&' · Brier '+info.brier+' vs '+info.baseline}</p>)}
-    <p>After 50 eligible projects, the newest 20% by first report date are reserved for testing. Only outcomes recorded in reports dated before the split train the model. Both sets need both outcomes, at least 30 training cases and 10 test cases. These are screening rules, not evidence of readiness for official decisions.</p>
-    {model?.train!=null&&<p>Split: {model.cutoff} · Trained on {model.train} · Held out {model.test}{model.brier!=null&&' · Brier score '+model.brier+' vs '+model.baseline+' baseline'}</p>}
-    <p>Exploratory estimates are shown only for newer open cases if the model beats the training late-rate baseline. The test is reused as the ledger changes. Independent validation is still needed.</p>
+    <p>{model ? model.status+' · '+model.eligible+' documented outcomes with earlier reports.' : 'Connect to the local database to see evidence coverage.'}</p>
+    {Object.entries(model?.stages??{}).map(([name,info])=><p key={name}><b>{name}:</b> {info.eligible} documented outcomes with earlier reports</p>)}
+    <p>Ledger counts are not a validation cohort. Forecasts are unavailable until a reviewed cohort with source availability dates and related projects grouped is evaluated independently.</p>
     <hr/><h2>Separate benchmark · contractor start</h2>
     <p>Did the contractor start more than 180 days after award? This is a research threshold, not a contractual deadline or a measure of land acquisition delay.</p>
     <div className="tiles">{[['Training records',benchmark.train],['2025 holdout',benchmark.test],['Over 180 days',benchmark.positive],['Brier score',benchmark.brier]].map(([k,v])=><div key={k}>{k}<strong>{v}</strong></div>)}</div>
