@@ -3,6 +3,7 @@ from datetime import date, timedelta
 
 from test_acquisitions import case
 from validate_deadlines import Candidate, Report, evaluate
+from validate_public_declarations import Gazette, Proceeding, ProgressSource, evaluate as evaluate_public
 
 
 def candidate(ref, start, late=False, closed=True, group=None):
@@ -44,3 +45,27 @@ class DeadlineValidationTests(unittest.TestCase):
         self.assertEqual(handover["holdout_known_outcomes"], 0)
         self.assertNotIn("brier", handover)
         self.assertEqual(evaluate([item], "Declaration", self.cutoff, self.close)["holdout"], 0)
+
+    def test_public_declaration_uses_available_observations_and_excludes_known_outcomes(self):
+        def public_case(issue, observed, published):
+            citation = dict(url="https://example.test/document.pdf", page=1, sha256="0" * 64)
+            return Proceeding(
+                name=f"Test {issue}", reference=str(issue), group=str(issue),
+                notice=Gazette(**citation, issue=issue, gazetted_on=date(2021, 4, 10)),
+                observations=[ProgressSource(**citation, kind="rehabilitation", listed_on=observed)],
+                declaration=Gazette(**citation, issue=100 + issue, gazetted_on=published),
+            )
+
+        anchor = date(2022, 3, 10)
+        cases = [
+            public_case(1, anchor, date(2022, 4, 11)),
+            public_case(2, anchor + timedelta(days=1), date(2022, 4, 8)),
+            public_case(3, anchor - timedelta(days=1), anchor),
+        ]
+        review = evaluate_public(cases, self.cutoff, self.close)
+        self.assertEqual(review["holdout"], 3)
+        self.assertEqual(review["holdout_known_outcomes"], 3)
+        self.assertEqual(review["holdout_with_inputs"], 1)
+        self.assertEqual(review["evaluated_outcomes"], {"on_time": 0, "late": 1})
+        self.assertEqual(review["declared_at_or_before_checkpoint"], 1)
+        self.assertNotIn("brier", review)

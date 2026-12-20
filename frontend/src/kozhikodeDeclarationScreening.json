@@ -1,0 +1,172 @@
+{
+  "reviewedOn": "2026-12-20",
+  "items": [
+    {
+      "name": "Kozhikode–Balussery Road (addendum)",
+      "reference": "G.O.(P) 80/2024/RD",
+      "notice": {
+        "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2024/03/2024031864.pdf",
+        "page": 1,
+        "sha256": "9919a459fdbaab557936ede3a5cff0b4d8f1465eebd8c354bd38fef621181923",
+        "listedOn": "2024-03-18",
+        "gazettedOn": "2024-03-04",
+        "issue": "812"
+      },
+      "originalDue": "2025-03-03",
+      "note": "Gazette 608 cites issue 812. The outcome applies to that addendum, not every parcel in the combined declaration.",
+      "declaration": {
+        "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2025/03/2025031021.pdf",
+        "page": 1,
+        "sha256": "2bd2fcd48bf985700c1969e6942cc949d0b036f4e15a24b18d1fe92fdc37cfb7",
+        "listedOn": "2025-02-28",
+        "gazettedOn": "2025-02-19",
+        "detail": "Gazette 608"
+      }
+    },
+    {
+      "name": "Areekad flyover",
+      "reference": "DCKKD/6481/2022-B4",
+      "notice": {
+        "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2024/07/2024070826.pdf",
+        "page": 1,
+        "sha256": "4b8362015724819a1188dde610b5273e16732052630718855732930258c1d668",
+        "listedOn": "2024-07-08",
+        "gazettedOn": "2024-06-27",
+        "issue": "2046"
+      },
+      "originalDue": "2025-06-26",
+      "note": "The verified extension history starts after the original baseline.",
+      "context": {
+        "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2026/07/17836743408237.pdf",
+        "page": 2,
+        "sha256": "d7173b1b213f1c33137158d43e8a14f00a631944226720694f99b57e27e5f79e",
+        "listedOn": "2026-06-12",
+        "detail": "Later extension (Gazette 1783)"
+      }
+    },
+    {
+      "name": "Kuttiady regulator and bridge approach",
+      "reference": "DCKKD/8248/2022-B2",
+      "notice": {
+        "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2025/03/2025031071.pdf",
+        "page": 1,
+        "sha256": "582faaf7c1599414c22504935ec29b7fa692c14134c2696645b6bca6afec3591",
+        "listedOn": "2024-11-21",
+        "gazettedOn": "2024-11-20",
+        "issue": "3694"
+      },
+      "originalDue": "2025-11-19",
+      "note": "The notice identifies the Kuttiady River approach at Cheruvannur; the listing also names Poonur."
+    },
+    {
+      "name": "Kuttoth–Attakund Road",
+      "reference": "G.O.(P) 122/2025/RD",
+      "notice": {
+        "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2025/04/2025042426.pdf",
+        "page": 1,
+        "sha256": "8ab68ed43c009dfa049a1a9899f2a94f45f2ca663a7deddb6db667df770e722a",
+        "listedOn": "2025-04-04",
+        "gazettedOn": "2025-03-27",
+        "issue": "1228"
+      },
+      "originalDue": null,
+      "note": "This edition cancels the 2023 notice and issues a fresh notice. Scope relative to the 2026 notice is unverified.",
+      "context": {
+        "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2026/03/17737564712067.pdf",
+        "page": 2,
+        "sha256": "7c791c3e98a7e098a2f8394320d4f00352103efeddea20d7192fd81c423c59cc",
+        "listedOn": "2026-03-17",
+        "detail": "2026 preliminary notice (Gazette 1186)"
+      }
+    },
+    {
+      "name": "Kollam–Nellyadi–Meppayyur Road",
+      "reference": "DCKKD/294/2022-B2",
+      "notice": {
+        "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2025/09/17574092255711.pdf",
+        "page": 1,
+        "sha256": "b67175b0a365bf92cf0900b7ba2a9ec654e19ce0f9902ce79a8e55e98cbff697",
+        "listedOn": "2025-06-06",
+        "gazettedOn": "2025-06-04",
+        "issue": "2097"
+      },
+      "originalDue": "2026-06-03"
+    },
+    {
+      "name": "Mavoor–NIT–Koduvally Road",
+      "reference": "DCKKD/8275/2022-B4",
+      "notice": {
+        "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2025/09/17587976796819.pdf",
+        "page": 1,
+        "sha256": "998744703bfb34f8ae777b7c535e79f8d70b5fd4556cd75f61532e5b5d6744cf",
+        "listedOn": "2025-09-23",
+        "gazettedOn": "2025-09-17",
+        "issue": "3312"
+      },
+      "originalDue": "2026-09-16",
+      "note": "The extension states the original expiry. Its district listing came after the 30-day checkpoint.",
+      "duplicate": {
+        "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2025/10/17599100051637.pdf",
+        "page": 1,
+        "sha256": "998744703bfb34f8ae777b7c535e79f8d70b5fd4556cd75f61532e5b5d6744cf",
+        "listedOn": "2025-10-08",
+        "detail": "Identical district repost"
+      },
+      "observation": {
+        "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2026/09/17889333593590.pdf",
+        "page": 4,
+        "sha256": "6b40dc349b827e93a70af8a206b22153ef4971b29a6bc7df7a75c34abe31cd3e",
+        "listedOn": "2026-08-29",
+        "gazettedOn": "2026-08-15",
+        "detail": "Extension order (Gazette 2300, masthead on PDF page 3)"
+      }
+    },
+    {
+      "name": "Kallacherikadavu bridge",
+      "reference": "DCKKD/8246/2020-B2",
+      "notice": {
+        "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2025/09/17587974173814.pdf",
+        "page": 1,
+        "sha256": "3342a7817498baee66bb2b70118c84b880657d27a96686e0bf9cf34d0dd95468",
+        "listedOn": "2025-09-25",
+        "gazettedOn": "2025-09-17",
+        "issue": "3310"
+      },
+      "originalDue": "2026-09-16"
+    },
+    {
+      "name": "Puthiyappa Harbour–Puthiyanirath coastal highway",
+      "reference": "DCKKD/7041/2023/B2",
+      "notice": {
+        "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2025/11/17629185862048.pdf",
+        "page": 1,
+        "sha256": "cc4b9e1d8d951d29650687223239dde2b1c05d69568965cac0c81f078a4ccb53",
+        "listedOn": "2025-10-24",
+        "gazettedOn": "2025-10-23",
+        "issue": "3739"
+      },
+      "originalDue": "2026-10-22"
+    },
+    {
+      "name": "Manassery–Koolimadu Road",
+      "reference": "DCKKD/10704/2024-B3",
+      "notice": {
+        "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2026/02/17714811708874.pdf",
+        "page": 1,
+        "sha256": "2b5102f8b875d2f7ce81e190856e3a49790301804d639f6ae4d49a559a786056",
+        "listedOn": "2025-12-19",
+        "gazettedOn": "2025-12-18",
+        "issue": "4256"
+      },
+      "originalDue": "2026-12-17",
+      "observation": {
+        "url": "https://cdn.s3waas.gov.in/s3bd4c9ab730f5513206b999ec0d90d1fb/uploads/2026/07/17849608764460.pdf",
+        "page": 1,
+        "sha256": "17fe173ddc683c44c2b8dd8a22bb18093725a004801ccf44ecb6401eb965e7d7",
+        "listedOn": "2026-07-15",
+        "gazettedOn": "2026-07-08",
+        "detail": "Same-file erratum (Gazette 2031), not a declaration"
+      }
+    }
+  ]
+}

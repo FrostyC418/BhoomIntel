@@ -15,21 +15,21 @@ export function StageFields({form,today}){
   </fieldset>
 }
 
-export function Overview({rows,alerts,setAlerts}){
+export function Overview({rows,alerts,setAlerts,reviewedCount}){
   const [group,setGroup]=useState('State')
   if(!rows.length)return null
   const count=rows.filter(x=>priority(x)<4).length
   return <>
     <div className="tiles">
-      <div>Needs attention<strong>{count}</strong><button onClick={()=>setAlerts(!alerts)} aria-pressed={alerts}>{alerts?'Show all projects':'Show alerts only'}</button></div>
+      <div>Needs attention<strong>{count}</strong>{count>0&&<small>{reviewedCount} reviewed in this tracker</small>}<button onClick={()=>setAlerts(!alerts)} aria-pressed={alerts}>{alerts?'Show all projects':'Show alerts only'}</button></div>
       <div>High risk · any milestone<strong>{rows.some(x=>x.risk!=null||x.milestones?.some(m=>m.prediction))?rows.filter(high).length:'Not scored'}</strong></div>
       <div>Confirmed overdue · still open<strong>{rows.filter(x=>status(x)==='Overdue').length}</strong></div>
       <div>Handover needs verification<strong>{rows.filter(x=>status(x)==='Verify handover').length}</strong></div>
     </div>
     <details className="comparison"><summary>Compare states, districts and deadline quarters</summary>
       <div className="actions">{['State','District','Quarter'].map(k=><button key={k} aria-pressed={group===k} onClick={()=>setGroup(k)}>{k}</button>)}</div>
-      <div className="tablebox"><table><thead><tr>{[group,'Projects','Open','Alerts','Missed / known deadlines','Miss rate'].map(k=><th key={k}>{k}</th>)}</tr></thead>
-      <tbody>{summarize(rows,group).map(g=><tr key={g.key}><th>{g.key}</th><td>{g.total}</td><td>{g.open}</td><td>{g.alerts}</td><td>{g.late} / {g.known}</td><td>{g.known?Math.round(100*g.late/g.known)+'%':'Unknown'}</td></tr>)}</tbody></table></div>
+      <div className="tablebox"><table><thead><tr>{[group,'Projects','Open','Alerts','Known / total outcomes','Missed / known deadlines','Miss rate'].map(k=><th key={k}>{k}</th>)}</tr></thead>
+      <tbody>{summarize(rows,group).map(g=><tr key={g.key}><th>{g.key}</th><td>{g.total}</td><td>{g.open}</td><td>{g.alerts}</td><td>{g.known} / {g.total}</td><td>{g.late} / {g.known}</td><td>{g.known?Math.round(100*g.late/g.known)+'%':'Unknown'}</td></tr>)}</tbody></table></div>
       <p>Only actual handovers or open reports after the original deadline establish an outcome. Quarters group projects by original handover deadline, not upload date.</p>
     </details>
   </>

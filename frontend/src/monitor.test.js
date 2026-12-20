@@ -1,6 +1,20 @@
 ﻿import test from 'node:test'
 import assert from 'node:assert/strict'
-import {summarize,priority,compare,mapPoints} from './monitor.js'
+import {summarize,priority,compare,mapPoints,reviewKey} from './monitor.js'
+
+test('alert review survives countdown changes but not new reports or a changed stage',()=>{
+  const row=project('A','2025-03-01')
+  row.days_left=7
+  row.milestones=[{name:'Survey',status:'Due today'}]
+  const key=reviewKey(row)
+  row.days_left=6
+  assert.equal(reviewKey(row),key)
+  row.milestones.push({name:'Declaration',status:'Overdue'})
+  assert.notEqual(reviewKey(row),key)
+  row.milestones.pop()
+  row.observations.push({observed:'2025-03-02'})
+  assert.notEqual(reviewKey(row),key)
+})
 
 function project(state,observed,completed=null){
   return {plan:{state,district:'Central',deadline:'2025-04-01',reference:state},

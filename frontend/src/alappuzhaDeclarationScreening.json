@@ -1,0 +1,83 @@
+{
+  "reviewedOn": "2026-12-21",
+  "items": [
+    {
+      "name": "Pulinkunnu Bridge",
+      "reference": "G3-2109/2020",
+      "originalDue": null,
+      "notice": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2024/01/2024011944.pdf",
+        "page": 2,
+        "listedOn": "2024-01-19",
+        "sha256": "5973651c60085762e3b5e4d8085204abee422f4d6f5319eebb5c491bcb7a8cfd"
+      },
+      "note": "The listed PDF is an extension. It cites the original Gazette 31 of 6 January 2023 and its 5 January 2024 expiry; it is not the original notice."
+    },
+    {
+      "name": "Muttel Bridge, Kainakary South",
+      "reference": "DCALP/G3/459/2023",
+      "originalDue": null,
+      "notice": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2024/01/2024012910.pdf",
+        "page": 2,
+        "listedOn": "2024-01-29",
+        "sha256": "ccd8d93b57db88f9086b591d2f2b37f073c6ccd1435c47a02d8a2d7ea0423fed"
+      },
+      "note": "The listed PDF is an extension citing Gazette 227 of 19 January 2023. It is distinct from the Kayamkulam–Puthupalli acquisition in Gazette 1150."
+    },
+    {
+      "name": "Anjuthuruthu Bridge",
+      "reference": "G4-3804/2019",
+      "originalDue": null,
+      "notice": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2024/12/2024122633.pdf",
+        "page": 2,
+        "listedOn": "2024-12-26",
+        "sha256": "e8f10159c561a6ba537aa425a351c68578e4d256ac12dee6acfe03efaef3c022"
+      },
+      "note": "The listed PDF is an extension citing Gazette 1708 of 22 May 2023 and its 21 May 2024 expiry."
+    },
+    {
+      "name": "Mannancheri Rowing Track and Sports Hostel",
+      "reference": "G5-8124/2018",
+      "originalDue": null,
+      "notice": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2025/04/2025041532.pdf",
+        "page": 2,
+        "listedOn": "2025-04-15",
+        "sha256": "a71fb3f1c13e68417f299767453a801b4811b588ea1053afe68cdd6219bbec40"
+      },
+      "note": "The listed PDF is an extension citing Gazette 3416 of 21 October 2023 and its 20 October 2024 expiry."
+    },
+    {
+      "name": "Kayamkulam–Oachira Railway Overbridge, LC 42",
+      "reference": "DCALP/8306/2023-G2",
+      "originalDue": "2026-04-09",
+      "notice": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2025/04/2025041981.pdf",
+        "page": 1,
+        "listedOn": "2025-04-19",
+        "gazettedOn": "2025-04-10",
+        "issue": "1439",
+        "sha256": "542ab00e13a0d8ea8490c2f226e9ce2b574a3c894042791624e2a270f22bb562"
+      },
+      "observation": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2025/07/17522337834127.pdf",
+        "page": 1,
+        "listedOn": "2025-07-11",
+        "sha256": "4e1c54ace007ffbc92928f8c0163f765bf88e4436ac740582f29c475ba811fda",
+        "detail": "Form 9 hearing notice, DCALP/7236/2025-G2; its schedule explicitly cites Gazette 1439 and 10 April 2025."
+      },
+      "context": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2025/08/17544595207264.pdf",
+        "page": 1,
+        "listedOn": "2025-08-06",
+        "gazettedOn": "2025-08-04",
+        "issue": "2862",
+        "sha256": "44418074395abcd1c125bce1a456997da3bd57f60696f33e1adea7c8d7f9f9db",
+        "detail": "Despite the district title, Gazette 2862 is for Cheppad–Kayamkulam LC 149, citing Gazette 995, not LC 42."
+      },
+      "note": "The baseline is the day before the first Gazette anniversary. No matching Section 19(1) declaration or explicit expiry was verified."
+    }
+  ]
+}

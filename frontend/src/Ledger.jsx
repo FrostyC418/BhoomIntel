@@ -4,7 +4,7 @@ import {Research,Experiment} from './Research'
 import StageHistory from './StageHistory'
 import Notices from './Notices'
 import {Forecast,Overview,StageFields,LocalMap} from './Monitoring'
-import {priority,compare,stages,status} from './monitor'
+import {priority,compare,stages,status,alertReason,alertAction,reviewKey} from './monitor'
 import {useEffect,useState} from 'react'
 import {Route,Plus,Database,ChevronRight,Download} from 'lucide-react'
 import evidence from './evidence.json'
@@ -53,6 +53,12 @@ function exportData(rows){
   a.click()
   setTimeout(()=>URL.revokeObjectURL(url),2000)
 }
+
+function ReportSource({evidence}){
+  if(!/^https?:\/\/\S+$/i.test(evidence))return evidence
+  return <a href={evidence} target="_blank" rel="noreferrer">{evidence}</a>
+}
+
 function PublicData({tab,start}){
   if(tab===2)return <Timelines/>
   return <>
@@ -119,6 +125,7 @@ export default function Ledger(){
   const [message,setMessage]=useState('')
   const [busy,setBusy]=useState(false)
   const [alerts,setAlerts]=useState(false)
+  const [reviewed,setReviewed]=useState(new Set())
   const [query,setQuery]=useState('')
   const [reload,refresh]=useState(0)
   useEffect(()=>{
@@ -134,6 +141,18 @@ export default function Ledger(){
     .sort(compare)
   const rows=alerts?matching.filter(x=>priority(x)<4):matching
   const selected=rows.find(x=>x.id===current)||rows[0]
+  const selectedAlert=selected && priority(selected)<4
+  const selectedKey=selectedAlert ? reviewKey(selected) : null
+  const reviewedCount=matching.filter(x=>priority(x)<4 && reviewed.has(reviewKey(x))).length
+
+  function toggleReview(){
+    setReviewed(previous=>{
+      const next=new Set(previous)
+      if(next.has(selectedKey))next.delete(selectedKey)
+      else next.add(selectedKey)
+      return next
+    })
+  }
   function openTab(i){
     history.replaceState(null,'',i===0?'?tracker=1':i===3?'?audit=1':i===2?'?delhi=1':i===5?'?extensions=1':i===6?'?stages=1':i===7?'?research=1':location.pathname)
     setTab(i);setForm(null);setMessage('');document.querySelector('.ledger').scrollTop=0
@@ -192,18 +211,27 @@ export default function Ledger(){
               const file=e.target.files[0];e.target.value=''
               if(file)try{await save('',JSON.parse(await file.text()))}catch{setMessage('Invalid JSON. Use an exported history file.')}
             }}/></label></div>
-          <Overview rows={matching} alerts={alerts} setAlerts={setAlerts}/>
-          <p>Alerts flag deadlines missed or due within 7 days, missing confirmation, below-plan possession or a model estimate of at least 65%. Pace is measured at the report date, not a probability. Import documented records only.</p>
+          <Overview rows={matching} alerts={alerts} setAlerts={setAlerts} reviewedCount={reviewedCount}/>
+          <p>Alerts flag confirmed misses, deadlines due within 7 days, missing confirmation, and below-plan possession. Pace is measured at the report date, not a probability.</p>
           <LocalMap rows={rows} selected={selected} onSelect={setCurrent}/>
-          {!selected?<div className="empty">{!data?'Waiting for the local database…':alerts&&matching.length?'No active alerts.':query?'No matching project.':'No local records yet. Add a project or choose Track in Kerala acquisitions.'}</div>:
+          {!selected?<div className="empty">{!data?(offline?'No tracker data could be loaded. Reconnect to the local API to view projects.':'Loading local projects…'):alerts&&matching.length?'No active alerts.':query?'No matching project.':'No local records yet. Add a project or choose Track in Kerala acquisitions.'}</div>:
           <div className="split">
             <div className="list">{rows.map(x=><button key={x.id} aria-pressed={x.id===selected.id} onClick={()=>{setCurrent(x.id);if(innerWidth<760)document.querySelector('.record').scrollIntoView()}}>
-              <span>{x.plan.name}<small>{x.plan.district} · {status(x)}{x.risk!=null && " · "+x.risk+"%"}</small></span><ChevronRight size={16}/></button>)}</div>
+              <span>{x.plan.name}<small>{x.plan.district} · {status(x)}{priority(x)<4 && reviewed.has(reviewKey(x)) && ' · Reviewed'}{x.risk!=null && " · "+x.risk+"%"}</small></span><ChevronRight size={16}/></button>)}</div>
             <article className="record"><h2>{selected.plan.name}</h2>
               <p>{selected.plan.reference} · {selected.plan.district}, {selected.plan.state}</p>
               <div className="tiles"><div>Status · {data.as_of}<strong>{status(selected)}</strong></div><div>Possession · {selected.observations.at(-1).observed}<strong>{selected.schedule.progress}%</strong></div></div>
               <p>Plan: {selected.plan.start} to {selected.plan.deadline} · {selected.plan.area} ha · {selected.plan.source}</p>
               {selected.plan.notice&&<a href={selected.plan.notice} target="_blank" rel="noreferrer">Original district notice</a>}
+              {selectedAlert&&<section className="notice" aria-label="Alert review">
+                <strong>{alertReason(selected)}</strong>
+                <p>{alertAction(selected)}</p>
+                <p>Latest report ({selected.observations.at(-1).observed}): <ReportSource evidence={selected.observations.at(-1).evidence}/></p>
+                <button disabled={offline} aria-pressed={reviewed.has(selectedKey)} onClick={toggleReview}>
+                  {reviewed.has(selectedKey)?'Mark as unreviewed':'Mark alert reviewed'}
+                </button>
+                <small>Review is for this open tracker only. It does not resolve the alert or change the record.</small>
+              </section>}
               <Forecast entry={selected}/>
               {selected.schedule.variance!=null?<p>Handover: {selected.observations.at(-1).completed} · {Math.abs(selected.schedule.variance)} days {selected.schedule.variance>0?'late':selected.schedule.variance<0?'early':'from target'}</p>:
               <>{selected.days_left>0&&selected.schedule.needed!=null&&<p>Plan at last report: {selected.schedule.expected}%. Required from that report: {selected.schedule.needed} ha/day.</p>}
@@ -211,7 +239,7 @@ export default function Ledger(){
               <Progress entry={selected}/>
               <h2>Report history</h2>{selected.observations.map((o,i)=><div className="history" key={o.observed}><b>{o.observed} · {o.possessed} ha in possession</b>
                 <p>{o.cases} cases · {o.approvals??"Unknown"} pending approvals · {o.paid}% paid · {o.docs}% documented · Rehabilitation: {o.rehab==null?'not supplied':o.rehab+'%'}</p>
-                <small>{o.evidence} · Logged {selected.recorded[i]} by {selected.actors?.[i]??'unknown'}</small></div>)}
+                <small><ReportSource evidence={o.evidence}/> · Logged {selected.recorded[i]} by {selected.actors?.[i]??'unknown'}</small></div>)}
             </article>
           </div>}
         </>}

@@ -1,0 +1,274 @@
+[
+  {
+    "name": "Kalady New Bridge",
+    "reference": "C2-1186/2022/DCEKM",
+    "group": "kalady-bridge",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2022/11/2022112691.pdf",
+      "page": 1,
+      "sha256": "eb62681fa2796972ff2db72e2630314a5a5fd5666ac6dee981c7abdbca8d6fc6",
+      "listed_on": "2022-11-21",
+      "gazetted_on": "2022-11-21",
+      "issue": 3927
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2023/07/2023071539.pdf",
+        "page": 1,
+        "sha256": "af3a577c0ec73966ea273a81156c4739db6e3c2916425d83ee1a5c6fb20c3eac",
+        "listed_on": "2023-07-12",
+        "kind": "rehabilitation"
+      }
+    ],
+    "declaration": {
+      "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2024/08/2024083065.pdf",
+      "page": 1,
+      "sha256": "901f1232f341896d34e57e47dce571d54e26b0d78cc16b0e8d6feaacd8c588e0",
+      "listed_on": "2024-08-27",
+      "gazetted_on": "2024-08-27",
+      "issue": 2748
+    }
+  },
+  {
+    "name": "Ramanchira Bridge",
+    "reference": "DCKSGD/5085/2021/L1",
+    "group": "ramanchira-bridge",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s38dd48d6a2e2cad213179a3992c0be53c/uploads/2022/06/2022061864.pdf",
+      "page": 1,
+      "sha256": "a3c009f66fc3c748bd69aae7a99f890318b8cb424f8c7a9d3cfe46b9de9d8cdb",
+      "listed_on": "2022-06-18",
+      "gazetted_on": "2022-06-16",
+      "issue": 1984
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s38dd48d6a2e2cad213179a3992c0be53c/uploads/2023/01/2023011269.pdf",
+        "page": 1,
+        "sha256": "f20889029528bba5546a0d27d06bf669d9c4b05e139eb1b13144015da1f61329",
+        "listed_on": "2023-01-12",
+        "gazetted_on": "2023-01-10",
+        "kind": "amendment"
+      }
+    ],
+    "declaration": {
+      "url": "https://cdn.s3waas.gov.in/s38dd48d6a2e2cad213179a3992c0be53c/uploads/2023/11/2023112282.pdf",
+      "page": 1,
+      "sha256": "82022e8ab065197c04dfa9f2ac4cd2de55ac4b531c061279eb94c53c23505c62",
+      "listed_on": "2023-11-22",
+      "gazetted_on": "2023-11-14",
+      "issue": 3665
+    }
+  },
+  {
+    "name": "Koottilathara–Manjakkadavu Bridge",
+    "reference": "DCMPM/7678/2021-LA4",
+    "group": "koottilathara-manjakkadavu-bridge",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2023/11/2023112487.pdf",
+      "page": 1,
+      "sha256": "98de92e5c7e32690d0ea87a1184c84f807d40d48433ab24056f96e7083bf7efc",
+      "listed_on": "2023-11-24",
+      "gazetted_on": "2023-11-17",
+      "issue": 3710
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2024/02/2024020716.pdf",
+        "page": 1,
+        "sha256": "ec0e31ed4f8a4e847931722634d189962f7ec34e387e9b179cbdfac9741d0b80",
+        "listed_on": "2024-02-07",
+        "gazetted_on": "2024-01-31",
+        "kind": "amendment"
+      }
+    ],
+    "declaration": {
+      "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2024/11/2024110419.pdf",
+      "page": 1,
+      "sha256": "77e575afee359fa692e14e64dea7b005099f598622dea29604d0a33d2fb99c37",
+      "listed_on": "2024-11-04",
+      "gazetted_on": "2024-10-30",
+      "issue": 3461
+    }
+  },
+  {
+    "name": "Coastal Highway, Pozhiyoor–Kovalam (Reach 1)",
+    "reference": "G.O.(P) 287/2024/RD",
+    "group": "kerala-coastal-highway",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s313fe9d84310e77f13a6d184dbf1232f3/uploads/2024/11/2024112660.pdf",
+      "page": 1,
+      "sha256": "a57e8cfe6c05242cc299570703198fd196b6a229ef2cbbd306ab826a792bf252",
+      "listed_on": "2024-11-26",
+      "gazetted_on": "2024-11-23",
+      "issue": 3730
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s313fe9d84310e77f13a6d184dbf1232f3/uploads/2025/10/17611290834576.pdf",
+        "page": 1,
+        "sha256": "4dd36aa17ed0bcc4bee1a996eca5a29d4c6541e5e4aa00bd8362748292b9c332",
+        "listed_on": "2025-10-22",
+        "gazetted_on": "2025-10-17",
+        "kind": "amendment"
+      }
+    ],
+    "declaration": {
+      "url": "https://cdn.s3waas.gov.in/s313fe9d84310e77f13a6d184dbf1232f3/uploads/2026/06/17823867042422.pdf",
+      "page": 1,
+      "sha256": "7bee0a9db8980682775f3c20fbed20e858784ecfb37fae7c9d35b374da86162d",
+      "listed_on": "2026-06-25",
+      "gazetted_on": "2026-06-22",
+      "issue": 1871
+    }
+  },
+  {
+    "name": "Nedumangad–Aruvikkara–Vellanad Road (Reach 2)",
+    "reference": "K3/574151/2023/RD",
+    "group": "nedumangad-vellanad-road",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s313fe9d84310e77f13a6d184dbf1232f3/uploads/2024/12/2024121947.pdf",
+      "page": 1,
+      "sha256": "7755b0899eea2b41fd168eb77d3d732e24c931bfa67591f1aec345d1506c849d",
+      "listed_on": "2024-12-19",
+      "gazetted_on": "2024-12-16",
+      "issue": 3991
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s313fe9d84310e77f13a6d184dbf1232f3/uploads/2025/06/2025060928.pdf",
+        "page": 1,
+        "sha256": "1d8aa454eb59e10fdb8ca18183b29b0683ece72e343fd62a8fdf2c48ff936482",
+        "listed_on": "2025-06-09",
+        "kind": "rehabilitation"
+      }
+    ],
+    "declaration": {
+      "url": "https://cdn.s3waas.gov.in/s313fe9d84310e77f13a6d184dbf1232f3/uploads/2025/07/2025070369.pdf",
+      "page": 1,
+      "sha256": "23ef3b656a03666599590c6b10a9bfdeeae898721809a495df2a9d4fe5beaec2",
+      "listed_on": "2025-07-03",
+      "gazetted_on": "2025-07-02",
+      "issue": 2417
+    }
+  },
+  {
+    "name": "Kankankadavu Regulator-cum-Bridge",
+    "reference": "DCPKD/3856/2023-C5",
+    "group": "kankankadavu-bridge",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2025/01/2025010326.pdf",
+      "page": 1,
+      "sha256": "77d20e1d5e19acb96b258699b10ff3859f414751ab8affbd5533a7b81b826ccb",
+      "listed_on": "2025-01-03",
+      "gazetted_on": "2024-12-20",
+      "issue": 4041
+    },
+    "observations": [],
+    "declaration": {
+      "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2026/02/17702773565325.pdf",
+      "page": 1,
+      "sha256": "6ddb2474ab50181ad125aace24197ef9fb3ca1061c2e7b449e22eb65e1921839",
+      "listed_on": "2026-02-05",
+      "gazetted_on": "2026-02-04",
+      "issue": 435
+    }
+  },
+  {
+    "name": "Benglamkunnu–Ovungal Mini Bypass",
+    "reference": "DCMPM/2377/2023-LA4",
+    "group": "benglamkunnu-ovungal-bypass",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2025/05/2025052774.pdf",
+      "page": 1,
+      "sha256": "62fc969ff6ddcb2c235219b4e82f342efe542c5e1e71d96525f0bbe2f57e5344",
+      "listed_on": "2025-05-27",
+      "gazetted_on": "2025-05-23",
+      "issue": 1946
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2025/09/17582716879904.pdf",
+        "page": 1,
+        "sha256": "139b7e602d8614c97f1817304d667e2a09454adf943f826c5418625f9a0a863a",
+        "listed_on": "2025-09-19",
+        "gazetted_on": "2025-09-16",
+        "kind": "amendment"
+      },
+      {
+        "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2025/11/17622546541087.pdf",
+        "page": 1,
+        "sha256": "89617de303b91e5a4649da6dbf4808c5548cde95eb77fd862f41f38c5399270a",
+        "listed_on": "2025-11-04",
+        "kind": "rehabilitation"
+      },
+      {
+        "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2026/01/17683674949967.pdf",
+        "page": 1,
+        "sha256": "086bca13be48186bee192ffb62caed66fd3fbaa32bb7fd3d5b353a17ae1ee907",
+        "listed_on": "2026-01-14",
+        "kind": "rehabilitation"
+      }
+    ],
+    "declaration": null
+  },
+  {
+    "name": "Susheelappadi Railway Overbridge",
+    "reference": "DCPKD/1375/2024-C4",
+    "group": "susheelappadi-rob",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2025/08/17540381125711.pdf",
+      "page": 1,
+      "sha256": "6e4e931d5df31ecbcafe16dac3dfe43a2d3a32fbb165393281dae4a2a29fb840",
+      "listed_on": "2025-08-01",
+      "gazetted_on": "2025-07-31",
+      "issue": 2824
+    },
+    "observations": [],
+    "declaration": {
+      "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2026/01/17690732235344.pdf",
+      "page": 1,
+      "sha256": "59a1d5051c69be1931d99ef19d642fcba9594e711dbb540c0114664204267cd8",
+      "listed_on": "2026-01-22",
+      "gazetted_on": "2026-01-21",
+      "issue": 230
+    }
+  },
+  {
+    "name": "Puravankara Wet Well Pumping Station",
+    "reference": "Kerala EOG 2025/2831",
+    "group": "kochi-iurwts",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2025/08/17556807794495.pdf",
+      "page": 1,
+      "sha256": "5e4b67dcc4984f12f4571e7c618b946bb8595d8a849dcb7e5a9861d3dd61514d",
+      "listed_on": "2025-08-20",
+      "gazetted_on": "2025-08-01",
+      "issue": 2831
+    },
+    "observations": [],
+    "declaration": {
+      "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2026/07/17828896254651.pdf",
+      "page": 1,
+      "sha256": "1d2c1d8581b7785acbf17a2bc4ae388365de1085a3bf917fe70743f66998fb14",
+      "listed_on": "2026-07-01",
+      "gazetted_on": "2026-06-30",
+      "issue": 1954
+    }
+  },
+  {
+    "name": "Kottuvally–Chemmayam Bridge Approach Road",
+    "reference": "DCEKM/6439/2021/C6",
+    "group": "kottuvally-chemmayam-bridge",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2025/09/17580222461972.pdf",
+      "page": 1,
+      "sha256": "fc94d17c28079919308ee6af68fea890752f05fe6cbcf82cd5f67aa61c9e1409",
+      "listed_on": "2025-09-16",
+      "gazetted_on": "2025-08-22",
+      "issue": 3036
+    },
+    "observations": [],
+    "declaration": null
+  }
+]

@@ -46,6 +46,23 @@ export function mapPoints(rows){
   }))
 }
 
+// A new report or a material change to any alert requires another review.
+export function reviewKey(x) {
+  const last=x.observations.at(-1)
+  return JSON.stringify([x.plan.reference,last.observed,x.observations.length,
+    status(x),soon(x),x.risk??null,
+    x.milestones?.map(m=>[m.name,m.status,soon(m),m.prediction?.percent??null])??[]])
+}
+
+export function alertAction(x) {
+  if(status(x)==='Overdue')return 'Confirm outstanding parcels and record a recovery date.'
+  const stage=x.milestones?.find(m=>soon(m)||['Overdue','Due today','Verify completion'].includes(m.status))
+  if(stage)return 'Check the source for '+stage.name+' and record a dated progress report.'
+  if(soon(x)||['Verify handover','Due today'].includes(status(x)))return 'Confirm full possession against the original deadline and record the evidence.'
+  if(status(x)==='Behind pace')return 'Check which parcels remain and reconcile the latest possession report with the plan.'
+  return 'Review the dated report before deciding whether a follow-up is needed.'
+}
+
 export function alertReason(x){
   if(status(x)==='Overdue')return 'Handover overdue'
   const stage=x.milestones?.find(m=>soon(m)||['Overdue','Due today','Verify completion'].includes(m.status))

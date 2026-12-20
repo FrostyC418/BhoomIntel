@@ -1,6 +1,7 @@
 import histories from './idukkiHistory.json' with {type:'json'}
 import review from './declarationCohort.json' with {type:'json'}
 import screening from './declarationScreening.json' with {type:'json'}
+import {declarationCoverage} from './declarationCoverage.js'
 
 export const reviewedOn = screening.reviewedOn
 
@@ -15,6 +16,19 @@ const completedHistories = histories.map(history => {
 })
 
 export const declarationCohort = [...completedHistories, ...screening.items]
+
+export function reviewDeclarationCheckpoint(row) {
+  const {observation} = row
+  return declarationCoverage({
+    originalDue: row.originalDue,
+    notice: {gazettedOn: row.initial, listedOn: row.noticeListed},
+    observation: observation?.url ? {
+      gazettedOn: observation.basis === 'Gazette publication' ? observation.availableOn : undefined,
+      listedOn: observation.listedOn,
+    } : undefined,
+    declaration: {gazettedOn: row.published},
+  }, reviewedOn)
+}
 
 export function reviewDeclaration(row, districtOnly = false) {
   if (!row.originalDue) return 'Excluded'

@@ -4,7 +4,8 @@ import cases from './idukkiHistory.json'
 import evaluation from './stageEvaluation.json'
 import comparison from './modelComparison.json'
 import history from './expandedStages.json'
-import {DeadlineReview} from './DeadlineReview.jsx'
+import {DeadlineReview, PublicDeclarationReadiness} from './DeadlineReview.jsx'
+import {AlappuzhaDeclarationReview, KozhikodeDeclarationReview} from './NoticeFirstDeclarationReview.jsx'
 
 function Link({href,children,page=1}){
   return <a href={href+'#page='+page} target="_blank" rel="noreferrer">{children}</a>
@@ -14,7 +15,10 @@ export function Research(){
   const [query,setQuery]=useState('')
   const pages=scans.items.filter(r=>[r.title,r.district,...r.dates,...r.references].join(' ').toLowerCase().includes(query.trim().toLowerCase()))
   return <section className="checks stage-history">
+    <PublicDeclarationReadiness/>
     <DeadlineReview/>
+    <KozhikodeDeclarationReview/>
+    <AlappuzhaDeclarationReview/>
     <h2>Idukki · Reviewed acquisition histories</h2>
     <p>Three cases matched by file reference and Gazette issue. Dates are publication dates. An extension changes the declaration timeline, not the final land handover date.</p>
     <div className="tablebox"><table>

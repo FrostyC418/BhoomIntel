@@ -10,6 +10,8 @@ from pydantic import BaseModel, ConfigDict, model_validator
 from acquisitions import Entry, Observation, Plan, STAGES, Text, features
 
 LEAD = timedelta(days=30)
+MIN_TRAIN_GROUPS = 30
+MIN_EVALUATED_GROUPS = 10
 
 
 class Report(BaseModel):
@@ -70,6 +72,11 @@ def evaluate(cohort, stage, cutoff, close):
             values = features(plan, max(known, key=lambda row: row.observed), due)
         candidates.append((case.group.casefold(), anchor, values, outcome))
 
+    return evaluate_snapshots(candidates, stage or "Handover", cutoff, close)
+
+
+def evaluate_snapshots(candidates, target, cutoff, close):
+    """Score a fixed chronological split of precomputed, source-dated snapshots."""
     holdout = [row for row in candidates if row[1] >= cutoff]
     held_groups = {row[0] for row in holdout}
     train = [row for row in candidates if row[1] < cutoff and row[0] not in held_groups
@@ -77,17 +84,22 @@ def evaluate(cohort, stage, cutoff, close):
     paired = [row for row in holdout if row[2] is not None and row[3] is not None]
     train_groups = len({row[0] for row in train})
     evaluated_groups = len({row[0] for row in paired})
+    train_late = sum(row[3][1] for row in train)
+    evaluated_late = sum(row[3][1] for row in paired)
     report = {
-        "protocol": 1, "target": stage or "Handover", "prediction_days_before_deadline": LEAD.days,
+        "protocol": 1, "target": target, "prediction_days_before_deadline": LEAD.days,
         "cutoff": str(cutoff), "evaluation_close": str(close), "train": len(train),
         "train_groups": train_groups, "evaluated_groups": evaluated_groups,
         "holdout": len(holdout), "holdout_with_inputs": sum(row[2] is not None for row in holdout),
         "holdout_known_outcomes": sum(row[3] is not None for row in holdout), "evaluated": len(paired),
         "evaluation_coverage": len(paired) / len(holdout) if holdout else None,
+        "train_outcomes": {"on_time": len(train) - train_late, "late": train_late},
+        "evaluated_outcomes": {"on_time": len(paired) - evaluated_late, "late": evaluated_late},
+        "minimum_groups": {"train": MIN_TRAIN_GROUPS, "evaluated": MIN_EVALUATED_GROUPS},
         "published": False,
     }
-    if (train_groups < 30 or evaluated_groups < 10
-            or any(len({row[3][1] for row in split}) < 2 for split in (train, paired))):
+    if (train_groups < MIN_TRAIN_GROUPS or evaluated_groups < MIN_EVALUATED_GROUPS
+            or not 0 < train_late < len(train) or not 0 < evaluated_late < len(paired)):
         return dict(report, status="Insufficient independent on-time and late evidence")
 
     from sklearn.linear_model import LogisticRegression

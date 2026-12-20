@@ -1,0 +1,31 @@
+{
+  "protocol": "public-declaration-v1",
+  "target": "Kerala Section 19(1) Gazette declaration",
+  "prediction_days_before_deadline": 30,
+  "cutoff": "2026-01-01",
+  "evaluation_close": "2026-12-21",
+  "train": 3,
+  "train_groups": 3,
+  "evaluated_groups": 0,
+  "holdout": 4,
+  "holdout_with_inputs": 1,
+  "holdout_known_outcomes": 2,
+  "evaluated": 0,
+  "evaluation_coverage": 0.0,
+  "train_outcomes": {
+    "on_time": 1,
+    "late": 2
+  },
+  "evaluated_outcomes": {
+    "on_time": 0,
+    "late": 0
+  },
+  "minimum_groups": {
+    "train": 30,
+    "evaluated": 10
+  },
+  "published": false,
+  "status": "Insufficient independent on-time and late evidence",
+  "screened_proceedings": 10,
+  "declared_at_or_before_checkpoint": 3
+}

@@ -4,12 +4,15 @@ Local acquisition monitor. Use only non-confidential project-level records. Defa
 
 ## Run
 
-From this folder, in separate PowerShell terminals:
+From this folder, in separate PowerShell terminals. The local release checks used Python 3.13 and Node.js 24.
 
 ```powershell
-python -m pip install -r requirements.txt
-python -m uvicorn predict_risk:app --host 127.0.0.1 --port 8000
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m uvicorn predict_risk:app --host 127.0.0.1 --port 8000
 ```
+
+For the evidence reproduction commands below, use the same virtual environment: replace `python` with `.\.venv\Scripts\python.exe` or activate the environment first.
 
 ```powershell
 Set-Location frontend
@@ -40,13 +43,23 @@ Choose Track on a public record or use Add project. Verify the total area **to a
 
 History is appended in acquisitions.sqlite3 (override BHOOMINTEL_DB). Export history as JSON before switching machines. Import accepts a JSON array of objects with plan and observations matching POST /api/acquisitions in the API docs. Duplicate references or bad records reject the batch. Export includes filtered records only; import does not preserve database IDs or upload timestamps. POST requests require X-BhoomIntel: local, a browser request guard, **not authentication**.
 
-The tracker checks deadlines against the current date in India. A past deadline with no later report requires verification, not an assumed miss. Pace uses the last report and a straight-line plan, not an ML probability. Alerts are in-app only (refresh on focus and every minute); they include deadlines within seven days. Compare states, districts and deadline quarters using known handover outcomes only.
+The tracker checks deadlines against the current date in India. A past deadline with no later report requires verification, not an assumed miss. Pace uses the last report and a straight-line plan, not an ML probability. Alerts are in-app only (refresh on focus and every minute); they include deadlines within seven days. Compare states, districts and deadline quarters using known handover outcomes only. Mark an active alert reviewed in the tracker after checking its dated report. Review is browser-session state, not an audit entry or a resolution; a new report or a changed alert requires another review.
+
+A report source entered as a standalone HTTP or HTTPS URL is clickable in alert review and report history. Plain-text citations are preserved.
 
 Optional plan fields: families, latitude and longitude (supply both coordinates or neither), and targets keyed by Notification, Survey, Objections, Declaration or Compensation. For every planned stage, every observation must include the same key under milestones, with an actual date or null if explicitly still open. Observations can include pending approvals as approvals. Only open projects with supplied locations appear on the optional OpenStreetMap view. Opening the map requests tiles for the viewed area from a third party.
 
 The ledger reports documented outcomes with an earlier observation, but does not fit models or publish probabilities. These counts are not the number of cases eligible for independent validation.
 
+### Back up and restore the ledger
+
+1. Stop the API before copying the database. Copy the file identified by BHOOMINTEL_DB (default: acquisitions.sqlite3 in the project folder) to a dated backup. If SQLite journal sidecars remain after shutdown, do not copy the database alone; use a SQLite backup tool to produce a consistent snapshot. If you use named access, keep a separate protected copy of .operators.json.
+2. Set BHOOMINTEL_DB to a **copy** of the backup and start the API on loopback. Check that representative projects show their report history, timestamps, and actors. With named access enabled, check that a viewer can read but not write. Leave the active database untouched until the copy is verified.
+3. After verification, stop the API, retain the previous database, and point BHOOMINTEL_DB to the verified copy before restarting. JSON export is useful for transferring project history, but it does not preserve audit actors or upload timestamps.
+
 ## Offline deadline validation (Phase 7)
+
+**Current step: cohort assembly, not model evaluation.** The public evidence check has 3 eligible training groups and 0 eligible evaluation groups. A separately selected, source-reviewed cohort must pass the evidence thresholds before a model is fitted or compared with the baseline. Track the remaining steps in [the Phase 7 checklist](PLAN.md#progress-checklist).
 
 The target is late completion against the **original** deadline, inclusive: actual completion on or before it is on time; later completion or a dated report explicitly still open after it is late. A lapsed deadline with no later evidence is unresolved. Evaluate each milestone and full handover separately. The statutory declaration research pilot does not substitute for a ledger milestone or handover cohort.
 
@@ -62,10 +75,28 @@ Protocol v1 takes one snapshot per proceeding, 30 days before its original deadl
 
 The evaluator never enables live forecasts. The three selected Idukki proceedings are insufficient for independent testing; Brier score, calibration and validation lead time are therefore unavailable for that pilot. Review coverage, selection bias and the resulting evidence before any future release.
 
+### Public Gazette declaration evaluation
+
+Gazette proceedings cannot use the ledger format without inventing values for land possession, compensation, or a handover target. The public evaluator instead uses reviewed Section 11(1) preliminary Gazettes, later dated progress documents, and a matched Section 19(1) declaration for the same scope. It uses the original unextended benchmark (the day before the first Gazette anniversary), not a finding of legal compliance. Review cases with a conflicting expiry or scope separately. Missing declarations remain unresolved, and handover is not the target.
+
+From the repository root, reproduce the published evidence gate:
+
+```powershell
+python validate_public_declarations.py frontend/src/publicDeclarationCohort.json --cutoff 2026-01-01 --close 2026-12-21 --check frontend/src/publicDeclarationReadiness.json
+```
+
+Review the [public cohort](frontend/src/publicDeclarationCohort.json) for the source URLs, pages, Gazette and district dates, and PDF edition hashes. Optional `--pdf-dir` verifies cached editions and page ranges; name each local file with the SHA-256 of its source URL plus `.pdf`, as in the stage PDF cache. Matching the cited issue, proceeding and scope still requires review of the source pages.
+
+The protocol uses the latest eligible observation's age at the 30-day checkpoint and the types of evidence already available (objection decisions, rehabilitation records, extensions and amendments). Gazette dates establish publication; an un-gazetted document uses its district listing date. There is no feature record if no eligible observation exists or the declaration was already public. Group isolation, the chronological cutoff, the paired historical-rate baseline and the 30/10 independent-group floors are the same as for the ledger evaluator. Later extensions never replace the original benchmark. This tool can produce offline Brier, calibration and lead-time results once its gates pass; it cannot enable a live forecast.
+
+**Result:** The reviewed sample has ten proceedings and three qualifying training groups, including Kalady Bridge, Ramanchira Bridge and Koottilathara–Manjakkadavu Bridge (one on time and two late against the original benchmark). Pozhiyoor–Kovalam's addendum was timely but its declaration was not known before the split. Of the four post-cutoff proceedings, Benglamkunnu–Ovungal has timely records but no verified declaration; the two known declarations were public before their checkpoints. There were **zero eligible evaluation pairs**. The [checked result](frontend/src/publicDeclarationReadiness.json) is a readiness decision, not an independent model comparison.
+
+The search considered 508 PDF links chosen by preliminary-notice, declaration and progress-document title rules across [Ernakulam General Projects](https://ernakulam.nic.in/en/document-category/general-projects/), [Ernakulam Metro Projects](https://ernakulam.nic.in/en/document-category/metro-projects/), [Kasaragod](https://kasargod.nic.in/en/document-category/published-documents/), [Malappuram](https://malappuram.nic.in/en/document-category/notification/), [Palakkad](https://palakkad.nic.in/en/documents/), [Thiruvananthapuram](https://trivandrum.nic.in/en/document-category/land-acquisition-details/), and [Thrissur](https://thrissur.nic.in/en/document-category/notification/). An automated Gazette issue/date pass yielded declaration links to 34 candidate initial issues in 2022–2025. Even before checking observation timing, these leads alone cannot meet the 40-group floor; some are corrections or limited-scope declarations. The search did not cover all Gazette issues, all archive pages, or alternative titles. The ten manually reviewed cases are a subset for exercising the gate, not a representative cohort.
+
 ## Verify
 
 ```powershell
-python -m unittest discover -v
+.\.venv\Scripts\python.exe -m unittest discover -v
 Set-Location frontend
 node --test src/*.test.js
 npm.cmd run lint
@@ -73,6 +104,35 @@ npm.cmd run build
 ```
 
 Tests isolate temporary databases and do not add fixture records to the local ledger.
+
+### Browser release check
+
+After building the frontend, open a separate terminal at the repository root and run the API on loopback with a new temporary ledger:
+
+```powershell
+$env:BHOOMINTEL_DB = Join-Path ([System.IO.Path]::GetTempPath()) ("bhoomintel-smoke-" + [guid]::NewGuid() + ".sqlite3")
+.\.venv\Scripts\python.exe -m uvicorn predict_risk:app --host 127.0.0.1 --port 4192
+```
+
+Open [the isolated tracker](http://127.0.0.1:4192/?tracker=1). Confirm it starts empty. In this test-only ledger, import a history with a report dated before a past target; verify that duplicate import is rejected and the old report does not establish a miss. Review the alert, then append an open report dated after the target. Verify the confirmed overdue status, the reset review state, and that export retains both reports.
+
+Stop the API and use Reconnect to check the stale-data warning and disabled writes. Verify that the Evidence Lab still opens in the loaded tab. Restart with only the Uvicorn command so the temporary database path stays the same, then check that Reconnect clears the warning and Model checks explains why forecasts are unavailable. Stop the smoke API and close its terminal when done.
+
+### Kozhikode notice-first follow-up
+
+The Evidence Lab includes a separate [Kozhikode screening snapshot](frontend/src/kozhikodeDeclarationScreening.json) selected from 2024–2025 archive entries with Section 11(1) or preliminary notification in their titles. It retains unresolved cases and groups the byte-identical Mavoor repost. Source URLs, PDF pages and edition hashes are recorded. Differently titled and unarchived notices are outside this selection.
+
+Of nine proceedings, one matched an on-time declaration (Balussery Road addendum), seven are unresolved and one was excluded for ambiguous notice scope. At the 30-day checkpoint, two observations qualify by Gazette date and one by district listing date. No proceeding pairs an eligible observation with a matched declaration. No probabilities or verified full handover outcomes are reported.
+
+### Alappuzha notice-first follow-up (21 December 2026)
+
+The [Alappuzha screening snapshot](frontend/src/alappuzhaDeclarationScreening.json) includes all five 2024–2025 entries in the bundled district archive with titles containing “11(1)” or “preliminary notification”, after excluding titles that already identified extensions or objections. Inspecting the PDFs showed that four more were extension orders. They remain in the coverage denominator, not in the declaration cohort.
+
+For Kayamkulam–Oachira LC 42, Gazette 1439 (10 April 2025) establishes the notice date and the derived 9 April 2026 unextended baseline. The Form 9 hearing notice explicitly cites that Gazette and was listed on 11 July 2025, before the 10 March 2026 checkpoint. The apparently matching Form 10 is Gazette 2862 for Cheppad–Kayamkulam LC 149, citing Gazette 995, so LC 42 remains unresolved. The snapshot pins the reviewed pages, listing dates, and PDF hashes. Run `node --test src/declarationCoverage.test.js` from the frontend to recheck the selection and chronology.
+
+The Idukki pilot's three labels qualified under its original any-pre-deadline review; none qualifies at the fixed 30-day checkpoint. The single Kozhikode label likewise lacks an eligible observation. The three screens therefore have **zero paired cases** at the Phase 7 checkpoint; they cannot supply a baseline, calibration, Brier score, or lead-time estimate. There is also no verified full-handover cohort.
+
+For handover, the [AH-48 social monitoring report](https://www.adb.org/sites/default/files/project-documents/47341/47341-002-smr-en_0.pdf) is a useful source lead, not a label. The project summary (printed p. 4) describes site handover; the December 2016 status table (printed p. 6) still lists land not handed over. Without a verified original deadline and a reconciled scope, neither record establishes an on-time or late full handover.
 
 ## Reproduce the evidence audit
 

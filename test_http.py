@@ -1,6 +1,8 @@
 ﻿"""End-to-end local API check using an isolated database and ephemeral port."""
 import json
 import socket
+import sqlite3
+from contextlib import closing
 import base64
 import predict_risk
 from accounts import digest
@@ -61,7 +63,15 @@ class ApiTest(unittest.TestCase):
                     call("/1/updates?version=1",last,"viewer")
                 self.assertEqual(err.exception.code,403)
                 call("/1/updates?version=1",last,"editor")
-                self.assertEqual(call(actor="viewer")["projects"][0]["actors"],["local","editor"])
+                ledger = call(actor="viewer")
+                self.assertEqual(ledger["projects"][0]["actors"], ["local", "editor"])
+                self.assertIsNone(ledger["projects"][0]["risk"])
+                backup = Path(tmp) / "backup.db"
+                with closing(sqlite3.connect(acquisitions.DB)) as source, closing(sqlite3.connect(backup)) as target:
+                    source.backup(target)
+                    self.assertEqual(target.execute("PRAGMA integrity_check").fetchone(), ("ok",))
+                acquisitions.DB = backup
+                self.assertEqual(call(actor="viewer")["projects"], ledger["projects"])
                 self.assertEqual(call(actor="viewer")["projects"][0]["schedule"]["status"],"Completed late")
             finally:
                 server.should_exit=True
