@@ -1,0 +1,1570 @@
+[
+  {
+    "name": "Malampuzha drinking water",
+    "reference": "DCPKD/10479/2019-C4",
+    "group": "eog-2022-158",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2022/01/2022011355.pdf",
+      "page": 1,
+      "sha256": "aedb8a9d7e98f1e6c88ebb09921c88e3946ee6a37eaecf39d22343a4eed35652",
+      "listed_on": "2022-01-13",
+      "gazetted_on": "2022-01-13",
+      "issue": 158
+    },
+    "observations": [],
+    "declaration": {
+      "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2022/11/2022111516.pdf",
+      "page": 1,
+      "sha256": "d5ad22b38c2382fa3e6517615a51996136660e6f2ec9f2b98c424e7093287772",
+      "listed_on": "2022-11-15",
+      "gazetted_on": "2022-11-14",
+      "issue": 3827
+    }
+  },
+  {
+    "name": "Vallapuzha railway overbridge",
+    "reference": "DCPKD/13474/2019-C2",
+    "group": "eog-2022-830",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2022/03/2022031654.pdf",
+      "page": 1,
+      "sha256": "a4e9fe08216857b731825cac4c686a3d318f88d461318410756438f763b6f103",
+      "listed_on": "2022-03-16",
+      "gazetted_on": "2022-03-15",
+      "issue": 830
+    },
+    "observations": [],
+    "declaration": {
+      "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2022/10/2022101394.pdf",
+      "page": 1,
+      "sha256": "193c5a546180028ed0704a3b92fce9620f757f339964dcebacdaddbd8e05db92",
+      "listed_on": "2022-10-13",
+      "gazetted_on": "2022-10-11",
+      "issue": 3465
+    }
+  },
+  {
+    "name": "Kaippalakkadavu Bridge",
+    "reference": "G4-11330/2018",
+    "group": "eog-2022-979",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2022/03/2022032556.pdf",
+      "page": 1,
+      "sha256": "1c77bc18cb1af64eb81c7325737cec86b15518db79a6e2864c9aca2505b061c1",
+      "listed_on": "2022-03-25",
+      "gazetted_on": "2022-03-23",
+      "issue": 979
+    },
+    "observations": [],
+    "declaration": null
+  },
+  {
+    "name": "Kochi Metro Phase 2, Seaport–Airport Road",
+    "reference": "C12-735/2019",
+    "group": "kochi-metro-phase-2",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2022/05/2022051265.pdf",
+      "page": 1,
+      "sha256": "b5e089f519c16b551f8c31856b4bf0903294d365553033123d4d03453d20aae2",
+      "listed_on": "2022-05-11",
+      "gazetted_on": "2022-05-10",
+      "issue": 1498
+    },
+    "observations": [],
+    "declaration": null
+  },
+  {
+    "name": "Ernakulam–Kumbalam railway doubling",
+    "reference": "G.O.(P) 150/2022/RD",
+    "group": "eog-2022-1573",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2022/05/2022052064.pdf",
+      "page": 1,
+      "sha256": "d94ce5b05ca648d860f9a0cd11c6d965a9a0dca3ecfc1f65c8e4cec962e2ca83",
+      "listed_on": "2022-05-13",
+      "gazetted_on": "2022-05-13",
+      "issue": 1573
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2022/09/2022092272.pdf",
+        "page": 1,
+        "sha256": "34860073820d3a0aaca81492fb493ee2298547d5c3f5a48a8e9cef2b1daab032",
+        "listed_on": "2022-09-15",
+        "gazetted_on": null,
+        "kind": "rehabilitation"
+      },
+      {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2023/05/2023050935.pdf",
+        "page": 1,
+        "sha256": "d04b663408e128910a341de8b42ddc4a2b95650d49dcbe9d5ef41c437bd322d4",
+        "listed_on": "2023-05-02",
+        "gazetted_on": "2023-05-02",
+        "kind": "amendment"
+      },
+      {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2023/05/2023051185.pdf",
+        "page": 2,
+        "sha256": "d560769165eb27f424c0c557dc8b82f9685e0532658eb7442bdb459a05602009",
+        "listed_on": "2023-05-09",
+        "gazetted_on": "2023-05-09",
+        "kind": "extension",
+        "revised_due": "2023-08-13"
+      }
+    ],
+    "declaration": {
+      "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2023/08/2023081692.pdf",
+      "page": 1,
+      "sha256": "4fbbe51b451db822f253bcaeac9e18265e21e3356455d8c5f99ce5e80438ee30",
+      "listed_on": "2023-08-02",
+      "gazetted_on": "2023-08-10",
+      "issue": 2673
+    }
+  },
+  {
+    "name": "Muvattupuzha Murickal Bypass",
+    "reference": "C1-5068/2021",
+    "group": "eog-2022-1571",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2022/05/2022051611.pdf",
+      "page": 1,
+      "sha256": "6e8c6dab0a3d222bcf7e48b0b28fa7f096b34cc01c21da73fa9e96930a358d45",
+      "listed_on": "2022-05-16",
+      "gazetted_on": "2022-05-13",
+      "issue": 1571
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2023/02/2023021319.pdf",
+        "page": 1,
+        "sha256": "2df78cf532ab01813efdc445530f384bc4b9fb01b89d17d0505dc3eff8b04c56",
+        "listed_on": "2023-01-25",
+        "gazetted_on": null,
+        "kind": "rehabilitation"
+      }
+    ],
+    "declaration": {
+      "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2023/09/2023091214.pdf",
+      "page": 2,
+      "sha256": "e051f8956bc26ea37a59617afb3381cc3b2cbfe7de7deb812230a60272e7101a",
+      "listed_on": "2023-09-01",
+      "gazetted_on": "2023-09-01",
+      "issue": 2845
+    }
+  },
+  {
+    "name": "Uppala railway overbridge, LC 288",
+    "reference": "DCKSGD/11320/2019/L1",
+    "group": "eog-2022-1754",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s38dd48d6a2e2cad213179a3992c0be53c/uploads/2022/06/2022060281.pdf",
+      "page": 1,
+      "sha256": "9414840032d978ecdca5dd8a108b4880c6750f2f224dba671927535d32bab2db",
+      "listed_on": "2022-05-28",
+      "gazetted_on": "2022-05-28",
+      "issue": 1754
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s38dd48d6a2e2cad213179a3992c0be53c/uploads/2023/01/2023011238.pdf",
+        "page": 1,
+        "sha256": "4524a72d16319b6af612567addde67d1b6acc21d3eac2824d88c94534542c964",
+        "listed_on": "2023-01-12",
+        "gazetted_on": "2023-01-10",
+        "kind": "amendment"
+      },
+      {
+        "url": "https://cdn.s3waas.gov.in/s38dd48d6a2e2cad213179a3992c0be53c/uploads/2023/12/2023122113.pdf",
+        "page": 1,
+        "sha256": "f877571edff81435bfc114975c053e69aaba14c6803da7370195960578cf6a46",
+        "listed_on": "2023-12-21",
+        "gazetted_on": null,
+        "kind": "rehabilitation"
+      },
+      {
+        "url": "https://cdn.s3waas.gov.in/s38dd48d6a2e2cad213179a3992c0be53c/uploads/2023/06/2023062669.pdf",
+        "page": 2,
+        "sha256": "b09a2be43e45d05805b92fe59938956a056f3f1c80ee1132aa437c8f7d9e74aa",
+        "listed_on": "2023-06-26",
+        "gazetted_on": "2023-06-24",
+        "kind": "extension",
+        "revised_due": "2023-11-27"
+      }
+    ],
+    "declaration": null
+  },
+  {
+    "name": "Kumbalangi–Keltron Ferry Bridge",
+    "reference": "C5-5805/2020",
+    "group": "eog-2022-1765",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2022/06/2022060131.pdf",
+      "page": 1,
+      "sha256": "438c56b5d1bbb2e53a2a445b13df2644e93f95a60f275ee2f3220763c8d80afe",
+      "listed_on": "2022-06-01",
+      "gazetted_on": "2022-05-30",
+      "issue": 1765
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2023/05/2023051058.pdf",
+        "page": 1,
+        "sha256": "5642e0f56cae528de526b7c8249d9578daf4b59b86d084a56bcd34954140813a",
+        "listed_on": "2023-04-28",
+        "gazetted_on": "2023-05-09",
+        "kind": "amendment"
+      },
+      {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2023/06/2023060127.pdf",
+        "page": 2,
+        "sha256": "a61ec149caa47efbaeccc43b9333444e2861e2eed77876dd953bad1d0da93bb5",
+        "listed_on": "2023-05-27",
+        "gazetted_on": "2023-05-27",
+        "kind": "extension",
+        "revised_due": "2023-11-29"
+      }
+    ],
+    "declaration": {
+      "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2023/06/2023060124.pdf",
+      "page": 2,
+      "sha256": "71c01a3b902967f39526742af0be1eacf2671cd0271b6c6a17e93e31801ae999",
+      "listed_on": "2023-05-29",
+      "gazetted_on": "2023-05-29",
+      "issue": 1785
+    }
+  },
+  {
+    "name": "Oottara railway overbridge and river bridge",
+    "reference": "DCPKD/737/2021-C2",
+    "group": "eog-2022-2018",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2022/06/2022062032.pdf",
+      "page": 1,
+      "sha256": "d6d9da94336b36fc4398a94404588c99e8fd810175f0bc4b1cf3ab6ab143ef26",
+      "listed_on": "2022-06-20",
+      "gazetted_on": "2022-06-18",
+      "issue": 2018
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2023/06/2023061475.pdf",
+        "page": 1,
+        "sha256": "ba1d7cc4804a503f7a75817a439c0ebe62b05a2cac490a18882661117a5d8d8c",
+        "listed_on": "2023-06-14",
+        "gazetted_on": null,
+        "kind": "rehabilitation"
+      }
+    ],
+    "declaration": {
+      "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2023/06/2023062022.pdf",
+      "page": 1,
+      "sha256": "bd085324406b229e9ef213f83ac2bb7d2729953d3c053b6edd2e272df1c1d2d9",
+      "listed_on": "2023-06-20",
+      "gazetted_on": "2023-06-15",
+      "issue": 2016
+    }
+  },
+  {
+    "name": "Parali–Mankara railway overbridge",
+    "reference": "DCPKD/6093/2019-C2",
+    "group": "eog-2022-2014",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2022/06/2022062067.pdf",
+      "page": 1,
+      "sha256": "38e70d426ee97fbe921cf434dcd2a1c8065526ef596c3e9a1858ddfe74ec8ca4",
+      "listed_on": "2022-06-20",
+      "gazetted_on": "2022-06-18",
+      "issue": 2014
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2023/02/2023020996.pdf",
+        "page": 1,
+        "sha256": "81e871e2450cff6eaa1d78e6e87fab360e85213bbcc824a6ecb9517084eaabfa",
+        "listed_on": "2023-02-09",
+        "gazetted_on": null,
+        "kind": "rehabilitation"
+      },
+      {
+        "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2023/05/2023052288.pdf",
+        "page": 2,
+        "sha256": "8f9262f22da781a20eb2b0ade6ea20b6a7c9622936128e3c6e1d17c18399b29e",
+        "listed_on": "2023-05-22",
+        "gazetted_on": "2023-05-20",
+        "kind": "extension",
+        "revised_due": "2023-12-18"
+      },
+      {
+        "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2023/12/2023121811.pdf",
+        "page": 2,
+        "sha256": "0df3ee5f2a7959a12a5efee024500fa233ea0ab81f5eed0789e40a3bdd809783",
+        "listed_on": "2023-12-18",
+        "gazetted_on": "2023-12-13",
+        "kind": "extension",
+        "revised_due": "2024-06-18"
+      },
+      {
+        "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2024/09/2024092677.pdf",
+        "page": 2,
+        "sha256": "9ce7a529fcb18cc7ce091535cd60bbb03f820478a7e6e7d760989893c66cd048",
+        "listed_on": "2024-09-26",
+        "gazetted_on": "2024-08-17",
+        "kind": "extension",
+        "revised_due": "2024-12-18"
+      }
+    ],
+    "declaration": {
+      "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2025/05/2025051669.pdf",
+      "page": 1,
+      "sha256": "92fa629dfc1ae8f2feb335db381ce4944954d07dcd927f18192f5c0efde26b15",
+      "listed_on": "2025-05-16",
+      "gazetted_on": "2025-05-14",
+      "issue": 1813
+    }
+  },
+  {
+    "name": "Alathur drinking water",
+    "reference": "DCPKD/14033/2019-C4",
+    "group": "eog-2022-2006",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2022/06/2022062176.pdf",
+      "page": 1,
+      "sha256": "dd215f5bc7c98bef71b88dcf05ed8a0399a5e3ffa2af67c2dc3e9406bfbfb8a8",
+      "listed_on": "2022-06-21",
+      "gazetted_on": "2022-06-17",
+      "issue": 2006
+    },
+    "observations": [],
+    "declaration": {
+      "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2023/06/2023061764.pdf",
+      "page": 1,
+      "sha256": "c9b85583936ae428ab3b0c730b765f47d9382ed9d509e085ff30a05c26290e3d",
+      "listed_on": "2023-06-17",
+      "gazetted_on": "2023-06-15",
+      "issue": 2011
+    }
+  },
+  {
+    "name": "KBIC Pudussery Phase 3",
+    "reference": "G.O.(P) 209/2022/RD",
+    "group": "kbic",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2022/08/2022080358.pdf",
+      "page": 1,
+      "sha256": "7ce574fff73e8a674a427cfaafe3f1a7d00cfb3cf85459af6b16683a744ed701",
+      "listed_on": "2022-08-03",
+      "gazetted_on": "2022-07-30",
+      "issue": 2506
+    },
+    "observations": [],
+    "declaration": null
+  },
+  {
+    "name": "Nedumbrakkad Bridge",
+    "reference": "Kerala EOG 2022/2973",
+    "group": "eog-2022-2973",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2022/09/2022090290.pdf",
+      "page": 1,
+      "sha256": "3a3427267b7855348991fa22fb91b16319ab4671f4b389612d42e2b9c5d91882",
+      "listed_on": "2022-09-02",
+      "gazetted_on": "2022-08-31",
+      "issue": 2973
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2023/02/2023020851.pdf",
+        "page": 1,
+        "sha256": "feec6c54029146038f777ff7f71ae1ed25e6e2aa63800e9c953f005b7e0e4559",
+        "listed_on": "2023-02-08",
+        "gazetted_on": null,
+        "kind": "objections"
+      }
+    ],
+    "declaration": {
+      "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2023/07/2023072060.pdf",
+      "page": 1,
+      "sha256": "bec76284459e83366d4e99a4bcb84e77a656484941277b5d1c1ccde3f135b346",
+      "listed_on": "2023-07-20",
+      "gazetted_on": "2023-07-12",
+      "issue": 2290
+    }
+  },
+  {
+    "name": "Vypin fish landing centre access and parking",
+    "reference": "C7-9221/2017/DCEKM",
+    "group": "eog-2022-3192",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2022/09/2022092447.pdf",
+      "page": 1,
+      "sha256": "2a010187136778ec24d7511d7e38d358b56ab1cebd439789ceb9b3955b9649f2",
+      "listed_on": "2022-09-19",
+      "gazetted_on": "2022-09-19",
+      "issue": 3192
+    },
+    "observations": [],
+    "declaration": {
+      "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2024/03/2024030491.pdf",
+      "page": 2,
+      "sha256": "a832f1043336fdaf203c5c70e87172c4ed2fb54ee94eed6af571990bfb15c71a",
+      "listed_on": "2024-03-02",
+      "gazetted_on": "2024-03-02",
+      "issue": 794
+    }
+  },
+  {
+    "name": "Olavara railway overbridge, LC 262",
+    "reference": "B 426/2021",
+    "group": "eog-2022-3250",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s38dd48d6a2e2cad213179a3992c0be53c/uploads/2022/09/2022092897.pdf",
+      "page": 1,
+      "sha256": "7e63b0f9975a7edd048c7e94b34b6f1ba63387e61606dc4d83ca0eca1d8b1364",
+      "listed_on": "2022-09-27",
+      "gazetted_on": "2022-09-22",
+      "issue": 3250
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s38dd48d6a2e2cad213179a3992c0be53c/uploads/2022/10/2022101979.pdf",
+        "page": 1,
+        "sha256": "3342e381e0b01e8fc535da274700cadadf3d4d6116d3223ae4c4d246a098d9ad",
+        "listed_on": "2022-10-18",
+        "gazetted_on": "2022-10-14",
+        "kind": "amendment"
+      },
+      {
+        "url": "https://cdn.s3waas.gov.in/s38dd48d6a2e2cad213179a3992c0be53c/uploads/2024/01/2024013074.pdf",
+        "page": 1,
+        "sha256": "1b2a539f47a0a75f6b44c6d599cead3b86e5e61d88ef5da4a5105d60efac8795",
+        "listed_on": "2024-01-30",
+        "gazetted_on": null,
+        "kind": "rehabilitation"
+      }
+    ],
+    "declaration": {
+      "url": "https://cdn.s3waas.gov.in/s38dd48d6a2e2cad213179a3992c0be53c/uploads/2026/03/17740857459153.pdf",
+      "page": 1,
+      "sha256": "bc5f0f30edd8d8534bbc78ca8a400571fee3f8937850ec32b70627f29c3b9605",
+      "listed_on": "2026-03-21",
+      "gazetted_on": "2026-03-17",
+      "issue": 1261
+    }
+  },
+  {
+    "name": "Koduvayur Bypass",
+    "reference": "DCPKD/1333/2019",
+    "group": "eog-2022-3358",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2022/10/2022100172.pdf",
+      "page": 1,
+      "sha256": "d176bbb7c7ec2155e9af1b368c06f663384c021ca47706788518d3e8c22d9eb2",
+      "listed_on": "2022-10-01",
+      "gazetted_on": "2022-09-30",
+      "issue": 3358
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2024/02/2024020878.pdf",
+        "page": 1,
+        "sha256": "2f96a55360972ae6cdd7eddf6d16ea8953e6147a3a98431fbc181afd7601b475",
+        "listed_on": "2024-02-08",
+        "gazetted_on": null,
+        "kind": "rehabilitation"
+      }
+    ],
+    "declaration": {
+      "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2026/05/17785767261467.pdf",
+      "page": 1,
+      "sha256": "5dda5de8610c370bca41b424851fe37f9af155bf9b7f4c43e4bfcedcc311c593",
+      "listed_on": "2026-05-12",
+      "gazetted_on": "2026-03-19",
+      "issue": 1286
+    }
+  },
+  {
+    "name": "Nileshwar Raja Road widening",
+    "reference": "DCKSGD/7173/2020/L1",
+    "group": "eog-2022-3468",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s38dd48d6a2e2cad213179a3992c0be53c/uploads/2022/10/2022101896.pdf",
+      "page": 1,
+      "sha256": "a17515a793ed9d8d5e0d73be8461506b0212809d707da9e34484c047857e6dae",
+      "listed_on": "2022-10-12",
+      "gazetted_on": "2022-10-11",
+      "issue": 3468
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s38dd48d6a2e2cad213179a3992c0be53c/uploads/2023/12/2023120686.pdf",
+        "page": 1,
+        "sha256": "2f1740d1034b6c93a1d43186fa3d2a7decfb03bd8559869a17e406c97db47ded",
+        "listed_on": "2023-12-06",
+        "gazetted_on": "2023-11-29",
+        "kind": "amendment"
+      },
+      {
+        "url": "https://cdn.s3waas.gov.in/s38dd48d6a2e2cad213179a3992c0be53c/uploads/2024/01/2024013133.pdf",
+        "page": 1,
+        "sha256": "1f04684ce139e4a2fe52dc7faafe9c8bea8137a9e7639376866c938733064c76",
+        "listed_on": "2024-01-30",
+        "gazetted_on": null,
+        "kind": "rehabilitation"
+      }
+    ],
+    "declaration": {
+      "url": "https://cdn.s3waas.gov.in/s38dd48d6a2e2cad213179a3992c0be53c/uploads/2026/06/17819319977978.pdf",
+      "page": 8,
+      "sha256": "1eb508ead26ebdcb0ad10d322320b24fdc86400dcabc3bbaaa0f2b2182387c76",
+      "listed_on": "2026-06-20",
+      "gazetted_on": "2026-05-23",
+      "issue": 1650
+    }
+  },
+  {
+    "name": "Mannathikadavu Bridge",
+    "reference": "DCPKD/3914/2018",
+    "group": "eog-2022-4216",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2022/12/2022121467.pdf",
+      "page": 1,
+      "sha256": "bc17341a32c86a1d34ec35989a7392c0a8cd378959719e5474b167a62a650169",
+      "listed_on": "2022-12-14",
+      "gazetted_on": "2022-12-12",
+      "issue": 4216
+    },
+    "observations": [],
+    "declaration": null
+  },
+  {
+    "name": "Moolampilly–Pizhala link road",
+    "reference": "C4-2596/2021",
+    "group": "eog-2022-4295",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2022/12/2022122250.pdf",
+      "page": 1,
+      "sha256": "6bd48575dce3709a302fd68e0916df033541b7df9053500bcff572ff6161e81e",
+      "listed_on": "2022-12-22",
+      "gazetted_on": "2022-12-17",
+      "issue": 4295
+    },
+    "observations": [],
+    "declaration": {
+      "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2024/03/2024031161.pdf",
+      "page": 1,
+      "sha256": "1dadfdf7bfde95695d12ead15f0594a8572006e9c62911d655d6f48c74819f62",
+      "listed_on": "2024-03-04",
+      "gazetted_on": "2024-03-05",
+      "issue": 825
+    }
+  },
+  {
+    "name": "South Trikaripur railway overbridge, LC 264",
+    "reference": "DCKSGD/11293/2019",
+    "group": "eog-2023-295",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s38dd48d6a2e2cad213179a3992c0be53c/uploads/2023/01/2023012739.pdf",
+      "page": 1,
+      "sha256": "ab0ca15785fbd17a1b7fbb7ee4a49bd5fdba5afadc04cee1fe1bb418e7f1fe55",
+      "listed_on": "2023-01-27",
+      "gazetted_on": "2023-01-25",
+      "issue": 295
+    },
+    "observations": [],
+    "declaration": null
+  },
+  {
+    "name": "Infopark Phase 2 four-lane access road",
+    "reference": "C6-7899/2021/DCEKM",
+    "group": "eog-2023-410",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2023/02/2023021527.pdf",
+      "page": 1,
+      "sha256": "0c8675ab54862934ee177f57cde30734f6fe05d9616c8bc7b9624e8213676e34",
+      "listed_on": "2023-02-02",
+      "gazetted_on": "2023-02-03",
+      "issue": 410
+    },
+    "observations": [],
+    "declaration": {
+      "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2023/11/20231124100.pdf",
+      "page": 2,
+      "sha256": "77e0b4ab40c2de30ddf5193077ede803c708653a5fcee51a8a5a94a4481046fe",
+      "listed_on": "2023-11-22",
+      "gazetted_on": "2023-11-22",
+      "issue": 3747
+    }
+  },
+  {
+    "name": "Kanacheri Bridge",
+    "reference": "G3/1785/2022",
+    "group": "eog-2023-625",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2023/02/2023022341.pdf",
+      "page": 1,
+      "sha256": "82da51ae9eaa0d5371cb3c22d98e8ecb2ae90a71b6e8fa8aa35492e80d9eab89",
+      "listed_on": "2023-02-23",
+      "gazetted_on": "2023-02-21",
+      "issue": 625
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2023/09/2023093023.pdf",
+        "page": 1,
+        "sha256": "edb98549f00444a9bfc46710e431bfb0b5cd57ac2c21b3099c457c24b178d211",
+        "listed_on": "2023-09-30",
+        "gazetted_on": null,
+        "kind": "rehabilitation"
+      },
+      {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2024/10/2024101854.pdf",
+        "page": 2,
+        "sha256": "fb0c214fa394a48b75d9d26b907c0c90e0a643016cc9b518dfc37990a8c68f13",
+        "listed_on": "2024-10-18",
+        "gazetted_on": "2024-10-10",
+        "kind": "extension",
+        "revised_due": "2025-02-20"
+      }
+    ],
+    "declaration": null
+  },
+  {
+    "name": "Mudikode Bridge",
+    "reference": "C 324/21",
+    "group": "eog-2023-1348",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2023/04/2023041920.pdf",
+      "page": 1,
+      "sha256": "f3fe2840e06f9acb0fc98c4a654b7371aacc055e4cc30863b4293b2ec0f23c6e",
+      "listed_on": "2023-04-19",
+      "gazetted_on": "2023-04-17",
+      "issue": 1348
+    },
+    "observations": [],
+    "declaration": null
+  },
+  {
+    "name": "Vayalar Junction–Pallippuram Infopark road/bridge",
+    "reference": "DCALP/7434/2023-G4",
+    "group": "vayalar-pallippuram-road-bridge",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2023/09/2023090432.pdf",
+      "page": 1,
+      "sha256": "03db4db7b253668f8ea03a58df1754d6e898eb76b41894456d4351d23906b84b",
+      "listed_on": "2023-09-04",
+      "gazetted_on": "2023-08-23",
+      "issue": 2787
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2023/09/2023090431.pdf",
+        "page": 1,
+        "sha256": "848555b75ec1bf85cbba231506150b6ae4e6fc8a04153625286162a0d0bcc4ab",
+        "listed_on": "2023-09-04",
+        "gazetted_on": "2023-09-01",
+        "kind": "amendment"
+      }
+    ],
+    "declaration": null
+  },
+  {
+    "name": "KBIC Pudussery Central",
+    "reference": "G.O.(P) 198/2023/RD",
+    "group": "kbic",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2023/09/2023092149.pdf",
+      "page": 1,
+      "sha256": "5a00f4257a7c07d6b8696d603181282bc22745a44623dccbf53c03ae7c116b50",
+      "listed_on": "2023-09-21",
+      "gazetted_on": "2023-08-21",
+      "issue": 2759
+    },
+    "observations": [],
+    "declaration": null
+  },
+  {
+    "name": "Chalechira Bridge",
+    "reference": "Kerala EOG 2023/3104",
+    "group": "eog-2023-3104",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2023/09/2023092617.pdf",
+      "page": 1,
+      "sha256": "84fea8e8bd7071a782e1ca19b531fa1dc6b85e66556171973b01137becc4fc82",
+      "listed_on": "2023-09-26",
+      "gazetted_on": "2023-09-21",
+      "issue": 3104
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2024/01/2024010920.pdf",
+        "page": 1,
+        "sha256": "10e28e70b7b2ad2d11e56f4083614d83ec14bcd816dcbc9dea40180bff5bca42",
+        "listed_on": "2024-01-09",
+        "gazetted_on": null,
+        "kind": "objections"
+      },
+      {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2025/04/2025042453.pdf",
+        "page": 1,
+        "sha256": "5abdce851fe1e3cdccbad7ead99c7c3601556b236cba0ce4dac89ea3663370a0",
+        "listed_on": "2025-04-24",
+        "gazetted_on": null,
+        "kind": "rehabilitation"
+      },
+      {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2025/04/2025040748.pdf",
+        "page": 2,
+        "sha256": "60eaad9ab214d097c72438cee8bfc8bb222f3e43c8e7b72e04a9b09833077668",
+        "listed_on": "2025-04-07",
+        "gazetted_on": "2025-04-01",
+        "kind": "extension",
+        "revised_due": "2025-09-20"
+      },
+      {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2025/10/17594884041577.pdf",
+        "page": 2,
+        "sha256": "e8c4ffaa1516e281c3d4467d749baceb04f600392106b9970d4cbc01a9991847",
+        "listed_on": "2025-10-03",
+        "gazetted_on": "2025-09-23",
+        "kind": "extension",
+        "revised_due": "2026-03-20"
+      },
+      {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2026/03/17724344986325.pdf",
+        "page": 2,
+        "sha256": "849b1f90c15944048a615436d239dce86bb96a117dac7c91fca5e90fb8642a58",
+        "listed_on": "2026-03-02",
+        "gazetted_on": "2026-02-18",
+        "kind": "extension",
+        "revised_due": "2026-09-20"
+      }
+    ],
+    "declaration": null
+  },
+  {
+    "name": "Chendamangalam–Mattupuram Bridge approach",
+    "reference": "C6-4051/2023/DCEKM",
+    "group": "eog-2023-3460",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2023/10/2023102879.pdf",
+      "page": 1,
+      "sha256": "5b97590c669a81f15edba462555973a6cb5946c2b81d60f8cb0bd55b3129c2f8",
+      "listed_on": "2023-10-18",
+      "gazetted_on": "2023-10-27",
+      "issue": 3460
+    },
+    "observations": [],
+    "declaration": {
+      "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2025/07/17527523349715.pdf",
+      "page": 1,
+      "sha256": "18ceb602ebbe0d3c565c7734f972e06ca1417420de259bfefe94f1e22e4d99e1",
+      "listed_on": "2025-07-17",
+      "gazetted_on": "2025-07-15",
+      "issue": 2607
+    }
+  },
+  {
+    "name": "Rowing track and sports hostel",
+    "reference": "G5-8124/2018",
+    "group": "rowing-track-hostel",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2023/10/2023102684.pdf",
+      "page": 1,
+      "sha256": "f6eac35c5e718612d84af60b741f191572677a15502fc7a72f496481cc1292f4",
+      "listed_on": "2023-10-26",
+      "gazetted_on": "2023-10-21",
+      "issue": 3416
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2025/04/2025041532.pdf",
+        "page": 2,
+        "sha256": "a71fb3f1c13e68417f299767453a801b4811b588ea1053afe68cdd6219bbec40",
+        "listed_on": "2025-04-15",
+        "gazetted_on": "2025-04-01",
+        "kind": "extension",
+        "revised_due": "2025-04-20"
+      }
+    ],
+    "declaration": null
+  },
+  {
+    "name": "Kochi Metro Phase 2, J.L.N. Stadium–Kakkanad Infopark",
+    "reference": "C12-1171/22",
+    "group": "kochi-metro-phase-2",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2023/11/2023110297.pdf",
+      "page": 1,
+      "sha256": "b2f580bc9a50c9dfad2f4219e025278dc40def7b28402397eba13c6557d34532",
+      "listed_on": "2023-10-31",
+      "gazetted_on": "2023-10-31",
+      "issue": 3507
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2024/07/2024072688.pdf",
+        "page": 1,
+        "sha256": "e4310da6b37ec78cd8b740cef5a3c622e8149689486abb2b1638ee167fe04d77",
+        "listed_on": "2024-07-25",
+        "gazetted_on": "2024-07-25",
+        "kind": "amendment"
+      }
+    ],
+    "declaration": null
+  },
+  {
+    "name": "Kootamvathukal Bridge",
+    "reference": "Kerala EOG 2023/3617",
+    "group": "eog-2023-3617",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2023/11/2023111372.pdf",
+      "page": 1,
+      "sha256": "8871364b0f4b9c7b392a3606b3eaa3b733d4a9b1dcd690399db187cf1cd3ceed",
+      "listed_on": "2023-11-13",
+      "gazetted_on": "2023-11-09",
+      "issue": 3617
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2024/08/2024080965.pdf",
+        "page": 1,
+        "sha256": "ecee273f071f279079efd14c59c3ef8ab30fa48f4a525bfc4034022c95f7d1f2",
+        "listed_on": "2024-08-09",
+        "gazetted_on": null,
+        "kind": "objections"
+      },
+      {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2024/11/2024111938-1.pdf",
+        "page": 2,
+        "sha256": "cc64087163704345ecfd4f689d5814c5921789ec78d78f9b8580726565fba2f2",
+        "listed_on": "2024-11-19",
+        "gazetted_on": "2024-11-02",
+        "kind": "extension",
+        "revised_due": "2025-05-08"
+      }
+    ],
+    "declaration": null
+  },
+  {
+    "name": "Nairthodu Bridge",
+    "reference": "29/2021",
+    "group": "eog-2023-3726",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2023/11/2023112218.pdf",
+      "page": 1,
+      "sha256": "a48e4f6a7eb2d1881da1ef0c97a2f469ade291d779d1ae941bf11d8c0790da49",
+      "listed_on": "2023-11-22",
+      "gazetted_on": "2023-11-18",
+      "issue": 3726
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2025/07/17537674989960.pdf",
+        "page": 1,
+        "sha256": "000369b06bf85281879f9af9d9773a920f9079685a7692e1f689d0c448c0937d",
+        "listed_on": "2025-07-29",
+        "gazetted_on": null,
+        "kind": "rehabilitation"
+      }
+    ],
+    "declaration": {
+      "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2025/09/17581052047794.pdf",
+      "page": 1,
+      "sha256": "f9a185a8fb07066cbc63e1801a8d868809668da064b0ec36ed167344d690b6b9",
+      "listed_on": "2025-09-17",
+      "gazetted_on": "2025-09-15",
+      "issue": 3267
+    }
+  },
+  {
+    "name": "Panambalam Bridge",
+    "reference": "267/2022",
+    "group": "eog-2023-3725",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2023/11/2023112331.pdf",
+      "page": 1,
+      "sha256": "905ebf963e758cc5c6339bc3694d13ae63eaa35789c3f8e9bb6174e2442027c1",
+      "listed_on": "2023-11-23",
+      "gazetted_on": "2023-11-18",
+      "issue": 3725
+    },
+    "observations": [],
+    "declaration": null
+  },
+  {
+    "name": "Chakkulathukadav Bridge",
+    "reference": "Kerala EOG 2023/3907",
+    "group": "eog-2023-3907",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2023/12/2023120450.pdf",
+      "page": 1,
+      "sha256": "d0af5c89ad4e54dbe265d3563402ec991b31eca9ec915342eb64ff9060943345",
+      "listed_on": "2023-12-04",
+      "gazetted_on": "2023-12-01",
+      "issue": 3907
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2024/09/2024091884.pdf",
+        "page": 1,
+        "sha256": "dcbeabb10dd469d0fada5eb595bdd525cb4982a50f53adf02a47a918001c376f",
+        "listed_on": "2024-09-18",
+        "gazetted_on": null,
+        "kind": "objections"
+      },
+      {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2025/05/2025051338.pdf",
+        "page": 2,
+        "sha256": "dbc3e868ff50d29ddc515af5cbb2cc99042303a962e8a1bbf1c87a7659b516a6",
+        "listed_on": "2025-05-13",
+        "gazetted_on": "2025-04-30",
+        "kind": "extension",
+        "revised_due": "2025-05-30"
+      }
+    ],
+    "declaration": null
+  },
+  {
+    "name": "Anjudi–Kundungal Bridge",
+    "reference": "16/2021",
+    "group": "eog-2023-4000",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2023/12/2023122722.pdf",
+      "page": 1,
+      "sha256": "cd46413250cd51698622ffb6044dfcdd93672b44ec2d7e37785fcdeeb8bdf205",
+      "listed_on": "2023-12-27",
+      "gazetted_on": "2023-12-08",
+      "issue": 4000
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2025/08/17555189778819.pdf",
+        "page": 1,
+        "sha256": "148ede69690c9640318afe95559d2779360fd5f0b07e4a044965cf6f85f8db88",
+        "listed_on": "2025-08-18",
+        "gazetted_on": null,
+        "kind": "rehabilitation"
+      }
+    ],
+    "declaration": {
+      "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2025/09/17579276892610.pdf",
+      "page": 1,
+      "sha256": "306bcfa48fedcdcf100afd1aa020d1fd90a78725393a35b549dd3443cb3fcbd5",
+      "listed_on": "2025-09-15",
+      "gazetted_on": "2025-09-11",
+      "issue": 3235
+    }
+  },
+  {
+    "name": "Nilambur Bypass",
+    "reference": "G.O.(P) 8/2024/RD",
+    "group": "eog-2024-86",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2024/01/2024010990.pdf",
+      "page": 1,
+      "sha256": "d99170359e70bd64a88dc832a5af3bd5b5c1ba0ef0213896d75f0b639b98c1d9",
+      "listed_on": "2024-01-09",
+      "gazetted_on": "2024-01-06",
+      "issue": 86
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2025/11/17634656923909.pdf",
+        "page": 1,
+        "sha256": "c09c1798cdb277c884c9caba360100687721b16dbbdc457a0567405671c86a41",
+        "listed_on": "2025-11-18",
+        "gazetted_on": null,
+        "kind": "rehabilitation"
+      }
+    ],
+    "declaration": {
+      "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2025/12/17667324483309.pdf",
+      "page": 1,
+      "sha256": "d44fd1c9777b696710984cb858c9ef4008418949735096482f78951b4c47c4bf",
+      "listed_on": "2025-12-26",
+      "gazetted_on": "2025-12-19",
+      "issue": 4286
+    }
+  },
+  {
+    "name": "Nilambur Government Arts and Science College",
+    "reference": "G.O.(P) 135/2024/RD",
+    "group": "eog-2024-1975",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2024/06/2024062684.pdf",
+      "page": 1,
+      "sha256": "b6380c15596f722d6397f2d77077b4a3db935aeeb39ecc8be1d5e57fded83b1d",
+      "listed_on": "2024-06-26",
+      "gazetted_on": "2024-06-22",
+      "issue": 1975
+    },
+    "observations": [],
+    "declaration": {
+      "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2025/07/17537667791787.pdf",
+      "page": 1,
+      "sha256": "615171d97bb2e58d41281ba46781e3076bb7cfa4e06cc0d536a3c45256e1bb99",
+      "listed_on": "2025-07-29",
+      "gazetted_on": "2025-07-25",
+      "issue": 2756
+    }
+  },
+  {
+    "name": "Edathala–Pongattussery road",
+    "reference": "DCEKM/1780/2022",
+    "group": "eog-2024-2327",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2024/08/2024080222.pdf",
+      "page": 1,
+      "sha256": "85610d35fcf8cc01506b00f0253c559696c4b66dd5460af72963868e0d921087",
+      "listed_on": "2024-07-18",
+      "gazetted_on": "2024-07-18",
+      "issue": 2327
+    },
+    "observations": [],
+    "declaration": null
+  },
+  {
+    "name": "Kureekad railway overbridge",
+    "reference": "C4-9138/22/DCEKM",
+    "group": "eog-2024-2325",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2024/08/2024080261.pdf",
+      "page": 1,
+      "sha256": "c4324a02f926e74f5fca55f7b7990920d2f12844b0876ee2cab1321aa276999d",
+      "listed_on": "2024-07-18",
+      "gazetted_on": "2024-07-18",
+      "issue": 2325
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2025/08/17546458993725.pdf",
+        "page": 1,
+        "sha256": "1f5b47428198498d26a329293bb40ac28f453fd4d6625f16772d508c3d226e3a",
+        "listed_on": "2025-08-08",
+        "gazetted_on": null,
+        "kind": "rehabilitation"
+      }
+    ],
+    "declaration": null
+  },
+  {
+    "name": "Oradampalam–Vylongara Bypass",
+    "reference": "DCMPM/11470/2018-LA3",
+    "group": "oradampalam-vylongara",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2024/08/2024080754.pdf",
+      "page": 1,
+      "sha256": "77443718b28a9567eb902c906eef24f29779635fbcc5dc507e11c6112630f502",
+      "listed_on": "2024-08-07",
+      "gazetted_on": "2024-08-05",
+      "issue": 2530
+    },
+    "observations": [],
+    "declaration": {
+      "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2025/08/17564674574591.pdf",
+      "page": 1,
+      "sha256": "7d7451c9dc8501625ef3fe89cb3dbb55dfa4e4267770158449f4917dcac2e887",
+      "listed_on": "2025-08-29",
+      "gazetted_on": "2025-08-22",
+      "issue": 3042
+    }
+  },
+  {
+    "name": "Mankombu Flyover",
+    "reference": "G3/12114/2023",
+    "group": "eog-2024-2587",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2024/08/2024081693.pdf",
+      "page": 1,
+      "sha256": "3bb82a097d85594bc4ea6dc0e8a7852f1f8ab5bd89ea8f10d9b971d03f8825c1",
+      "listed_on": "2024-08-16",
+      "gazetted_on": "2024-08-08",
+      "issue": 2587
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2025/05/2025051262.pdf",
+        "page": 1,
+        "sha256": "0ef8cc2ba6c67e1aadf7ee7296d851b81e82f25c589ee355e2f1c2ceeed874d1",
+        "listed_on": "2025-05-12",
+        "gazetted_on": null,
+        "kind": "objections"
+      },
+      {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2025/07/17536934897547.pdf",
+        "page": 2,
+        "sha256": "529a4b59ca7ca6ea6ba1543771a5d5bf7e90df2cced8d56a894eb12839ff947e",
+        "listed_on": "2025-07-28",
+        "gazetted_on": "2025-07-25",
+        "kind": "extension",
+        "revised_due": "2026-02-07"
+      }
+    ],
+    "declaration": {
+      "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2025/11/17643240003011.pdf",
+      "page": 1,
+      "sha256": "a3360bb8fd18d16895c6b750bb3974fa04e14e6e30bfbd7f7cec1164a03eb1d8",
+      "listed_on": "2025-11-28",
+      "gazetted_on": "2025-11-25",
+      "issue": 4110
+    }
+  },
+  {
+    "name": "Pookaithakadavu Bridge",
+    "reference": "DCMPM/4389/2020-LA4",
+    "group": "pookaithakadavu-bridge",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2024/11/2024110416.pdf",
+      "page": 1,
+      "sha256": "c97db6cfcd4243793fd71eb447456b2d5534088e1254df222a32c7d15356f88f",
+      "listed_on": "2024-11-04",
+      "gazetted_on": "2024-10-30",
+      "issue": 3464
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2026/11/17935971172128.pdf",
+        "page": 1,
+        "sha256": "6f30d69c256f2d921a79915cfbaf9634b7fa8c67ed3c299bad2860817ad8954d",
+        "listed_on": "2026-11-02",
+        "gazetted_on": null,
+        "kind": "rehabilitation"
+      }
+    ],
+    "declaration": null
+  },
+  {
+    "name": "Kundannur Junction",
+    "reference": "DCEKM/4616/2023-C4",
+    "group": "eog-2025-70",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2025/01/2025011543.pdf",
+      "page": 1,
+      "sha256": "527c06e0cc9a2a3066aa77cc138ed8d075d58b24908512bbbaf136bc58607ee1",
+      "listed_on": "2025-01-08",
+      "gazetted_on": "2025-01-08",
+      "issue": 70
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2026/04/17769410367382.pdf",
+        "page": 2,
+        "sha256": "c4d5dc74b693dfa7eaa3b3990bf83ac3eb31667acc25801dfc6dc3718c5bbed2",
+        "listed_on": "2026-04-23",
+        "gazetted_on": "2026-01-13",
+        "kind": "extension",
+        "revised_due": "2027-01-07"
+      }
+    ],
+    "declaration": null
+  },
+  {
+    "name": "Calicut International Airport runway lights",
+    "reference": "DCMPM/4727/2022-LA1",
+    "group": "eog-2025-751",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2025/03/2025030192.pdf",
+      "page": 1,
+      "sha256": "a07d6857317377948aae9f6caa63075422b8336216d3478cfbdda83c51c5d1e6",
+      "listed_on": "2025-03-01",
+      "gazetted_on": "2025-02-28",
+      "issue": 751
+    },
+    "observations": [],
+    "declaration": null
+  },
+  {
+    "name": "Kannadi–Pannikkode road widening",
+    "reference": "DCPKD/1231/2022-C2",
+    "group": "eog-2025-1107",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2025/03/2025032622.pdf",
+      "page": 1,
+      "sha256": "4747ad3a6cbbe7e2aca2bd271dbb872411724097282613b2e7a509eeb7f883ed",
+      "listed_on": "2025-03-26",
+      "gazetted_on": "2025-03-21",
+      "issue": 1107
+    },
+    "observations": [],
+    "declaration": null
+  },
+  {
+    "name": "Nellapara–Madakkathanam road",
+    "reference": "G.O.(P) 92/2025/RD",
+    "group": "eog-2025-1371",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2025/04/2025042421.pdf",
+      "page": 1,
+      "sha256": "e6e2da163c749bb089af73de5a062a4fe660452d87f21bbdb0b3646ab8252b39",
+      "listed_on": "2025-04-24",
+      "gazetted_on": "2025-04-08",
+      "issue": 1371
+    },
+    "observations": [],
+    "declaration": null
+  },
+  {
+    "name": "Changaramkulam 33/11 kV substation",
+    "reference": "DCMPM/3526/2024-LA4",
+    "group": "eog-2025-1696",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2025/05/2025051382.pdf",
+      "page": 1,
+      "sha256": "281241667ddea79a046fcf2b03e2a35271f2350e9acb4a98a5386a0d948c072d",
+      "listed_on": "2025-05-13",
+      "gazetted_on": "2025-05-06",
+      "issue": 1696
+    },
+    "observations": [],
+    "declaration": {
+      "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2026/06/17828075408828.pdf",
+      "page": 1,
+      "sha256": "8cf236a004c93935eb944e40012f18067d8a518506d6274cdc36ea805cb9f49c",
+      "listed_on": "2026-06-30",
+      "gazetted_on": "2026-03-11",
+      "issue": 1098
+    }
+  },
+  {
+    "name": "Moruglass",
+    "reference": "DCPKD/13607/2022-C1",
+    "group": "eog-2025-1912",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2025/05/2025052261.pdf",
+      "page": 1,
+      "sha256": "47b4fcc6c8d36689c6e252d7a1b757b3514bfe55e58e59957ab8d59f5edc9aaa",
+      "listed_on": "2025-05-22",
+      "gazetted_on": "2025-05-21",
+      "issue": 1912
+    },
+    "observations": [],
+    "declaration": {
+      "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2026/05/17784991517285.pdf",
+      "page": 1,
+      "sha256": "006901f5d0c4eddb1b15756726cb4d5f4fd7256f746569e37e177ee8c087503e",
+      "listed_on": "2026-05-11",
+      "gazetted_on": "2026-03-19",
+      "issue": 1285
+    }
+  },
+  {
+    "name": "Kattakkada Junction and Ring Road Reach 3",
+    "reference": "K3-1200087/2025",
+    "group": "eog-2025-2244",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s313fe9d84310e77f13a6d184dbf1232f3/uploads/2025/06/2025062123.pdf",
+      "page": 1,
+      "sha256": "fb4d5d45da2c3e8300601487fbdf7f925949744c0f9288d50ffe25aee2d1051c",
+      "listed_on": "2025-06-21",
+      "gazetted_on": "2025-06-19",
+      "issue": 2244
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s313fe9d84310e77f13a6d184dbf1232f3/uploads/2026/01/17678537893872.pdf",
+        "page": 1,
+        "sha256": "a1e2fc8daab9ea1fa4d79e6d7bcd59b728fe27c5c26cacc06bd217f0a6f58893",
+        "listed_on": "2026-01-08",
+        "gazetted_on": null,
+        "kind": "rehabilitation"
+      }
+    ],
+    "declaration": null
+  },
+  {
+    "name": "Madhupaalam Bridge",
+    "reference": "Kerala EOG 2025/2276",
+    "group": "eog-2025-2276",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s313fe9d84310e77f13a6d184dbf1232f3/uploads/2025/06/2025062628.pdf",
+      "page": 1,
+      "sha256": "e257773ed318d19b80161bb033d3913b456415cb8686ea8a5c71ae531b6ba5b7",
+      "listed_on": "2025-06-25",
+      "gazetted_on": "2025-06-21",
+      "issue": 2276
+    },
+    "observations": [],
+    "declaration": null
+  },
+  {
+    "name": "Kochi Metro Phase 2, Padamugal LHS and Chembumukku RHS",
+    "reference": "C12-1194/24",
+    "group": "kochi-metro-phase-2",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2025/07/17528309419624.pdf",
+      "page": 1,
+      "sha256": "328a9a2353766aa2987ae93fb7b339fcee3e6c1d44de6676c2034d5e29b66e22",
+      "listed_on": "2025-07-18",
+      "gazetted_on": "2025-07-14",
+      "issue": 2596
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2025/09/17582739541821.pdf",
+        "page": 1,
+        "sha256": "34cf486c4a17fc5a65a89998fc5ed84eafed5c4f4463c83d2a17b1cec70f2ae4",
+        "listed_on": "2025-09-19",
+        "gazetted_on": null,
+        "kind": "rehabilitation"
+      },
+      {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2026/02/17701164106737.pdf",
+        "page": 1,
+        "sha256": "f17e63ecac4cca02e33a8b318c9fc17d5c2c689449213c8ba981cf29d176a25b",
+        "listed_on": "2026-02-03",
+        "gazetted_on": null,
+        "kind": "rehabilitation"
+      }
+    ],
+    "declaration": {
+      "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2026/05/17801292608532.pdf",
+      "page": 1,
+      "sha256": "ff657bb9a15e241b3d23844e4da0be98d94d3b09f5aab121fcba722866be937b",
+      "listed_on": "2026-05-29",
+      "gazetted_on": "2026-05-26",
+      "issue": 1681
+    }
+  },
+  {
+    "name": "Pattambi Bridge",
+    "reference": "DCPKD/112081/2022-C1",
+    "group": "eog-2025-2767",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2025/07/17538689284862.pdf",
+      "page": 1,
+      "sha256": "bb2e8ab85eff514dc5e02f5a2f858b27cd92da7992e803786d043e3436a74bea",
+      "listed_on": "2025-07-30",
+      "gazetted_on": "2025-07-28",
+      "issue": 2767
+    },
+    "observations": [],
+    "declaration": null
+  },
+  {
+    "name": "Kunnamkulam municipal road junction improvement",
+    "reference": "DCTSR/81/2023-E1",
+    "group": "eog-2025-2878",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s3149e9677a5989fd342ae44213df68868/uploads/2025/08/17546436085600.pdf",
+      "page": 1,
+      "sha256": "82c99b65993683031624304e1700bf3d67bcf5a5f8c5b6148f8617b2dd23c6f9",
+      "listed_on": "2025-08-08",
+      "gazetted_on": "2025-08-06",
+      "issue": 2878
+    },
+    "observations": [],
+    "declaration": null
+  },
+  {
+    "name": "Sivagiri Thoduve Bridge",
+    "reference": "K2-536361/2023",
+    "group": "eog-2025-2905",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s313fe9d84310e77f13a6d184dbf1232f3/uploads/2025/08/17553250472365.pdf",
+      "page": 1,
+      "sha256": "4b172e54049d5c653c2bda9b36892a9e163f3bd317707176387d5c1236774813",
+      "listed_on": "2025-08-16",
+      "gazetted_on": "2025-08-07",
+      "issue": 2905
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s313fe9d84310e77f13a6d184dbf1232f3/uploads/2025/11/17629427642410.pdf",
+        "page": 1,
+        "sha256": "24813d1d8baf63a6b57d932e742d7c12ca0b31cc2c42463f9188cc2070f39b7b",
+        "listed_on": "2025-11-12",
+        "gazetted_on": null,
+        "kind": "objections"
+      },
+      {
+        "url": "https://cdn.s3waas.gov.in/s313fe9d84310e77f13a6d184dbf1232f3/uploads/2026/08/17866038851255.pdf",
+        "page": 2,
+        "sha256": "15d8d8e768a9a8d524a1225230840f2b29f0d16e35dda03f722d3ea5c6a3354e",
+        "listed_on": "2026-08-13",
+        "gazetted_on": "2026-08-03",
+        "kind": "extension",
+        "revised_due": "2027-02-06"
+      }
+    ],
+    "declaration": null
+  },
+  {
+    "name": "Parvathy Puthanar development",
+    "reference": "G.O.(P) 317/2025/RD",
+    "group": "eog-2025-3043",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s313fe9d84310e77f13a6d184dbf1232f3/uploads/2025/08/17565335412066.pdf",
+      "page": 1,
+      "sha256": "6b07543722c38494209ed1237476f5f310e6f88bb83974e85e885c1801aa3a27",
+      "listed_on": "2025-08-29",
+      "gazetted_on": "2025-08-22",
+      "issue": 3043
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s313fe9d84310e77f13a6d184dbf1232f3/uploads/2026/09/17893640313395.pdf",
+        "page": 2,
+        "sha256": "64d4053d696d7511f7ed97385fe7aeb1dbc70791e45b333fc3caca427a98b105",
+        "listed_on": "2026-09-14",
+        "gazetted_on": "2026-08-22",
+        "kind": "extension",
+        "revised_due": "2027-02-21"
+      }
+    ],
+    "declaration": null
+  },
+  {
+    "name": "Athani–Vedimara road, Puthenthodu–Chunkam",
+    "reference": "DCEKM/5441/2023-C4",
+    "group": "eog-2025-3313",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2025/09/17583513538146.pdf",
+      "page": 1,
+      "sha256": "3cd3753c8ef7fe55be3ae7235446e1c92b04bafb5b86574c06523ac821e84c88",
+      "listed_on": "2025-09-20",
+      "gazetted_on": "2025-09-17",
+      "issue": 3313
+    },
+    "observations": [],
+    "declaration": null
+  },
+  {
+    "name": "Palluruthy 40-foot road",
+    "reference": "Kerala EOG 2025/3425",
+    "group": "eog-2025-3425",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2025/09/17588799545502.pdf",
+      "page": 1,
+      "sha256": "ac6ded1231a7e40f9732e101b1d47797adfa2b373b30681e32cf5667c2fcef94",
+      "listed_on": "2025-09-26",
+      "gazetted_on": "2025-09-26",
+      "issue": 3425
+    },
+    "observations": [],
+    "declaration": null
+  },
+  {
+    "name": "Varkala–Venkulam railway overbridge",
+    "reference": "K13-754578/2024",
+    "group": "eog-2025-3412",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s313fe9d84310e77f13a6d184dbf1232f3/uploads/2025/10/17597243582933.pdf",
+      "page": 1,
+      "sha256": "9bcbab96be28c8ac900705dc99b19c942f4db56bc4525297cc0d542136091967",
+      "listed_on": "2025-10-04",
+      "gazetted_on": "2025-09-25",
+      "issue": 3412
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s313fe9d84310e77f13a6d184dbf1232f3/uploads/2026/02/17708754292106.pdf",
+        "page": 1,
+        "sha256": "a24256039503189e4e080b997dd20a91e568be2da0cccd35a1e13c631303588a",
+        "listed_on": "2026-02-11",
+        "gazetted_on": null,
+        "kind": "objections"
+      },
+      {
+        "url": "https://cdn.s3waas.gov.in/s313fe9d84310e77f13a6d184dbf1232f3/uploads/2026/10/17920631569329.pdf",
+        "page": 2,
+        "sha256": "d7d33727106dc50a8b5f36503fda9e59b0b222a9fca0ba64e6db1c775f54ed49",
+        "listed_on": "2026-10-15",
+        "gazetted_on": "2026-10-15",
+        "kind": "extension",
+        "revised_due": "2027-03-24"
+      }
+    ],
+    "declaration": null
+  },
+  {
+    "name": "Moothakunnam GLPS",
+    "reference": "DCEKM/7928/2023-C7",
+    "group": "eog-2025-3527",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2025/10/17600914244524.pdf",
+      "page": 1,
+      "sha256": "e18a16edc0572aac059e9904a7f0735edadb7bb8342e9e3aef7b332543063a02",
+      "listed_on": "2025-10-10",
+      "gazetted_on": "2025-10-06",
+      "issue": 3527
+    },
+    "observations": [],
+    "declaration": null
+  },
+  {
+    "name": "Kochi Metro Phase 2, Infopark station",
+    "reference": "C12-993/24",
+    "group": "kochi-metro-phase-2",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2025/10/17612007794810.pdf",
+      "page": 1,
+      "sha256": "5eda576ba259770f366a3174505fb028afb3827ced6e83f9570b37de2594df33",
+      "listed_on": "2025-10-23",
+      "gazetted_on": "2025-10-21",
+      "issue": 3708
+    },
+    "observations": [],
+    "declaration": {
+      "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2026/09/17898121684144.pdf",
+      "page": 1,
+      "sha256": "3864a8459d3942a5d17a9d15968dead9a325819d7f56337310f4b40db4eb17ad",
+      "listed_on": "2026-09-19",
+      "gazetted_on": "2026-09-18",
+      "issue": 2509
+    }
+  },
+  {
+    "name": "Parli–Odannur Bridge",
+    "reference": "DCPKD/2968/2022-C2",
+    "group": "eog-2025-3896",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2025/11/17622456811152.pdf",
+      "page": 1,
+      "sha256": "7aea3c9df10084bd3181cda377ea8f16c46ae122c20177e745c32fb768c9e445",
+      "listed_on": "2025-11-04",
+      "gazetted_on": "2025-11-03",
+      "issue": 3896
+    },
+    "observations": [
+      {
+        "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2026/06/17816934881625.pdf",
+        "page": 3,
+        "sha256": "abd93493e31c43966d1bf9445f3f4444a730ff6dd5273f26739f9b3c12ffc585",
+        "listed_on": "2026-06-17",
+        "gazetted_on": "2026-05-18",
+        "kind": "amendment"
+      }
+    ],
+    "declaration": null
+  },
+  {
+    "name": "Kochi Metro Phase 2, Chembumukku LHS",
+    "reference": "C12-1194/24(3)",
+    "group": "kochi-metro-phase-2",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2025/11/17627602118638.pdf",
+      "page": 1,
+      "sha256": "6cd2b2bd67f17e988e9ccaf9874a148a7d8c30b0e6d95fd36c39a23a792f3e8b",
+      "listed_on": "2025-11-10",
+      "gazetted_on": "2025-11-07",
+      "issue": 3951
+    },
+    "observations": [],
+    "declaration": null
+  },
+  {
+    "name": "Kothad–Chenur Bridge",
+    "reference": "DCEKM/45/2025-C4",
+    "group": "eog-2025-4293",
+    "notice": {
+      "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2025/12/17669926385974.pdf",
+      "page": 1,
+      "sha256": "455b27a9513129d35c2b2d7770e0787df0be04897b6c8b435615ceb1c260676a",
+      "listed_on": "2025-12-29",
+      "gazetted_on": "2025-12-20",
+      "issue": 4293
+    },
+    "observations": [],
+    "declaration": null
+  }
+]

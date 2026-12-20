@@ -59,7 +59,7 @@ The ledger reports documented outcomes with an earlier observation, but does not
 
 ## Offline deadline validation (Phase 7)
 
-**Current step: cohort assembly, not model evaluation.** The public evidence check has 3 eligible training groups and 0 eligible evaluation groups. A separately selected, source-reviewed cohort must pass the evidence thresholds before a model is fitted or compared with the baseline. Track the remaining steps in [the Phase 7 checklist](PLAN.md#progress-checklist).
+**Current step: cohort assembly, not model evaluation.** The first independent notice-first review has 4 eligible training groups (all late) and 0 eligible evaluation groups; the earlier ten-case readiness sample separately has 3 and 0. The cohorts are not pooled. A source-reviewed cohort must pass the evidence thresholds before a model is fitted or compared with the baseline. Track the remaining steps in [the Phase 7 checklist](PLAN.md#progress-checklist).
 
 The target is late completion against the **original** deadline, inclusive: actual completion on or before it is on time; later completion or a dated report explicitly still open after it is late. A lapsed deadline with no later evidence is unresolved. Evaluate each milestone and full handover separately. The statutory declaration research pilot does not substitute for a ledger milestone or handover cohort.
 
@@ -92,6 +92,30 @@ The protocol uses the latest eligible observation's age at the 30-day checkpoint
 **Result:** The reviewed sample has ten proceedings and three qualifying training groups, including Kalady Bridge, Ramanchira Bridge and Koottilathara–Manjakkadavu Bridge (one on time and two late against the original benchmark). Pozhiyoor–Kovalam's addendum was timely but its declaration was not known before the split. Of the four post-cutoff proceedings, Benglamkunnu–Ovungal has timely records but no verified declaration; the two known declarations were public before their checkpoints. There were **zero eligible evaluation pairs**. The [checked result](frontend/src/publicDeclarationReadiness.json) is a readiness decision, not an independent model comparison.
 
 The search considered 508 PDF links chosen by preliminary-notice, declaration and progress-document title rules across [Ernakulam General Projects](https://ernakulam.nic.in/en/document-category/general-projects/), [Ernakulam Metro Projects](https://ernakulam.nic.in/en/document-category/metro-projects/), [Kasaragod](https://kasargod.nic.in/en/document-category/published-documents/), [Malappuram](https://malappuram.nic.in/en/document-category/notification/), [Palakkad](https://palakkad.nic.in/en/documents/), [Thiruvananthapuram](https://trivandrum.nic.in/en/document-category/land-acquisition-details/), and [Thrissur](https://thrissur.nic.in/en/document-category/notification/). An automated Gazette issue/date pass yielded declaration links to 34 candidate initial issues in 2022–2025. Even before checking observation timing, these leads alone cannot meet the 40-group floor; some are corrections or limited-scope declarations. The search did not cover all Gazette issues, all archive pages, or alternative titles. The ten manually reviewed cases are a subset for exercising the gate, not a representative cohort.
+
+### Independent notice-first review (21 December 2026)
+
+The [selection manifest](history/phase7/selection.json) fixes the original-notice criteria and case membership before outcome matching. Across 187 official listing pages, 123 candidate PDFs were reviewed. The 61 exclusions were 35 prior-reviewed cases or related-project candidates, 9 documents that were not original notices, 7 additional-scope notices, 5 with no verified primary Gazette anchor, 4 older Gazette editions reposted in the listing window, and 1 repost of the same notice. The remaining 62 proceedings include unresolved cases. This is a bounded district archive review, not a census of Kerala acquisitions.
+
+The original Gazette benchmark sets the 30-day checkpoint. The chronological cutoff is **1 January 2026** and the outcome close is **19 December 2026**. Related acquisitions share a group: two earlier Kochi Metro proceedings were held out of training because that group has evaluation-side proceedings. Training uses only outcomes public strictly before the cutoff, and extensions never replace the original benchmark.
+
+| Split | Proceedings in the frozen review | Eligible proceedings / groups | Outcomes among eligible cases |
+| --- | ---: | ---: | --- |
+| Training side | 40 | 4 / 4 | 0 on time, 4 late |
+| Evaluation side | 20 | 0 / 0 | None |
+| Earlier rows related to an evaluation group | 2 | 0 / 0 | Excluded from training |
+
+Of the other 36 training-side proceedings, 4 were already declared at the checkpoint, 3 outcomes were not known at the cutoff, 11 had a verified outcome but no timely input, 6 had timely input but no verified outcome, and 12 had neither. All 4 verified evaluation-side declarations were already public at the checkpoint; another 4 proceedings had timely inputs with no verified outcome, and 12 had neither. Evaluation coverage is **0/20**, including unresolved cases in the denominator. The [case-by-case source review](history/phase7/review.md) explains individual exclusions, including partial schedules and a wrong Gazette citation. It separates Gazette publication dates, district listing dates and revised deadlines.
+
+From the repository root, reproduce the no-fit result with the existing evaluator:
+
+```powershell
+python validate_public_declarations.py history/phase7/cohort.json --cutoff 2026-01-01 --close 2026-12-19 --check history/phase7/readiness.json
+```
+
+The [evaluator input](history/phase7/cohort.json) pins every admitted notice, progress PDF and matched declaration by URL, PDF page and SHA-256. To recheck the source editions, cache the cited PDFs under the SHA-256 of each source URL plus `.pdf` and add `--pdf-dir PATH` to the command. Edition and page checks are not substitutes for reading the cited provisions and schedules. Raw PDFs are not in Git.
+
+**Release decision:** Phase 7 remains open. Neither split meets the independent-group requirement, and the four training pairs are all late. No model was fitted, so there is no held-out baseline comparison, Brier score, calibration or useful lead-time estimate. Forecasts remain disabled. These files are offline statutory declaration research, not evidence of ledger milestone completion or full land handover.
 
 ## Verify
 

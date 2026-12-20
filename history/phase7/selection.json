@@ -1,0 +1,2562 @@
+{
+  "protocol": "public-declaration-v1",
+  "frozen_at": "2026-12-21T02:37:31+05:30",
+  "cutoff": "2026-01-01",
+  "close": "2026-12-19",
+  "checkpoint_days_before_original_due": 30,
+  "listing_window": [
+    "2022-01-01",
+    "2025-12-31"
+  ],
+  "gazette_window": [
+    "2022-01-01",
+    "2025-12-31"
+  ],
+  "selection": "Read initial-notice title or per-file link label hits, plus Wayanad's single-document notice page. Deduplicate URLs; keep the earliest reported listing among hits. Review the original notice before matching progress or outcomes. Quarantine the manually reviewed cases and related groups from earlier deadline, coverage and duration studies. Keep other related rows grouped; earlier siblings of any evaluation row stay out of training. Do not add cases discovered through outcomes.",
+  "title_include_regex": "(?<!\\d)11\\s*\\(\\s*(?:1|i)\\s*\\)|\\b(?:section|sec\\.?)\\s*11\\b|preliminary[\\s-]+notif|\\bform\\s*(?:no\\.?\\s*)?[‐–-]?\\s*(?:7|vii)\\b|പ്രാഥമിക\\s*വിജ്ഞാപനം",
+  "title_exclude_regex": "extension|extention|extenstion|extending|extend the|erratum|errata|corrigendum|addendum|declaration|\\bsection\\s+19\\b|\\baward\\b|objection|കാലാവധി|ദീർഘിപ്പി",
+  "page_cap_per_stream": 24,
+  "listing_pages_per_stream": {
+    "https://kollam.nic.in/en/notice_category/announcements/": 4,
+    "https://kollam.nic.in/en/past-notices/announcements/": 1,
+    "https://pathanamthitta.nic.in/en/notice_category/announcements/": 2,
+    "https://pathanamthitta.nic.in/en/past-notices/announcements/": 1,
+    "https://kottayam.nic.in/en/notice_category/announcements/": 2,
+    "https://kottayam.nic.in/en/past-notices/announcements/": 2,
+    "https://kannur.nic.in/en/notice_category/announcements/": 2,
+    "https://kannur.nic.in/en/past-notices/announcements/": 1,
+    "https://alappuzha.nic.in/en/document-category/land-acquisition-notification/": 18,
+    "https://alappuzha.nic.in/en/document-category/l-a-notice/": 3,
+    "https://wayanad.gov.in/en/notice/": 1,
+    "https://ernakulam.nic.in/en/document-category/general-projects/": 24,
+    "https://ernakulam.nic.in/en/document-category/metro-projects/": 22,
+    "https://kasargod.nic.in/en/document-category/published-documents/": 11,
+    "https://idukki.nic.in/en/document-category/land-acquisition/": 5,
+    "https://malappuram.nic.in/en/document-category/notification/": 24,
+    "https://palakkad.nic.in/en/documents/": 24,
+    "https://trivandrum.nic.in/en/document-category/land-acquisition-details/": 24,
+    "https://thrissur.nic.in/en/document-category/notification/": 16
+  },
+  "index_pages": 187,
+  "indexed_pdf_urls": 2261,
+  "screen_counts": {
+    "not_initial": 9,
+    "selected": 62,
+    "no_primary_anchor": 5,
+    "outside_gazette_window": 4,
+    "prior_project": 35,
+    "supplemental_scope": 7,
+    "repost": 1
+  },
+  "frozen_split_rows": {
+    "training": 40,
+    "withheld_related": 2,
+    "evaluation": 20
+  },
+  "frozen_split_groups": {
+    "training": 39,
+    "evaluation": 18,
+    "withheld_related": 1
+  },
+  "candidates": [
+    {
+      "id": "N001",
+      "name": "Wayanad land-purchase invitation",
+      "district": "Wayanad",
+      "reference": "DCWYD/4472/2018-B2",
+      "group": null,
+      "listing": "https://wayanad.gov.in/en/notice/",
+      "listing_title": "Land Acquisition - Notice",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3b73ce398c39f506af761d2277d853a92/uploads/2022/05/2022051064.pdf",
+        "page": 1,
+        "sha256": "c822ac8f3030f79ce5b651a6423648db2da542df370993769f2672b894b1ff96",
+        "listed_on": null,
+        "gazetted_on": null,
+        "issue": null
+      },
+      "status": "not_initial",
+      "note": "District invitation to sell land, not a Section 11(1) notice."
+    },
+    {
+      "id": "N002",
+      "name": "Malampuzha drinking water",
+      "district": "Palakkad",
+      "reference": "DCPKD/10479/2019-C4",
+      "group": "eog-2022-158",
+      "listing": "https://palakkad.nic.in/en/documents/page/21/",
+      "listing_title": "11(1) Notification Malampuzha Drinking water Project",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2022/01/2022011355.pdf",
+        "page": 1,
+        "sha256": "aedb8a9d7e98f1e6c88ebb09921c88e3946ee6a37eaecf39d22343a4eed35652",
+        "listed_on": "2022-01-13",
+        "gazetted_on": "2022-01-13",
+        "issue": 158
+      },
+      "status": "selected",
+      "original_due": "2023-01-12",
+      "checkpoint": "2022-12-13",
+      "split": "training"
+    },
+    {
+      "id": "N003",
+      "name": "Polayathode railway overbridge",
+      "district": "Kollam",
+      "reference": "LA11/150393/2019",
+      "group": null,
+      "listing": "https://kollam.nic.in/en/notice_category/announcements/page/3/",
+      "listing_title": "Polayathode Railway over bridge",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s39fc3d7152ba9336a670e36d0ed79bc43/uploads/2022/11/2022112838.pdf",
+        "page": 1,
+        "sha256": "221cf8791fba145c395643394d575a4473cb6c086ee7139d4bb57e69a4f7e0ab",
+        "listed_on": "2022-03-01",
+        "gazetted_on": null,
+        "issue": null
+      },
+      "status": "no_primary_anchor",
+      "note": "November 2022 objections order and August 2022 signed Form 7 are not the preliminary Gazette. Gazette 2613 p. 2 cites issue 2790 of 22 August 2022.",
+      "cross_checks": [
+        {
+          "url": "https://cdn.s3waas.gov.in/s39fc3d7152ba9336a670e36d0ed79bc43/uploads/2022/08/2022082336.pdf",
+          "page": 1,
+          "sha256": "ea327eee793f361dc702baa249f418fb930efbe07743d0e48bf15c7d93f074d7",
+          "listed_on": "2022-03-01",
+          "gazetted_on": null,
+          "issue": null
+        },
+        {
+          "url": "https://cdn.s3waas.gov.in/s39fc3d7152ba9336a670e36d0ed79bc43/uploads/2024/08/2024082271.pdf",
+          "page": 2,
+          "sha256": "f09aaecd5976200af6f7e0d9750fc4c044c1c555c9a59cd2de76bf8200e0dd1c",
+          "listed_on": "2022-03-01",
+          "gazetted_on": "2024-08-09",
+          "issue": 2613
+        }
+      ]
+    },
+    {
+      "id": "N004",
+      "name": "Vazhuvadikadavu Bridge",
+      "district": "Alappuzha",
+      "reference": "Kerala EOG 2021/3648",
+      "group": "eog-2021-3648",
+      "listing": "https://alappuzha.nic.in/en/document-category/land-acquisition-notification/page/16/",
+      "listing_title": "Vazhuvadikadavu Bridge-Form 7 Gazette",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2021/12/2021121746.pdf",
+        "page": 1,
+        "sha256": "1247abae5c0524bd2ac09d5f1120ecdf0cb30a24304c13fec304052fe4a8ca30",
+        "listed_on": "2022-03-09",
+        "gazetted_on": "2021-12-14",
+        "issue": 3648
+      },
+      "status": "outside_gazette_window",
+      "note": "District repost within the listing window, but Gazette published before 2022."
+    },
+    {
+      "id": "N005",
+      "name": "Padaharam",
+      "district": "Alappuzha",
+      "reference": "Kerala EOG 2021/933",
+      "group": "eog-2021-933",
+      "listing": "https://alappuzha.nic.in/en/document-category/land-acquisition-notification/page/17/",
+      "listing_title": "Padaharam Form 7 Gazette",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2021/02/2021022677.pdf",
+        "page": 1,
+        "sha256": "75adef04fcb187431619fda6af129afc0f6b11da951c234e036a985b24d5ba90",
+        "listed_on": "2022-03-09",
+        "gazetted_on": "2021-02-24",
+        "issue": 933
+      },
+      "status": "outside_gazette_window",
+      "note": "District repost within the listing window, but Gazette published before 2022."
+    },
+    {
+      "id": "N006",
+      "name": "Vadappozhi Bridge–Matsyagandhi Junction",
+      "district": "Alappuzha",
+      "reference": "Kerala EOG 2020/2630",
+      "group": "eog-2020-2630",
+      "listing": "https://alappuzha.nic.in/en/document-category/land-acquisition-notification/page/18/",
+      "listing_title": "Form No.7 notification – Vadappozhi Bridge-Matsyagandhi Junction",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2020/11/2020110490.pdf",
+        "page": 1,
+        "sha256": "7a16e44aaab118e5296b6553002f7dbc1400e32d68d3c1523cb7eefe60664bbb",
+        "listed_on": "2022-03-09",
+        "gazetted_on": "2020-11-04",
+        "issue": 2630
+      },
+      "status": "outside_gazette_window",
+      "note": "District repost within the listing window, but Gazette published before 2022."
+    },
+    {
+      "id": "N007",
+      "name": "Punnamada Nehru Trophy Bridge",
+      "district": "Alappuzha",
+      "reference": "Kerala EOG 2020/2494",
+      "group": "punnamada-nehrutrophy",
+      "listing": "https://alappuzha.nic.in/en/document-category/land-acquisition-notification/page/18/",
+      "listing_title": "Form No.7 notification- Punnamada Nehrutrophy bridge",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2020/10/2020102253.pdf",
+        "page": 1,
+        "sha256": "54b8d156b415469ae22f324b3a9caa1db5d58dfe5312ede383ba85d80aa3677e",
+        "listed_on": "2022-03-09",
+        "gazetted_on": "2020-10-22",
+        "issue": 2494
+      },
+      "status": "outside_gazette_window",
+      "note": "District repost within the listing window, but Gazette published before 2022."
+    },
+    {
+      "id": "N008",
+      "name": "Karunagappally–Sasthamkotta railway overbridge, LC 53",
+      "district": "Kollam",
+      "reference": "DCKLM/11199/2020-LA5",
+      "group": null,
+      "listing": "https://kollam.nic.in/en/notice_category/announcements/page/2/",
+      "listing_title": "Karunagappally Railway Overbridge",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s39fc3d7152ba9336a670e36d0ed79bc43/uploads/2022/11/2022110763.pdf",
+        "page": 1,
+        "sha256": "899ac997352fb207e909dd1db63f4d8177f5be2dcde55eae311074d5fb6832f7",
+        "listed_on": "2022-03-16",
+        "gazetted_on": null,
+        "issue": null
+      },
+      "status": "no_primary_anchor",
+      "note": "District Form 7 has no masthead. Gazette 3387 p. 2 cites issue 3771 of 7 November 2022.",
+      "cross_checks": [
+        {
+          "url": "https://cdn.s3waas.gov.in/s39fc3d7152ba9336a670e36d0ed79bc43/uploads/2025/10/17603480799397.pdf",
+          "page": 2,
+          "sha256": "5304996470b4ec55a99f515920b70e9a3d15520dba26e196eae9ab06b609ec4e",
+          "listed_on": "2022-03-16",
+          "gazetted_on": "2025-09-23",
+          "issue": 3387
+        }
+      ]
+    },
+    {
+      "id": "N009",
+      "name": "Vallapuzha railway overbridge",
+      "district": "Palakkad",
+      "reference": "DCPKD/13474/2019-C2",
+      "group": "eog-2022-830",
+      "listing": "https://palakkad.nic.in/en/documents/page/20/",
+      "listing_title": "Vallapuzha ROB 11(1) Notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2022/03/2022031654.pdf",
+        "page": 1,
+        "sha256": "a4e9fe08216857b731825cac4c686a3d318f88d461318410756438f763b6f103",
+        "listed_on": "2022-03-16",
+        "gazetted_on": "2022-03-15",
+        "issue": 830
+      },
+      "status": "selected",
+      "original_due": "2023-03-14",
+      "checkpoint": "2023-02-12",
+      "split": "training"
+    },
+    {
+      "id": "N010",
+      "name": "Kaippalakkadavu Bridge",
+      "district": "Alappuzha",
+      "reference": "G4-11330/2018",
+      "group": "eog-2022-979",
+      "listing": "https://alappuzha.nic.in/en/document-category/land-acquisition-notification/page/16/",
+      "listing_title": "Form 7 Gazette notification – Kaippalakkadavu bridge construction",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2022/03/2022032556.pdf",
+        "page": 1,
+        "sha256": "1c77bc18cb1af64eb81c7325737cec86b15518db79a6e2864c9aca2505b061c1",
+        "listed_on": "2022-03-25",
+        "gazetted_on": "2022-03-23",
+        "issue": 979
+      },
+      "status": "selected",
+      "original_due": "2023-03-22",
+      "checkpoint": "2023-02-20",
+      "split": "training"
+    },
+    {
+      "id": "N011",
+      "name": "Kainakary–Pallathuruthy Bridge",
+      "district": "Alappuzha",
+      "reference": "Kerala EOG 2022/1112",
+      "group": "eog-2022-1112",
+      "listing": "https://alappuzha.nic.in/en/document-category/land-acquisition-notification/page/16/",
+      "listing_title": "Form 7 – Kainakary pallathuruthy bridge and related road construction",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2022/04/2022040457.pdf",
+        "page": 1,
+        "sha256": "f843270aec740fc1b7a776afa1bd31fda271b20fac0d26b33b7cb5005e9ca136",
+        "listed_on": "2022-04-04",
+        "gazetted_on": "2022-04-01",
+        "issue": 1112
+      },
+      "status": "prior_project",
+      "note": "Prior expanded duration study"
+    },
+    {
+      "id": "N012",
+      "name": "GIFT City, Ayyampuzha (additional)",
+      "district": "Ernakulam",
+      "reference": "G.O.(P) 146/2022/RD",
+      "group": "kbic",
+      "listing": "https://ernakulam.nic.in/en/document-category/general-projects/page/24/",
+      "listing_title": "C2-3783/20/DCEKM – GIFT City Ayyampuzha – Kochi Bengaluru Industrial Corridor – 11(1) Additional Notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2022/05/2022052047.pdf",
+        "page": 1,
+        "sha256": "a2e0af2524e7e5f1d2fb0bcc29a79450a1fc812c69221bca98775fc3135261f4",
+        "listed_on": "2022-05-09",
+        "gazetted_on": "2022-05-11",
+        "issue": 1533
+      },
+      "status": "supplemental_scope",
+      "note": "Additional parcels; not the first notice of a separately verified original scope."
+    },
+    {
+      "id": "N013",
+      "name": "Kochi Metro Phase 2, Seaport–Airport Road",
+      "district": "Ernakulam",
+      "reference": "C12-735/2019",
+      "group": "kochi-metro-phase-2",
+      "listing": "https://ernakulam.nic.in/en/document-category/general-projects/page/24/",
+      "listing_title": "Kochi Metro No. 2 – Seaport – Airport Road Development – Forum No. 7-11 (1)",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2022/05/2022051265.pdf",
+        "page": 1,
+        "sha256": "b5e089f519c16b551f8c31856b4bf0903294d365553033123d4d03453d20aae2",
+        "listed_on": "2022-05-11",
+        "gazetted_on": "2022-05-10",
+        "issue": 1498
+      },
+      "status": "selected",
+      "original_due": "2023-05-09",
+      "checkpoint": "2023-04-09",
+      "split": "withheld_related"
+    },
+    {
+      "id": "N014",
+      "name": "Ernakulam–Kumbalam railway doubling",
+      "district": "Ernakulam",
+      "reference": "G.O.(P) 150/2022/RD",
+      "group": "eog-2022-1573",
+      "listing": "https://ernakulam.nic.in/en/document-category/general-projects/page/24/",
+      "listing_title": "[C2-6240/20/DCEKM] – Ernakulam-Kumbalam Railway doubling (Ernakulam Ambalapuzha Project) – 11(1) Notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2022/05/2022052064.pdf",
+        "page": 1,
+        "sha256": "d94ce5b05ca648d860f9a0cd11c6d965a9a0dca3ecfc1f65c8e4cec962e2ca83",
+        "listed_on": "2022-05-13",
+        "gazetted_on": "2022-05-13",
+        "issue": 1573
+      },
+      "status": "selected",
+      "original_due": "2023-05-12",
+      "checkpoint": "2023-04-12",
+      "split": "training"
+    },
+    {
+      "id": "N015",
+      "name": "Muvattupuzha Murickal Bypass",
+      "district": "Ernakulam",
+      "reference": "C1-5068/2021",
+      "group": "eog-2022-1571",
+      "listing": "https://ernakulam.nic.in/en/document-category/general-projects/page/24/",
+      "listing_title": "Muvattupuzha Murickal Byepass 11(1) Notification LARR Act-13-Reg",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2022/05/2022051611.pdf",
+        "page": 1,
+        "sha256": "6e8c6dab0a3d222bcf7e48b0b28fa7f096b34cc01c21da73fa9e96930a358d45",
+        "listed_on": "2022-05-16",
+        "gazetted_on": "2022-05-13",
+        "issue": 1571
+      },
+      "status": "selected",
+      "original_due": "2023-05-12",
+      "checkpoint": "2023-04-12",
+      "split": "training"
+    },
+    {
+      "id": "N016",
+      "name": "Uppala railway overbridge, LC 288",
+      "district": "Kasaragod",
+      "reference": "DCKSGD/11320/2019/L1",
+      "group": "eog-2022-1754",
+      "listing": "https://kasargod.nic.in/en/document-category/published-documents/page/8/",
+      "listing_title": "Land Acquisition – Notification 11 (1) as part of Land Acquisition Procedures under for Construction of Railway Overbridge at Level Cross No.288 between Uppala and Manjeshwaram Stations, Uppala Village, Manjeshwaram Taluk, Kasaragod District",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s38dd48d6a2e2cad213179a3992c0be53c/uploads/2022/06/2022060281.pdf",
+        "page": 1,
+        "sha256": "9414840032d978ecdca5dd8a108b4880c6750f2f224dba671927535d32bab2db",
+        "listed_on": "2022-05-28",
+        "gazetted_on": "2022-05-28",
+        "issue": 1754
+      },
+      "status": "selected",
+      "original_due": "2023-05-27",
+      "checkpoint": "2023-04-27",
+      "split": "training"
+    },
+    {
+      "id": "N017",
+      "name": "Kumbalangi–Keltron Ferry Bridge",
+      "district": "Ernakulam",
+      "reference": "C5-5805/2020",
+      "group": "eog-2022-1765",
+      "listing": "https://ernakulam.nic.in/en/document-category/general-projects/page/24/",
+      "listing_title": "C5-5805/20/DCEKM – Kumbalangi – Keltron fery bridge construction – 11(1) Notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2022/06/2022060131.pdf",
+        "page": 1,
+        "sha256": "438c56b5d1bbb2e53a2a445b13df2644e93f95a60f275ee2f3220763c8d80afe",
+        "listed_on": "2022-06-01",
+        "gazetted_on": "2022-05-30",
+        "issue": 1765
+      },
+      "status": "selected",
+      "original_due": "2023-05-29",
+      "checkpoint": "2023-04-29",
+      "split": "training"
+    },
+    {
+      "id": "N018",
+      "name": "Ramanchira Bridge",
+      "district": "Kasaragod",
+      "reference": "DCKSGD/5085/2021/L1",
+      "group": "eog-2022-1984",
+      "listing": "https://kasargod.nic.in/en/document-category/published-documents/page/8/",
+      "listing_title": "Regarding the publication of Form 7 (11 (1) Notification) in connection with the acquisition of land for the construction of a bridge at Ramanchira across the Muttoli River in the villages of Klayikode and Cheruvathur in Hosdurg Taluk, Kasaragod District",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s38dd48d6a2e2cad213179a3992c0be53c/uploads/2022/06/2022061864.pdf",
+        "page": 1,
+        "sha256": "a3c009f66fc3c748bd69aae7a99f890318b8cb424f8c7a9d3cfe46b9de9d8cdb",
+        "listed_on": "2022-06-18",
+        "gazetted_on": "2022-06-16",
+        "issue": 1984
+      },
+      "status": "prior_project",
+      "note": "Prior public deadline readiness sample"
+    },
+    {
+      "id": "N019",
+      "name": "Oottara railway overbridge and river bridge",
+      "district": "Palakkad",
+      "reference": "DCPKD/737/2021-C2",
+      "group": "eog-2022-2018",
+      "listing": "https://palakkad.nic.in/en/documents/page/19/",
+      "listing_title": "11(1) Notification – Oottara ROB and River bridge",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2022/06/2022062032.pdf",
+        "page": 1,
+        "sha256": "d6d9da94336b36fc4398a94404588c99e8fd810175f0bc4b1cf3ab6ab143ef26",
+        "listed_on": "2022-06-20",
+        "gazetted_on": "2022-06-18",
+        "issue": 2018
+      },
+      "status": "selected",
+      "original_due": "2023-06-17",
+      "checkpoint": "2023-05-18",
+      "split": "training"
+    },
+    {
+      "id": "N020",
+      "name": "Parali–Mankara railway overbridge",
+      "district": "Palakkad",
+      "reference": "DCPKD/6093/2019-C2",
+      "group": "eog-2022-2014",
+      "listing": "https://palakkad.nic.in/en/documents/page/20/",
+      "listing_title": "11(1) Notification-Parali-Mankara ROB",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2022/06/2022062067.pdf",
+        "page": 1,
+        "sha256": "38e70d426ee97fbe921cf434dcd2a1c8065526ef596c3e9a1858ddfe74ec8ca4",
+        "listed_on": "2022-06-20",
+        "gazetted_on": "2022-06-18",
+        "issue": 2014
+      },
+      "status": "selected",
+      "original_due": "2023-06-17",
+      "checkpoint": "2023-05-18",
+      "split": "training"
+    },
+    {
+      "id": "N021",
+      "name": "Alathur drinking water",
+      "district": "Palakkad",
+      "reference": "DCPKD/14033/2019-C4",
+      "group": "eog-2022-2006",
+      "listing": "https://palakkad.nic.in/en/documents/page/19/",
+      "listing_title": "Alathur LAC DWS – publishing 11(1) Notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2022/06/2022062176.pdf",
+        "page": 1,
+        "sha256": "dd215f5bc7c98bef71b88dcf05ed8a0399a5e3ffa2af67c2dc3e9406bfbfb8a8",
+        "listed_on": "2022-06-21",
+        "gazetted_on": "2022-06-17",
+        "issue": 2006
+      },
+      "status": "selected",
+      "original_due": "2023-06-16",
+      "checkpoint": "2023-05-17",
+      "split": "training"
+    },
+    {
+      "id": "N022",
+      "name": "Oachira–Kayamkulam railway overbridge (Kollam copy)",
+      "district": "Kollam",
+      "reference": "DCKLM/12974/2021-LA5",
+      "group": "kayamkulam-oachira-rail-corridor",
+      "listing": "https://kollam.nic.in/en/notice_category/announcements/page/2/",
+      "listing_title": "Oachira-Kayamkulam Railway overbridge Notifications",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s39fc3d7152ba9336a670e36d0ed79bc43/uploads/2023/03/2023032153.pdf",
+        "page": 1,
+        "sha256": "5ba4be3425b24eb3f3f02712ba8334232d48491fcd6872fe441cdd162b4671be",
+        "listed_on": "2022-07-28",
+        "gazetted_on": null,
+        "issue": null
+      },
+      "status": "prior_project",
+      "note": "Prior Alappuzha screen, or a related acquisition on the same rail corridor"
+    },
+    {
+      "id": "N023",
+      "name": "Kureepuzha waste-to-energy plant",
+      "district": "Kollam",
+      "reference": "DCKLM/12599/2021-LA7",
+      "group": null,
+      "listing": "https://kollam.nic.in/en/notice_category/announcements/page/3/",
+      "listing_title": "Kureppuzha Waste to Energy Plant",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s39fc3d7152ba9336a670e36d0ed79bc43/uploads/2024/03/2024032214.pdf",
+        "page": 1,
+        "sha256": "e12e60ecc4238bb4168427139c32b4d06f8bdecc7e4da78e058e6e0c6c6d0a86",
+        "listed_on": "2022-08-01",
+        "gazetted_on": null,
+        "issue": null
+      },
+      "status": "no_primary_anchor",
+      "note": "District Form 7 has no masthead. The bundled Gazette 3238 pp. 1–2 is for the sewage treatment plant, DCKLM/9344/2022/LA7, not this waste-to-energy proceeding.",
+      "cross_checks": [
+        {
+          "url": "https://cdn.s3waas.gov.in/s39fc3d7152ba9336a670e36d0ed79bc43/uploads/2023/10/2023100686.pdf",
+          "page": 2,
+          "sha256": "afc508c48d20258efa4def38832d37ef735d17ecbef49e06c910c4f858cb7427",
+          "listed_on": "2022-08-01",
+          "gazetted_on": "2023-10-04",
+          "issue": 3238
+        }
+      ]
+    },
+    {
+      "id": "N024",
+      "name": "KBIC Pudussery Phase 3",
+      "district": "Palakkad",
+      "reference": "G.O.(P) 209/2022/RD",
+      "group": "kbic",
+      "listing": "https://palakkad.nic.in/en/documents/page/19/",
+      "listing_title": "Pudussery Phase 3 – 11(1) publication",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2022/08/2022080358.pdf",
+        "page": 1,
+        "sha256": "7ce574fff73e8a674a427cfaafe3f1a7d00cfb3cf85459af6b16683a744ed701",
+        "listed_on": "2022-08-03",
+        "gazetted_on": "2022-07-30",
+        "issue": 2506
+      },
+      "status": "selected",
+      "original_due": "2023-07-29",
+      "checkpoint": "2023-06-29",
+      "split": "training"
+    },
+    {
+      "id": "N025",
+      "name": "Punnamada Nehru Trophy Bridge",
+      "district": "Alappuzha",
+      "reference": "G5-465/22",
+      "group": "punnamada-nehrutrophy",
+      "listing": "https://alappuzha.nic.in/en/document-category/land-acquisition-notification/page/15/",
+      "listing_title": "Punnamada Nehrutrophy bridge& approach road construction – Form 7",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2022/08/2022082032.pdf",
+        "page": 1,
+        "sha256": "fb7bb8ca3a09770b58c4cd27dc0b74737a72d9a59dc444aedcb819a6cb6d476b",
+        "listed_on": "2022-08-20",
+        "gazetted_on": "2022-08-17",
+        "issue": 2711
+      },
+      "status": "prior_project",
+      "note": "Prior expanded duration study"
+    },
+    {
+      "id": "N026",
+      "name": "Nedumbrakkad Bridge",
+      "district": "Alappuzha",
+      "reference": "Kerala EOG 2022/2973",
+      "group": "eog-2022-2973",
+      "listing": "https://alappuzha.nic.in/en/document-category/land-acquisition-notification/page/15/",
+      "listing_title": "Nedumbrakkad bridge construction – Form 7",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2022/09/2022090290.pdf",
+        "page": 1,
+        "sha256": "3a3427267b7855348991fa22fb91b16319ab4671f4b389612d42e2b9c5d91882",
+        "listed_on": "2022-09-02",
+        "gazetted_on": "2022-08-31",
+        "issue": 2973
+      },
+      "status": "selected",
+      "original_due": "2023-08-30",
+      "checkpoint": "2023-07-31",
+      "split": "training"
+    },
+    {
+      "id": "N027",
+      "name": "Vypin fish landing centre access and parking",
+      "district": "Ernakulam",
+      "reference": "C7-9221/2017/DCEKM",
+      "group": "eog-2022-3192",
+      "listing": "https://ernakulam.nic.in/en/document-category/general-projects/page/22/",
+      "listing_title": "C7-18729/16 – Vypin Fish farm -form 7 publication",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2022/09/2022092447.pdf",
+        "page": 1,
+        "sha256": "2a010187136778ec24d7511d7e38d358b56ab1cebd439789ceb9b3955b9649f2",
+        "listed_on": "2022-09-19",
+        "gazetted_on": "2022-09-19",
+        "issue": 3192
+      },
+      "status": "selected",
+      "original_due": "2023-09-18",
+      "checkpoint": "2023-08-19",
+      "split": "training"
+    },
+    {
+      "id": "N028",
+      "name": "Olavara railway overbridge, LC 262",
+      "district": "Kasaragod",
+      "reference": "B 426/2021",
+      "group": "eog-2022-3250",
+      "listing": "https://kasargod.nic.in/en/document-category/published-documents/page/8/",
+      "listing_title": "Land Acquisition – Notification 11(1) as part of Land Acquisition Procedures under RFCTLARR Act for Construction of Railway Overbridge at L.C.No.262 (Olavara Gate) at Thrikkarippur South Village, Hosdurg Taluk, Kasaragod District",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s38dd48d6a2e2cad213179a3992c0be53c/uploads/2022/09/2022092897.pdf",
+        "page": 1,
+        "sha256": "7e63b0f9975a7edd048c7e94b34b6f1ba63387e61606dc4d83ca0eca1d8b1364",
+        "listed_on": "2022-09-27",
+        "gazetted_on": "2022-09-22",
+        "issue": 3250
+      },
+      "status": "selected",
+      "original_due": "2023-09-21",
+      "checkpoint": "2023-08-22",
+      "split": "training"
+    },
+    {
+      "id": "N029",
+      "name": "Koduvayur Bypass",
+      "district": "Palakkad",
+      "reference": "DCPKD/1333/2019",
+      "group": "eog-2022-3358",
+      "listing": "https://palakkad.nic.in/en/documents/page/18/",
+      "listing_title": "11(1) Notification Koduvayur Bypass",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2022/10/2022100172.pdf",
+        "page": 1,
+        "sha256": "d176bbb7c7ec2155e9af1b368c06f663384c021ca47706788518d3e8c22d9eb2",
+        "listed_on": "2022-10-01",
+        "gazetted_on": "2022-09-30",
+        "issue": 3358
+      },
+      "status": "selected",
+      "original_due": "2023-09-29",
+      "checkpoint": "2023-08-30",
+      "split": "training"
+    },
+    {
+      "id": "N030",
+      "name": "Nileshwar Raja Road widening",
+      "district": "Kasaragod",
+      "reference": "DCKSGD/7173/2020/L1",
+      "group": "eog-2022-3468",
+      "listing": "https://kasargod.nic.in/en/document-category/published-documents/page/8/",
+      "listing_title": "11(1) notification published in Government Gazette on 11/10/2022 in connection with the Land acquisition for Raja Road widening at Nileshwar of Hosdurg Taluk",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s38dd48d6a2e2cad213179a3992c0be53c/uploads/2022/10/2022101896.pdf",
+        "page": 1,
+        "sha256": "a17515a793ed9d8d5e0d73be8461506b0212809d707da9e34484c047857e6dae",
+        "listed_on": "2022-10-12",
+        "gazetted_on": "2022-10-11",
+        "issue": 3468
+      },
+      "status": "selected",
+      "original_due": "2023-10-10",
+      "checkpoint": "2023-09-10",
+      "split": "training"
+    },
+    {
+      "id": "N031",
+      "name": "GIFT City, Ayyampuzha (additional)",
+      "district": "Ernakulam",
+      "reference": "G.O.(P) 246/2022/RD",
+      "group": "kbic",
+      "listing": "https://ernakulam.nic.in/en/document-category/general-projects/page/21/",
+      "listing_title": "C2-3783/20/DCEKM – GIFT City Ayyampuzha – Kochi Bengaluru Industrial Corridor – 11(1) Additional Notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2022/10/2022102236.pdf",
+        "page": 1,
+        "sha256": "feb9fe011db997152877024b9b3931ba2fd16e1c13435144140b99e02f128cf2",
+        "listed_on": "2022-10-17",
+        "gazetted_on": "2022-09-30",
+        "issue": 3357
+      },
+      "status": "supplemental_scope",
+      "note": "Additional parcels; not the first notice of a separately verified original scope."
+    },
+    {
+      "id": "N032",
+      "name": "Ottapalam (additional, district copy)",
+      "district": "Palakkad",
+      "reference": "DCPKD/5362/2018-C4",
+      "group": null,
+      "listing": "https://palakkad.nic.in/en/documents/page/18/",
+      "listing_title": "11(1) addl. OTPM",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2022/11/2022111421.pdf",
+        "page": 1,
+        "sha256": "d18ec259d4872a514311ee1992aec7f97ec33fd167fbdba09b1d097a459abbe8",
+        "listed_on": "2022-11-14",
+        "gazetted_on": null,
+        "issue": null
+      },
+      "status": "no_primary_anchor",
+      "note": "Signed additional Section 11(1) copy without a Gazette masthead."
+    },
+    {
+      "id": "N033",
+      "name": "Kalady New Bridge",
+      "district": "Ernakulam",
+      "reference": "C2-1186/2022/DCEKM",
+      "group": "eog-2022-3927",
+      "listing": "https://ernakulam.nic.in/en/document-category/general-projects/page/21/",
+      "listing_title": "C2-1186/22/DCEKM – Kalady New Bridge – 11(1) Notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2022/11/2022112691.pdf",
+        "page": 1,
+        "sha256": "eb62681fa2796972ff2db72e2630314a5a5fd5666ac6dee981c7abdbca8d6fc6",
+        "listed_on": "2022-11-21",
+        "gazetted_on": "2022-11-21",
+        "issue": 3927
+      },
+      "status": "prior_project",
+      "note": "Prior public deadline readiness sample"
+    },
+    {
+      "id": "N034",
+      "name": "Mannathikadavu Bridge",
+      "district": "Palakkad",
+      "reference": "DCPKD/3914/2018",
+      "group": "eog-2022-4216",
+      "listing": "https://palakkad.nic.in/en/documents/page/17/",
+      "listing_title": "11(1) Notification Mannathikadavu Bridge",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2022/12/2022121467.pdf",
+        "page": 1,
+        "sha256": "bc17341a32c86a1d34ec35989a7392c0a8cd378959719e5474b167a62a650169",
+        "listed_on": "2022-12-14",
+        "gazetted_on": "2022-12-12",
+        "issue": 4216
+      },
+      "status": "selected",
+      "original_due": "2023-12-11",
+      "checkpoint": "2023-11-11",
+      "split": "training"
+    },
+    {
+      "id": "N035",
+      "name": "Moolampilly–Pizhala link road",
+      "district": "Ernakulam",
+      "reference": "C4-2596/2021",
+      "group": "eog-2022-4295",
+      "listing": "https://ernakulam.nic.in/en/document-category/general-projects/page/20/",
+      "listing_title": "C4-2596/21/DCEKM – Moolampilly- Pizhala 350 mts Connectivity Road – 11(1) Notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2022/12/2022122250.pdf",
+        "page": 1,
+        "sha256": "6bd48575dce3709a302fd68e0916df033541b7df9053500bcff572ff6161e81e",
+        "listed_on": "2022-12-22",
+        "gazetted_on": "2022-12-17",
+        "issue": 4295
+      },
+      "status": "selected",
+      "original_due": "2023-12-16",
+      "checkpoint": "2023-11-16",
+      "split": "training"
+    },
+    {
+      "id": "N036",
+      "name": "Kainakary Muttel Bridge",
+      "district": "Alappuzha",
+      "reference": "DCALP/G3/459/2023",
+      "group": "kainakary-muttel",
+      "listing": "https://alappuzha.nic.in/en/document-category/land-acquisition-notification/page/13/",
+      "listing_title": "Form7 – Kainakary Muttel bridge & Approach road construction",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2023/01/2023012169.pdf",
+        "page": 1,
+        "sha256": "330e7fd17dbb0991ad61f8fa13e13b2b69d199e277bf8682ac4598cb2ee677e2",
+        "listed_on": "2023-01-21",
+        "gazetted_on": "2023-01-19",
+        "issue": 227
+      },
+      "status": "prior_project",
+      "note": "Prior Alappuzha screen, or a related acquisition on the same rail corridor"
+    },
+    {
+      "id": "N037",
+      "name": "South Trikaripur railway overbridge, LC 264",
+      "district": "Kasaragod",
+      "reference": "DCKSGD/11293/2019",
+      "group": "eog-2023-295",
+      "listing": "https://kasargod.nic.in/en/document-category/published-documents/page/7/",
+      "listing_title": "11(1) notifications of ROB 264",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s38dd48d6a2e2cad213179a3992c0be53c/uploads/2023/01/2023012739.pdf",
+        "page": 1,
+        "sha256": "ab0ca15785fbd17a1b7fbb7ee4a49bd5fdba5afadc04cee1fe1bb418e7f1fe55",
+        "listed_on": "2023-01-27",
+        "gazetted_on": "2023-01-25",
+        "issue": 295
+      },
+      "status": "selected",
+      "original_due": "2024-01-24",
+      "checkpoint": "2023-12-25",
+      "split": "training"
+    },
+    {
+      "id": "N038",
+      "name": "Infopark Phase 2 four-lane access road",
+      "district": "Ernakulam",
+      "reference": "C6-7899/2021/DCEKM",
+      "group": "eog-2023-410",
+      "listing": "https://ernakulam.nic.in/en/document-category/general-projects/page/19/",
+      "listing_title": "Infopark road phase 2- 11(1) notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2023/02/2023021527.pdf",
+        "page": 1,
+        "sha256": "0c8675ab54862934ee177f57cde30734f6fe05d9616c8bc7b9624e8213676e34",
+        "listed_on": "2023-02-02",
+        "gazetted_on": "2023-02-03",
+        "issue": 410
+      },
+      "status": "selected",
+      "original_due": "2024-02-02",
+      "checkpoint": "2024-01-03",
+      "split": "training"
+    },
+    {
+      "id": "N039",
+      "name": "Kanacheri Bridge",
+      "district": "Alappuzha",
+      "reference": "G3/1785/2022",
+      "group": "eog-2023-625",
+      "listing": "https://alappuzha.nic.in/en/document-category/land-acquisition-notification/page/13/",
+      "listing_title": "Kanacheri bridge & Approach road construction – Form 7 Gazette notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2023/02/2023022341.pdf",
+        "page": 1,
+        "sha256": "82da51ae9eaa0d5371cb3c22d98e8ecb2ae90a71b6e8fa8aa35492e80d9eab89",
+        "listed_on": "2023-02-23",
+        "gazetted_on": "2023-02-21",
+        "issue": 625
+      },
+      "status": "selected",
+      "original_due": "2024-02-20",
+      "checkpoint": "2024-01-21",
+      "split": "training"
+    },
+    {
+      "id": "N040",
+      "name": "Eloorkkara–Uliyannoor Bridge approach (additional)",
+      "district": "Ernakulam",
+      "reference": "C5-103/2021/DCEKM",
+      "group": "eog-2023-724",
+      "listing": "https://ernakulam.nic.in/en/document-category/general-projects/page/19/",
+      "listing_title": "C5-103/2021/DCEKM –Eloorkkara -Uliyannoor Bridge Approach Road Additional Acquisition – 11(1) Notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2023/03/2023030214.pdf",
+        "page": 1,
+        "sha256": "0343b2630a24e4cbb3de3e75014b61d8abd52a1479ada140e6315f1a7e912ebb",
+        "listed_on": "2023-02-28",
+        "gazetted_on": "2023-02-28",
+        "issue": 724
+      },
+      "status": "supplemental_scope",
+      "note": "Additional parcels; not the first notice of a separately verified original scope."
+    },
+    {
+      "id": "N041",
+      "name": "Chathankary Concorde Bridge",
+      "district": "Alappuzha",
+      "reference": "Kerala EOG 2023/830",
+      "group": "eog-2023-830",
+      "listing": "https://alappuzha.nic.in/en/document-category/land-acquisition-notification/page/13/",
+      "listing_title": "Chathankary Concorde Bridge – Form 7",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2023/03/2023030781.pdf",
+        "page": 1,
+        "sha256": "3b3c5cf1034a937c157d54a03dc8d5834dd11a96170b86dca244b20c45ef00ea",
+        "listed_on": "2023-03-07",
+        "gazetted_on": "2023-03-06",
+        "issue": 830
+      },
+      "status": "prior_project",
+      "note": "Prior expanded duration study"
+    },
+    {
+      "id": "N042",
+      "name": "Mudikode Bridge",
+      "district": "Malappuram",
+      "reference": "C 324/21",
+      "group": "eog-2023-1348",
+      "listing": "https://malappuram.nic.in/en/document-category/notification/page/20/",
+      "listing_title": "Mudikode Bridge 11(1) Notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2023/04/2023041920.pdf",
+        "page": 1,
+        "sha256": "f3fe2840e06f9acb0fc98c4a654b7371aacc055e4cc30863b4293b2ec0f23c6e",
+        "listed_on": "2023-04-19",
+        "gazetted_on": "2023-04-17",
+        "issue": 1348
+      },
+      "status": "selected",
+      "original_due": "2024-04-16",
+      "checkpoint": "2024-03-17",
+      "split": "training"
+    },
+    {
+      "id": "N043",
+      "name": "KBIC corrigendum",
+      "district": "Palakkad",
+      "reference": "Kerala EOG 2023/2087",
+      "group": "kbic",
+      "listing": "https://palakkad.nic.in/en/documents/page/15/",
+      "listing_title": "KBIC – Publishing of Gazatte Notifiaction – 11(1)",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2023/06/2023062798.pdf",
+        "page": 1,
+        "sha256": "471a0082b0676b99f76e6c20d2cd32babdb15a0b243ecc3ba1329b18a92cd87f",
+        "listed_on": "2023-06-27",
+        "gazetted_on": "2023-06-21",
+        "issue": 2087
+      },
+      "status": "not_initial",
+      "note": "Gazette 2087 is a corrigendum, not an original."
+    },
+    {
+      "id": "N044",
+      "name": "KBIC Kannambra Phase I (additional)",
+      "district": "Palakkad",
+      "reference": "G.O.(P) 183/2023/RD",
+      "group": "kbic",
+      "listing": "https://palakkad.nic.in/en/documents/page/14/",
+      "listing_title": "Kannambra -I Additional Acquisition- Notification as per sec.11(1) of RFCTLARR Act 2013",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2023/08/2023080492.pdf",
+        "page": 1,
+        "sha256": "e08b5414e11677a13fb2c5602fddca63e117f99d321fa452a98f47e61f6cac97",
+        "listed_on": "2023-08-04",
+        "gazetted_on": "2023-07-27",
+        "issue": 2503
+      },
+      "status": "supplemental_scope",
+      "note": "Additional parcels; not the first notice of a separately verified original scope."
+    },
+    {
+      "id": "N045",
+      "name": "Nangarkulangara railway overbridge",
+      "district": "Alappuzha",
+      "reference": "Kerala EOG 2023/2570",
+      "group": "eog-2023-2570",
+      "listing": "https://alappuzha.nic.in/en/document-category/land-acquisition-notification/page/11/",
+      "listing_title": "Nangarkulangara Form – 7 Gazette Notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2023/08/2023080567.pdf",
+        "page": 1,
+        "sha256": "1d1a61b39450e2ebe6d60047eb09dd8b22233da20761a7c1a74ee3b0805f743c",
+        "listed_on": "2023-08-05",
+        "gazetted_on": "2023-08-03",
+        "issue": 2570
+      },
+      "status": "prior_project",
+      "note": "Prior expanded duration study"
+    },
+    {
+      "id": "N046",
+      "name": "Vayalar Junction–Pallippuram Infopark road/bridge",
+      "district": "Alappuzha",
+      "reference": "DCALP/7434/2023-G4",
+      "group": "vayalar-pallippuram-road-bridge",
+      "listing": "https://alappuzha.nic.in/en/document-category/land-acquisition-notification/page/11/",
+      "listing_title": "Cherthala Taluk – Vayalar Junction to Pallipuram Infopark Road/Bridge Construction Initial Notification – Form No. 7",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2023/09/2023090432.pdf",
+        "page": 1,
+        "sha256": "03db4db7b253668f8ea03a58df1754d6e898eb76b41894456d4351d23906b84b",
+        "listed_on": "2023-09-04",
+        "gazetted_on": "2023-08-23",
+        "issue": 2787
+      },
+      "status": "selected",
+      "original_due": "2024-08-22",
+      "checkpoint": "2024-07-23",
+      "split": "training"
+    },
+    {
+      "id": "N047",
+      "name": "Vayalar Junction–Pallippuram Infopark road/bridge (corrigendum)",
+      "district": "Alappuzha",
+      "reference": "DCALP/7434/2023-G4",
+      "group": "vayalar-pallippuram-road-bridge",
+      "listing": "https://alappuzha.nic.in/en/document-category/land-acquisition-notification/page/11/",
+      "listing_title": "Cherthala Taluk – Vayalar Junction to Pallipuram Infopark Road/Bridge Construction Initial Notification – Form No. 7",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2023/09/2023090431.pdf",
+        "page": 1,
+        "sha256": "848555b75ec1bf85cbba231506150b6ae4e6fc8a04153625286162a0d0bcc4ab",
+        "listed_on": "2023-09-04",
+        "gazetted_on": "2023-09-01",
+        "issue": 2847
+      },
+      "status": "not_initial",
+      "note": "Gazette 2847 explicitly corrects Gazette 2787 (N046); it does not reset the clock."
+    },
+    {
+      "id": "N048",
+      "name": "KBIC Pudussery Central",
+      "district": "Palakkad",
+      "reference": "G.O.(P) 198/2023/RD",
+      "group": "kbic",
+      "listing": "https://palakkad.nic.in/en/documents/page/14/",
+      "listing_title": "KBIC- 11(1) regarding publication of Gazette Notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2023/09/2023092149.pdf",
+        "page": 1,
+        "sha256": "5a00f4257a7c07d6b8696d603181282bc22745a44623dccbf53c03ae7c116b50",
+        "listed_on": "2023-09-21",
+        "gazetted_on": "2023-08-21",
+        "issue": 2759
+      },
+      "status": "selected",
+      "original_due": "2024-08-20",
+      "checkpoint": "2024-07-21",
+      "split": "training"
+    },
+    {
+      "id": "N049",
+      "name": "Chalechira Bridge",
+      "district": "Alappuzha",
+      "reference": "Kerala EOG 2023/3104",
+      "group": "eog-2023-3104",
+      "listing": "https://alappuzha.nic.in/en/document-category/land-acquisition-notification/page/11/",
+      "listing_title": "Kuttanad Taluk Chalechira Bridge & Associated Road Construction form no. 7",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2023/09/2023092617.pdf",
+        "page": 1,
+        "sha256": "84fea8e8bd7071a782e1ca19b531fa1dc6b85e66556171973b01137becc4fc82",
+        "listed_on": "2023-09-26",
+        "gazetted_on": "2023-09-21",
+        "issue": 3104
+      },
+      "status": "selected",
+      "original_due": "2024-09-20",
+      "checkpoint": "2024-08-21",
+      "split": "training"
+    },
+    {
+      "id": "N050",
+      "name": "Chendamangalam–Mattupuram Bridge approach",
+      "district": "Ernakulam",
+      "reference": "C6-4051/2023/DCEKM",
+      "group": "eog-2023-3460",
+      "listing": "https://ernakulam.nic.in/en/document-category/general-projects/page/14/",
+      "listing_title": "C6-4051/2023/DCEKM – construction of Approach way to Chendamangalam – Mattupuram Bridge – 11(1) notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2023/10/2023102879.pdf",
+        "page": 1,
+        "sha256": "5b97590c669a81f15edba462555973a6cb5946c2b81d60f8cb0bd55b3129c2f8",
+        "listed_on": "2023-10-18",
+        "gazetted_on": "2023-10-27",
+        "issue": 3460
+      },
+      "status": "selected",
+      "original_due": "2024-10-26",
+      "checkpoint": "2024-09-26",
+      "split": "training"
+    },
+    {
+      "id": "N051",
+      "name": "Rowing track and sports hostel",
+      "district": "Alappuzha",
+      "reference": "G5-8124/2018",
+      "group": "rowing-track-hostel",
+      "listing": "https://alappuzha.nic.in/en/document-category/land-acquisition-notification/page/11/",
+      "listing_title": "Construction of Roving Track Maintenance Hostel – Form No.7",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2023/10/2023102684.pdf",
+        "page": 1,
+        "sha256": "f6eac35c5e718612d84af60b741f191572677a15502fc7a72f496481cc1292f4",
+        "listed_on": "2023-10-26",
+        "gazetted_on": "2023-10-21",
+        "issue": 3416
+      },
+      "status": "selected",
+      "original_due": "2024-10-20",
+      "checkpoint": "2024-09-20",
+      "split": "training"
+    },
+    {
+      "id": "N052",
+      "name": "Kochi Metro Phase 2, J.L.N. Stadium–Kakkanad Infopark",
+      "district": "Ernakulam",
+      "reference": "C12-1171/22",
+      "group": "kochi-metro-phase-2",
+      "listing": "https://ernakulam.nic.in/en/document-category/metro-projects/page/10/",
+      "listing_title": "J.L.N. station to Kakkanad Infopark – acquisition of land – publication of notification 11(1)",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2023/11/2023110297.pdf",
+        "page": 1,
+        "sha256": "b2f580bc9a50c9dfad2f4219e025278dc40def7b28402397eba13c6557d34532",
+        "listed_on": "2023-10-31",
+        "gazetted_on": "2023-10-31",
+        "issue": 3507
+      },
+      "status": "selected",
+      "original_due": "2024-10-30",
+      "checkpoint": "2024-09-30",
+      "split": "withheld_related"
+    },
+    {
+      "id": "N053",
+      "name": "KC Bridge and approach road",
+      "district": "Alappuzha",
+      "reference": "DCALP/2510/2022-G3",
+      "group": null,
+      "listing": "https://alappuzha.nic.in/en/document-category/land-acquisition-notification/page/10/",
+      "listing_title": "Construction of KC Bridge & Approach Road – Preliminary Notification – DC Proceedings.",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2023/11/2023110964.pdf",
+        "page": 1,
+        "sha256": "128b3d18af068a8dff340fdc615a79dd4140042cb28ffedd32a7575593a92466",
+        "listed_on": "2023-11-02",
+        "gazetted_on": null,
+        "issue": null
+      },
+      "status": "no_primary_anchor",
+      "note": "Collector's Section 15 objections decision, not the original: its p. 1 cites Gazette 2728 of 18 August 2023."
+    },
+    {
+      "id": "N054",
+      "name": "Kootamvathukal Bridge",
+      "district": "Alappuzha",
+      "reference": "Kerala EOG 2023/3617",
+      "group": "eog-2023-3617",
+      "listing": "https://alappuzha.nic.in/en/document-category/land-acquisition-notification/page/10/",
+      "listing_title": "Construction of Kootamvathukal Bridge – Initial Notification Form No. 7",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2023/11/2023111372.pdf",
+        "page": 1,
+        "sha256": "8871364b0f4b9c7b392a3606b3eaa3b733d4a9b1dcd690399db187cf1cd3ceed",
+        "listed_on": "2023-11-13",
+        "gazetted_on": "2023-11-09",
+        "issue": 3617
+      },
+      "status": "selected",
+      "original_due": "2024-11-08",
+      "checkpoint": "2024-10-09",
+      "split": "training"
+    },
+    {
+      "id": "N055",
+      "name": "Nairthodu Bridge",
+      "district": "Malappuram",
+      "reference": "29/2021",
+      "group": "eog-2023-3726",
+      "listing": "https://malappuram.nic.in/en/document-category/notification/page/16/",
+      "listing_title": "LAND ACQUISITION FOR NAIRTHODU PALAM AND APPROACH ROAD- 11(1) GAZETTE NOTIFICATION PUBLISHING REGARDING",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2023/11/2023112218.pdf",
+        "page": 1,
+        "sha256": "a48e4f6a7eb2d1881da1ef0c97a2f469ade291d779d1ae941bf11d8c0790da49",
+        "listed_on": "2023-11-22",
+        "gazetted_on": "2023-11-18",
+        "issue": 3726
+      },
+      "status": "selected",
+      "original_due": "2024-11-17",
+      "checkpoint": "2024-10-18",
+      "split": "training"
+    },
+    {
+      "id": "N056",
+      "name": "Panambalam Bridge",
+      "district": "Malappuram",
+      "reference": "267/2022",
+      "group": "eog-2023-3725",
+      "listing": "https://malappuram.nic.in/en/document-category/notification/page/15/",
+      "listing_title": "LAND ACQUISITION PANAMBALAM PALAM & APPROACH ROAD – 11(1) NOTIFICATION PUBLISHING REGARDING",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2023/11/2023112331.pdf",
+        "page": 1,
+        "sha256": "905ebf963e758cc5c6339bc3694d13ae63eaa35789c3f8e9bb6174e2442027c1",
+        "listed_on": "2023-11-23",
+        "gazetted_on": "2023-11-18",
+        "issue": 3725
+      },
+      "status": "selected",
+      "original_due": "2024-11-17",
+      "checkpoint": "2024-10-18",
+      "split": "training"
+    },
+    {
+      "id": "N057",
+      "name": "Koottilathara–Manjakkadavu Bridge",
+      "district": "Malappuram",
+      "reference": "DCMPM/7678/2021-LA4",
+      "group": "koottilathara-manjakkadavu",
+      "listing": "https://malappuram.nic.in/en/document-category/notification/page/15/",
+      "listing_title": "LAND ACQUISITION FOR KOOTTILATHARA MANJAKKADAVU BRIDGE & APPROACH ROAD- 11(1) GAZETTE NOTIFICATION PUBLISHING REGARDING",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2023/11/2023112487.pdf",
+        "page": 1,
+        "sha256": "98de92e5c7e32690d0ea87a1184c84f807d40d48433ab24056f96e7083bf7efc",
+        "listed_on": "2023-11-24",
+        "gazetted_on": "2023-11-17",
+        "issue": 3710
+      },
+      "status": "prior_project",
+      "note": "Prior public deadline readiness sample"
+    },
+    {
+      "id": "N058",
+      "name": "Kannittaparamp Bridge",
+      "district": "Alappuzha",
+      "reference": "Kerala EOG 2023/3791",
+      "group": "eog-2023-3791",
+      "listing": "https://alappuzha.nic.in/en/document-category/land-acquisition-notification/page/10/",
+      "listing_title": "Construction of Kannittaparamp (GPM) Bridge & Associated Road – Initial Notification – Form No.7.",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2023/11/2023112890.pdf",
+        "page": 1,
+        "sha256": "a0318a317d307e243da23c8b0d7a2ee69f39e5b0639340e675443c73f0a4e309",
+        "listed_on": "2023-11-28",
+        "gazetted_on": "2023-11-24",
+        "issue": 3791
+      },
+      "status": "prior_project",
+      "note": "Prior expanded duration study"
+    },
+    {
+      "id": "N059",
+      "name": "Chakkulathukadav Bridge",
+      "district": "Alappuzha",
+      "reference": "Kerala EOG 2023/3907",
+      "group": "eog-2023-3907",
+      "listing": "https://alappuzha.nic.in/en/document-category/land-acquisition-notification/page/10/",
+      "listing_title": "Construction of Chakkulathukadav Bridge – Initial Notification – Form No.7",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2023/12/2023120450.pdf",
+        "page": 1,
+        "sha256": "d0af5c89ad4e54dbe265d3563402ec991b31eca9ec915342eb64ff9060943345",
+        "listed_on": "2023-12-04",
+        "gazetted_on": "2023-12-01",
+        "issue": 3907
+      },
+      "status": "selected",
+      "original_due": "2024-11-30",
+      "checkpoint": "2024-10-31",
+      "split": "training"
+    },
+    {
+      "id": "N060",
+      "name": "Geemangalam Bridge",
+      "district": "Alappuzha",
+      "reference": "Kerala EOG 2023/3893",
+      "group": "eog-2023-3893",
+      "listing": "https://alappuzha.nic.in/en/document-category/land-acquisition-notification/page/10/",
+      "listing_title": "Geemangalam Bridge & Road Construction – Form No 7 – Initial Notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2023/12/2023120582.pdf",
+        "page": 1,
+        "sha256": "b1389735baa8a7e876bc544c23eaa6cfa3a883b47453ac055b0604fbf9e13fb5",
+        "listed_on": "2023-12-05",
+        "gazetted_on": "2023-11-30",
+        "issue": 3893
+      },
+      "status": "prior_project",
+      "note": "Prior expanded duration study"
+    },
+    {
+      "id": "N061",
+      "name": "Anjudi–Kundungal Bridge",
+      "district": "Malappuram",
+      "reference": "16/2021",
+      "group": "eog-2023-4000",
+      "listing": "https://malappuram.nic.in/en/document-category/notification/page/15/",
+      "listing_title": "LAND ACQUISITION FOR ANJUDI KUNDUNGAL BRIDGE & APPROACH ROAD – 11(1) NOTIFICATION PUBLISHING REGARDING",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2023/12/2023122722.pdf",
+        "page": 1,
+        "sha256": "cd46413250cd51698622ffb6044dfcdd93672b44ec2d7e37785fcdeeb8bdf205",
+        "listed_on": "2023-12-27",
+        "gazetted_on": "2023-12-08",
+        "issue": 4000
+      },
+      "status": "selected",
+      "original_due": "2024-12-07",
+      "checkpoint": "2024-11-07",
+      "split": "training"
+    },
+    {
+      "id": "N062",
+      "name": "Nilambur Bypass",
+      "district": "Malappuram",
+      "reference": "G.O.(P) 8/2024/RD",
+      "group": "eog-2024-86",
+      "listing": "https://malappuram.nic.in/en/document-category/notification/page/15/",
+      "listing_title": "NILAMBUR TALUK-NILAMBUR BY PASS -Publication of 11(1) Notification in District Collector’s Web Site – regd.",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2024/01/2024010990.pdf",
+        "page": 1,
+        "sha256": "d99170359e70bd64a88dc832a5af3bd5b5c1ba0ef0213896d75f0b639b98c1d9",
+        "listed_on": "2024-01-09",
+        "gazetted_on": "2024-01-06",
+        "issue": 86
+      },
+      "status": "selected",
+      "original_due": "2025-01-05",
+      "checkpoint": "2024-12-06",
+      "split": "training"
+    },
+    {
+      "id": "N063",
+      "name": "IURWTS Muttar STA",
+      "district": "Ernakulam",
+      "reference": "C11-892/22",
+      "group": "kochi-iurwts",
+      "listing": "https://ernakulam.nic.in/en/document-category/general-projects/page/12/",
+      "listing_title": "LA – IURWTS Project – Muttar – STA -11(1) Notice",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2024/01/2024011865.pdf",
+        "page": 1,
+        "sha256": "3df4e88aa4f7b9be4955ef61ff9d3e25c4f8affb13c7e2e184aa588015145785",
+        "listed_on": "2024-01-12",
+        "gazetted_on": "2024-01-12",
+        "issue": 144
+      },
+      "status": "prior_project",
+      "note": "Same IURWTS project family as the prior public readiness Puravankara case"
+    },
+    {
+      "id": "N064",
+      "name": "IURWTS Perandoor STP",
+      "district": "Ernakulam",
+      "reference": "C11-890/22",
+      "group": "kochi-iurwts",
+      "listing": "https://ernakulam.nic.in/en/document-category/metro-projects/page/10/",
+      "listing_title": "IURWTS Project – Perandoor – STP Construction – 11(1) notice",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2024/01/2024011854.pdf",
+        "page": 1,
+        "sha256": "56e25fc9a83e5dc87d6396a3f6ae98fc5e7fc7d35c8bf8facfc59d28c4ddc624",
+        "listed_on": "2024-01-12",
+        "gazetted_on": "2024-01-12",
+        "issue": 146
+      },
+      "status": "prior_project",
+      "note": "Same IURWTS project family as the prior public readiness Puravankara case"
+    },
+    {
+      "id": "N065",
+      "name": "IURWTS Perandoor STP (Collector order)",
+      "district": "Ernakulam",
+      "reference": "C11-890/22",
+      "group": "kochi-iurwts",
+      "listing": "https://ernakulam.nic.in/en/document-category/metro-projects/page/10/",
+      "listing_title": "IURWTS Project – Perandoor – STP Construction – 11(1) notice",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2024/01/2024011853.pdf",
+        "page": 1,
+        "sha256": "50797bc53d4f233faccd1f311cdb8252e0ad15bf3b962b066418d67e04e6735c",
+        "listed_on": "2024-01-12",
+        "gazetted_on": null,
+        "issue": null
+      },
+      "status": "not_initial",
+      "note": "Pre-notice Perandoor Collector order, not a Gazette."
+    },
+    {
+      "id": "N066",
+      "name": "Kainakary Church Bridge",
+      "district": "Alappuzha",
+      "reference": "Kerala EOG 2024/153",
+      "group": "eog-2024-153",
+      "listing": "https://alappuzha.nic.in/en/document-category/land-acquisition-notification/page/9/",
+      "listing_title": "Kuttanad Taluk – Construction of Church Bridge & Approach Road – Form No – 7 Initial Notification.",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2024/01/2024011864.pdf",
+        "page": 1,
+        "sha256": "58737474a5b02cb1535b5f5893c3040d860c289480c00f612bcbcc73cc4b4ab7",
+        "listed_on": "2024-01-18",
+        "gazetted_on": "2024-01-16",
+        "issue": 153
+      },
+      "status": "prior_project",
+      "note": "Prior expanded duration study"
+    },
+    {
+      "id": "N067",
+      "name": "Govenda Bridge",
+      "district": "Alappuzha",
+      "reference": "Kerala EOG 2024/152",
+      "group": "eog-2024-152",
+      "listing": "https://alappuzha.nic.in/en/document-category/land-acquisition-notification/page/9/",
+      "listing_title": "Kuttanad Taluk – Construction of Govenda Bridge & Approach Road – Form No. 7- Initial Notification.",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2024/01/2024011852.pdf",
+        "page": 1,
+        "sha256": "e15814be76ae08b91fb0a008484cbeab123a7b36554c06c897402b0d7d4a3ed9",
+        "listed_on": "2024-01-18",
+        "gazetted_on": "2024-01-16",
+        "issue": 152
+      },
+      "status": "prior_project",
+      "note": "Prior expanded duration study"
+    },
+    {
+      "id": "N068",
+      "name": "Pulinkunnu Bridge (extension)",
+      "district": "Alappuzha",
+      "reference": "G3-2109/2020",
+      "group": "eog-2024-162",
+      "listing": "https://alappuzha.nic.in/en/document-category/land-acquisition-notification/page/9/",
+      "listing_title": "Construction of Pulinkunnu Bridge – 11(1) Notification.",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2024/01/2024011944.pdf",
+        "page": 2,
+        "sha256": "5973651c60085762e3b5e4d8085204abee422f4d6f5319eebb5c491bcb7a8cfd",
+        "listed_on": "2024-01-19",
+        "gazetted_on": "2024-01-16",
+        "issue": 162
+      },
+      "status": "not_initial",
+      "note": "Gazette 162 p. 2 is an extension citing Gazette 31 of 6 January 2023."
+    },
+    {
+      "id": "N069",
+      "name": "Kainakary Muttel Bridge (extension)",
+      "district": "Alappuzha",
+      "reference": "DCALP/G3/459/2023",
+      "group": "kainakary-muttel",
+      "listing": "https://alappuzha.nic.in/en/document-category/land-acquisition-notification/page/9/",
+      "listing_title": "Construction of Muttel Bridge – 11(1) Notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2024/01/2024012910.pdf",
+        "page": 2,
+        "sha256": "ccd8d93b57db88f9086b591d2f2b37f073c6ccd1435c47a02d8a2d7ea0423fed",
+        "listed_on": "2024-01-29",
+        "gazetted_on": "2024-01-27",
+        "issue": 335
+      },
+      "status": "not_initial",
+      "note": "Gazette 335 p. 2 is an extension of Gazette 227 (N036)."
+    },
+    {
+      "id": "N070",
+      "name": "Koottilathara–Manjakkadavu Bridge (corrigendum)",
+      "district": "Malappuram",
+      "reference": "DCMPM/7678/2021-LA4",
+      "group": "koottilathara-manjakkadavu",
+      "listing": "https://malappuram.nic.in/en/document-category/notification/page/14/",
+      "listing_title": "LA FOR KOOTTILATHARA MANJAKKADAVU BRIDGE & APPROACH ROAD IN TIRUR TALUK- 11(1) ERRATTUM NOTIFICATION PUBLISHING REGARDING",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2024/02/2024020716.pdf",
+        "page": 1,
+        "sha256": "ec0e31ed4f8a4e847931722634d189962f7ec34e387e9b179cbdfac9741d0b80",
+        "listed_on": "2024-02-07",
+        "gazetted_on": "2024-01-31",
+        "issue": 389
+      },
+      "status": "not_initial",
+      "note": "Gazette 389 corrects the Koottilathara–Manjakkadavu notice (N057)."
+    },
+    {
+      "id": "N071",
+      "name": "Nilambur Government Arts and Science College",
+      "district": "Malappuram",
+      "reference": "G.O.(P) 135/2024/RD",
+      "group": "eog-2024-1975",
+      "listing": "https://malappuram.nic.in/en/document-category/notification/page/13/",
+      "listing_title": "LAND ACQUISITION- NILAMBUR TALUK- AMRAMBALAM VILLAGE -NILAMBUR GOVT. ARTS & SCIENCE COLLEGE PUBLICATION OF 11(1) NOTIFICATION",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2024/06/2024062684.pdf",
+        "page": 1,
+        "sha256": "b6380c15596f722d6397f2d77077b4a3db935aeeb39ecc8be1d5e57fded83b1d",
+        "listed_on": "2024-06-26",
+        "gazetted_on": "2024-06-22",
+        "issue": 1975
+      },
+      "status": "selected",
+      "original_due": "2025-06-21",
+      "checkpoint": "2025-05-22",
+      "split": "training"
+    },
+    {
+      "id": "N072",
+      "name": "Edathala–Pongattussery road",
+      "district": "Ernakulam",
+      "reference": "DCEKM/1780/2022",
+      "group": "eog-2024-2327",
+      "listing": "https://ernakulam.nic.in/en/document-category/general-projects/page/10/",
+      "listing_title": "Edathala-Pongattussery road widening across PVIP Canal-11(1) Gazzatte",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2024/08/2024080222.pdf",
+        "page": 1,
+        "sha256": "85610d35fcf8cc01506b00f0253c559696c4b66dd5460af72963868e0d921087",
+        "listed_on": "2024-07-18",
+        "gazetted_on": "2024-07-18",
+        "issue": 2327
+      },
+      "status": "selected",
+      "original_due": "2025-07-17",
+      "checkpoint": "2025-06-17",
+      "split": "training"
+    },
+    {
+      "id": "N073",
+      "name": "Kureekad railway overbridge",
+      "district": "Ernakulam",
+      "reference": "C4-9138/22/DCEKM",
+      "group": "eog-2024-2325",
+      "listing": "https://ernakulam.nic.in/en/document-category/general-projects/page/11/",
+      "listing_title": "C4-9138/2022 Kureekad ROB – 11(1) Gazzatte Notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2024/08/2024080261.pdf",
+        "page": 1,
+        "sha256": "c4324a02f926e74f5fca55f7b7990920d2f12844b0876ee2cab1321aa276999d",
+        "listed_on": "2024-07-18",
+        "gazetted_on": "2024-07-18",
+        "issue": 2325
+      },
+      "status": "selected",
+      "original_due": "2025-07-17",
+      "checkpoint": "2025-06-17",
+      "split": "training"
+    },
+    {
+      "id": "N074",
+      "name": "Oradampalam–Vylongara Bypass",
+      "district": "Malappuram",
+      "reference": "DCMPM/11470/2018-LA3",
+      "group": "oradampalam-vylongara",
+      "listing": "https://malappuram.nic.in/en/document-category/notification/page/12/",
+      "listing_title": "MALAPPURAM DISTRICT – ORADAM PALAM – VYLONGARA BYPASS ROAD – 11(1) Notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2024/08/2024080754.pdf",
+        "page": 1,
+        "sha256": "77443718b28a9567eb902c906eef24f29779635fbcc5dc507e11c6112630f502",
+        "listed_on": "2024-08-07",
+        "gazetted_on": "2024-08-05",
+        "issue": 2530
+      },
+      "status": "selected",
+      "original_due": "2025-08-04",
+      "checkpoint": "2025-07-05",
+      "split": "training"
+    },
+    {
+      "id": "N075",
+      "name": "Mankombu Flyover",
+      "district": "Alappuzha",
+      "reference": "G3/12114/2023",
+      "group": "eog-2024-2587",
+      "listing": "https://alappuzha.nic.in/en/document-category/land-acquisition-notification/page/9/",
+      "listing_title": "Kuttanad Taluk – Construction of Mankombu Flyover – Initial Notification – Form No.7.",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2024/08/2024081693.pdf",
+        "page": 1,
+        "sha256": "3bb82a097d85594bc4ea6dc0e8a7852f1f8ab5bd89ea8f10d9b971d03f8825c1",
+        "listed_on": "2024-08-16",
+        "gazetted_on": "2024-08-08",
+        "issue": 2587
+      },
+      "status": "selected",
+      "original_due": "2025-08-07",
+      "checkpoint": "2025-07-08",
+      "split": "training"
+    },
+    {
+      "id": "N076",
+      "name": "Thankamani bus stand",
+      "district": "Idukki",
+      "reference": "C7-4799/2023",
+      "group": "eog-2024-2916",
+      "listing": "https://idukki.nic.in/en/document-category/land-acquisition/page/3/",
+      "listing_title": "Thankamani bus stand development Kamakshy Panchayat – 11(1) Notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3757b505cfd34c64c85ca5b5690ee5293/uploads/2024/09/2024091929.pdf",
+        "page": 1,
+        "sha256": "a0a4dc97b41138bd53cc47283a5bd24d6c1d2324f11539706c8f03eeeb4a9a56",
+        "listed_on": "2024-09-11",
+        "gazetted_on": "2024-09-11",
+        "issue": 2916
+      },
+      "status": "prior_project",
+      "note": "Prior Idukki declaration pilot"
+    },
+    {
+      "id": "N077",
+      "name": "Ramakkalmedu green energy corridor",
+      "district": "Idukki",
+      "reference": "C7-5040/2023/DCIDK",
+      "group": "eog-2024-2918",
+      "listing": "https://idukki.nic.in/en/document-category/land-acquisition/page/3/",
+      "listing_title": "KSEB Ramakkalmedu Green Energy Corridor Nirmala city Kattappana Village- 11(1) Notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3757b505cfd34c64c85ca5b5690ee5293/uploads/2024/09/2024091858.pdf",
+        "page": 1,
+        "sha256": "f2aa78f7a2dbb3db3a736225bef8fc3529a56e6d65680436977b96bb61bba6e1",
+        "listed_on": "2024-09-11",
+        "gazetted_on": "2024-09-11",
+        "issue": 2918
+      },
+      "status": "prior_project",
+      "note": "Prior Idukki declaration pilot"
+    },
+    {
+      "id": "N078",
+      "name": "Pookaithakadavu Bridge",
+      "district": "Malappuram",
+      "reference": "DCMPM/4389/2020-LA4",
+      "group": "pookaithakadavu-bridge",
+      "listing": "https://malappuram.nic.in/en/document-category/notification/page/11/",
+      "listing_title": "Land Acquisition-Malappuram District – POOKAITHAKADAVU PALAM – APPROACH ROAD – 11(1) Notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2024/11/2024110416.pdf",
+        "page": 1,
+        "sha256": "c97db6cfcd4243793fd71eb447456b2d5534088e1254df222a32c7d15356f88f",
+        "listed_on": "2024-11-04",
+        "gazetted_on": "2024-10-30",
+        "issue": 3464
+      },
+      "status": "selected",
+      "original_due": "2025-10-29",
+      "checkpoint": "2025-09-29",
+      "split": "training"
+    },
+    {
+      "id": "N079",
+      "name": "Pappootty Hall–Vengalloor River View Road",
+      "district": "Idukki",
+      "reference": "C7-5258/2023",
+      "group": "eog-2024-3942",
+      "listing": "https://idukki.nic.in/en/document-category/land-acquisition/page/2/",
+      "listing_title": "Pappootty Hall Vengalloor River View Road Development – Thodupuzha Taluk, Thodupuzha Village – 11(1) Preliminary notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3757b505cfd34c64c85ca5b5690ee5293/uploads/2024/12/2024122427.pdf",
+        "page": 1,
+        "sha256": "e461d539ab22fc8d3f62e6a0f0e019cf82d9d57a240e8dedad20087f994a66a1",
+        "listed_on": "2024-12-24",
+        "gazetted_on": "2024-12-10",
+        "issue": 3942
+      },
+      "status": "prior_project",
+      "note": "Prior Idukki declaration pilot"
+    },
+    {
+      "id": "N080",
+      "name": "Anjuthuruthu Bridge (extension)",
+      "district": "Alappuzha",
+      "reference": "G4-3804/2019",
+      "group": "eog-2024-4029",
+      "listing": "https://alappuzha.nic.in/en/document-category/land-acquisition-notification/page/7/",
+      "listing_title": "Anjuthuruthu bridge construction 11(1) Gazette notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2024/12/2024122633.pdf",
+        "page": 2,
+        "sha256": "e8f10159c561a6ba537aa425a351c68578e4d256ac12dee6acfe03efaef3c022",
+        "listed_on": "2024-12-26",
+        "gazetted_on": "2024-12-20",
+        "issue": 4029
+      },
+      "status": "not_initial",
+      "note": "Gazette 4029 p. 2 is an extension of Gazette 1708, not an original."
+    },
+    {
+      "id": "N081",
+      "name": "Kankankadavu Bridge",
+      "district": "Palakkad",
+      "reference": "DCPKD/3856/2023-C5",
+      "group": "eog-2024-4041",
+      "listing": "https://palakkad.nic.in/en/documents/page/8/",
+      "listing_title": "Kankankadavu 11(1) Notification – reg..",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2025/01/2025010326.pdf",
+        "page": 1,
+        "sha256": "77d20e1d5e19acb96b258699b10ff3859f414751ab8affbd5533a7b81b826ccb",
+        "listed_on": "2025-01-03",
+        "gazetted_on": "2024-12-20",
+        "issue": 4041
+      },
+      "status": "prior_project",
+      "note": "Prior public deadline readiness sample"
+    },
+    {
+      "id": "N082",
+      "name": "Kundannur Junction",
+      "district": "Ernakulam",
+      "reference": "DCEKM/4616/2023-C4",
+      "group": "eog-2025-70",
+      "listing": "https://ernakulam.nic.in/en/document-category/general-projects/page/9/",
+      "listing_title": "DCEKM/4616/2023-C4 – LA for Kundannur Junction Development- 11(1) Gazzatte Notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2025/01/2025011543.pdf",
+        "page": 1,
+        "sha256": "527c06e0cc9a2a3066aa77cc138ed8d075d58b24908512bbbaf136bc58607ee1",
+        "listed_on": "2025-01-08",
+        "gazetted_on": "2025-01-08",
+        "issue": 70
+      },
+      "status": "selected",
+      "original_due": "2026-01-07",
+      "checkpoint": "2025-12-08",
+      "split": "training"
+    },
+    {
+      "id": "N083",
+      "name": "Calicut International Airport runway lights",
+      "district": "Malappuram",
+      "reference": "DCMPM/4727/2022-LA1",
+      "group": "eog-2025-751",
+      "listing": "https://malappuram.nic.in/en/document-category/notification/page/10/",
+      "listing_title": "Land Acquisition of 11.5 Ares for the Installation of Runway Lead In Lights (RLIL) and Solar Powered Hazard Light (SPHL) at Calicut International Airport – 11 (1) Gazette Notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2025/03/2025030192.pdf",
+        "page": 1,
+        "sha256": "a07d6857317377948aae9f6caa63075422b8336216d3478cfbdda83c51c5d1e6",
+        "listed_on": "2025-03-01",
+        "gazetted_on": "2025-02-28",
+        "issue": 751
+      },
+      "status": "selected",
+      "original_due": "2026-02-27",
+      "checkpoint": "2026-01-28",
+      "split": "evaluation"
+    },
+    {
+      "id": "N084",
+      "name": "Kannadi–Pannikkode road widening",
+      "district": "Palakkad",
+      "reference": "DCPKD/1231/2022-C2",
+      "group": "eog-2025-1107",
+      "listing": "https://palakkad.nic.in/en/documents/page/7/",
+      "listing_title": "LA – Kannadi Pannikkode – 11(1) Notification – reg.",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2025/03/2025032622.pdf",
+        "page": 1,
+        "sha256": "4747ad3a6cbbe7e2aca2bd271dbb872411724097282613b2e7a509eeb7f883ed",
+        "listed_on": "2025-03-26",
+        "gazetted_on": "2025-03-21",
+        "issue": 1107
+      },
+      "status": "selected",
+      "original_due": "2026-03-20",
+      "checkpoint": "2026-02-18",
+      "split": "evaluation"
+    },
+    {
+      "id": "N085",
+      "name": "Rowing track and sports hostel (extension)",
+      "district": "Alappuzha",
+      "reference": "G5-8124/2018",
+      "group": "rowing-track-hostel",
+      "listing": "https://alappuzha.nic.in/en/document-category/land-acquisition-notification/page/6/",
+      "listing_title": "Rowing track renewal & Sports hostel construction – 11(1) Notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2025/04/2025041532.pdf",
+        "page": 2,
+        "sha256": "a71fb3f1c13e68417f299767453a801b4811b588ea1053afe68cdd6219bbec40",
+        "listed_on": "2025-04-15",
+        "gazetted_on": "2025-04-01",
+        "issue": 1286
+      },
+      "status": "not_initial",
+      "note": "Gazette 1286 p. 2 extends Gazette 3416 (N051)."
+    },
+    {
+      "id": "N086",
+      "name": "Kayamkulam–Oachira railway overbridge, LC 42",
+      "district": "Alappuzha",
+      "reference": "G2-8306/2023",
+      "group": "kayamkulam-oachira-rail-corridor",
+      "listing": "https://alappuzha.nic.in/en/document-category/land-acquisition-notification/page/6/",
+      "listing_title": "Kayamkulam – Oachira Railway Overbridge Construction – preliminary Notification.",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3fe9fc289c3ff0af142b6d3bead98a923/uploads/2025/04/2025041981.pdf",
+        "page": 1,
+        "sha256": "542ab00e13a0d8ea8490c2f226e9ce2b574a3c894042791624e2a270f22bb562",
+        "listed_on": "2025-04-19",
+        "gazetted_on": "2025-04-10",
+        "issue": 1439
+      },
+      "status": "prior_project",
+      "note": "Prior Alappuzha screen, or a related acquisition on the same rail corridor"
+    },
+    {
+      "id": "N087",
+      "name": "Nellapara–Madakkathanam road",
+      "district": "Ernakulam",
+      "reference": "G.O.(P) 92/2025/RD",
+      "group": "eog-2025-1371",
+      "listing": "https://ernakulam.nic.in/en/document-category/general-projects/page/8/",
+      "listing_title": "Nellapara- madakkathanam Road Development 11(1) Gazette Notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2025/04/2025042421.pdf",
+        "page": 1,
+        "sha256": "e6e2da163c749bb089af73de5a062a4fe660452d87f21bbdb0b3646ab8252b39",
+        "listed_on": "2025-04-24",
+        "gazetted_on": "2025-04-08",
+        "issue": 1371
+      },
+      "status": "selected",
+      "original_due": "2026-04-07",
+      "checkpoint": "2026-03-08",
+      "split": "evaluation"
+    },
+    {
+      "id": "N088",
+      "name": "Coastal Highway Reach 2, Kumarichantha–Pallithura",
+      "district": "Thiruvananthapuram",
+      "reference": "G.O.(P) 183/2025/RD",
+      "group": "kerala-coastal-highway",
+      "listing": "https://trivandrum.nic.in/en/document-category/land-acquisition-details/page/23/",
+      "listing_title": "Land Acquisition – Development of coastal highway reach 2 (Kumarichantha to Pallithura) – 11(1) notification – publishing – reg",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s313fe9d84310e77f13a6d184dbf1232f3/uploads/2025/05/2025051354.pdf",
+        "page": 1,
+        "sha256": "4c4baaf1fd64362f77bcc4588f2d7939a3c3db3a7780bbbc538a6b3cffad9f0d",
+        "listed_on": "2025-05-12",
+        "gazetted_on": "2025-05-06",
+        "issue": 1679
+      },
+      "status": "prior_project",
+      "note": "Same Coastal Highway programme as the prior public readiness Pozhiyoor–Kovalam case"
+    },
+    {
+      "id": "N089",
+      "name": "Changaramkulam 33/11 kV substation",
+      "district": "Malappuram",
+      "reference": "DCMPM/3526/2024-LA4",
+      "group": "eog-2025-1696",
+      "listing": "https://malappuram.nic.in/en/document-category/notification/page/9/",
+      "listing_title": "Land Acquisition- Malappuram District-Ponnani Taluk- Changaramkulam 33/11 Kv Sub-station- 11(1) Notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2025/05/2025051382.pdf",
+        "page": 1,
+        "sha256": "281241667ddea79a046fcf2b03e2a35271f2350e9acb4a98a5386a0d948c072d",
+        "listed_on": "2025-05-13",
+        "gazetted_on": "2025-05-06",
+        "issue": 1696
+      },
+      "status": "selected",
+      "original_due": "2026-05-05",
+      "checkpoint": "2026-04-05",
+      "split": "evaluation"
+    },
+    {
+      "id": "N090",
+      "name": "Moruglass",
+      "district": "Palakkad",
+      "reference": "DCPKD/13607/2022-C1",
+      "group": "eog-2025-1912",
+      "listing": "https://palakkad.nic.in/en/documents/page/6/",
+      "listing_title": "LA – Moruglass – 11(1) Notification – reg..",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2025/05/2025052261.pdf",
+        "page": 1,
+        "sha256": "47b4fcc6c8d36689c6e252d7a1b757b3514bfe55e58e59957ab8d59f5edc9aaa",
+        "listed_on": "2025-05-22",
+        "gazetted_on": "2025-05-21",
+        "issue": 1912
+      },
+      "status": "selected",
+      "original_due": "2026-05-20",
+      "checkpoint": "2026-04-20",
+      "split": "evaluation"
+    },
+    {
+      "id": "N091",
+      "name": "Benglamkunnu–Ovungal Bypass",
+      "district": "Malappuram",
+      "reference": "DCMPM/2377/2023-LA4",
+      "group": "eog-2025-1946",
+      "listing": "https://malappuram.nic.in/en/document-category/notification/page/8/",
+      "listing_title": "Land Acquisition- Malappuram District- Tirur Taluk- Bunglamkunnu Ovungal Mini By-Pass- 11(1) Gazette notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2025/05/2025052774.pdf",
+        "page": 1,
+        "sha256": "62fc969ff6ddcb2c235219b4e82f342efe542c5e1e71d96525f0bbe2f57e5344",
+        "listed_on": "2025-05-27",
+        "gazetted_on": "2025-05-23",
+        "issue": 1946
+      },
+      "status": "prior_project",
+      "note": "Prior public deadline readiness sample"
+    },
+    {
+      "id": "N092",
+      "name": "IURWTS BTS pumping station",
+      "district": "Ernakulam",
+      "reference": "C11-1037/23",
+      "group": "kochi-iurwts",
+      "listing": "https://ernakulam.nic.in/en/document-category/general-projects/page/7/",
+      "listing_title": "IURWTS Projects – 11(1) Notification- construction of Wet Well Pumping Station near B.T.S-reg",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2025/06/2025060535.pdf",
+        "page": 1,
+        "sha256": "19dead1c1f7b193a576052d1b673848f3927dc903d93ae4cf3ecdacafdf61b9c",
+        "listed_on": "2025-06-05",
+        "gazetted_on": "2025-06-04",
+        "issue": 2101
+      },
+      "status": "prior_project",
+      "note": "Same IURWTS project family as the prior public readiness Puravankara case"
+    },
+    {
+      "id": "N093",
+      "name": "IURWTS Kathrukadavu pumping station",
+      "district": "Ernakulam",
+      "reference": "C11-1035/23",
+      "group": "kochi-iurwts",
+      "listing": "https://ernakulam.nic.in/en/document-category/general-projects/page/7/",
+      "listing_title": "IURWTS Projects – 11(1) Notification- construction of Kathrukadavu Wet Well Pumping Station-reg",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2025/06/2025060571.pdf",
+        "page": 1,
+        "sha256": "2e11048f841b1704044753c9ab0048899ef0065b528bd460405b26b4b9a88afc",
+        "listed_on": "2025-06-05",
+        "gazetted_on": "2025-06-04",
+        "issue": 2100
+      },
+      "status": "prior_project",
+      "note": "Same IURWTS project family as the prior public readiness Puravankara case"
+    },
+    {
+      "id": "N094",
+      "name": "IURWTS Pipeline Road pump house",
+      "district": "Ernakulam",
+      "reference": "Kerala EOG 2025/2166",
+      "group": "kochi-iurwts",
+      "listing": "https://ernakulam.nic.in/en/document-category/general-projects/page/7/",
+      "listing_title": "IURWTS Projects – Land Acquisition 11(1) Notification- Construction of Pipeline Road Wet Well Pump House – Reg.",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2025/06/2025061945.pdf",
+        "page": 1,
+        "sha256": "de18fd69c9681045dc4ad7d7b0dd8d44534adc3d0588636f2ea0299ade04da69",
+        "listed_on": "2025-06-19",
+        "gazetted_on": "2025-06-12",
+        "issue": 2166
+      },
+      "status": "prior_project",
+      "note": "Same IURWTS project family as the prior public readiness Puravankara case"
+    },
+    {
+      "id": "N095",
+      "name": "Kattakkada Junction and Ring Road Reach 3",
+      "district": "Thiruvananthapuram",
+      "reference": "K3-1200087/2025",
+      "group": "eog-2025-2244",
+      "listing": "https://trivandrum.nic.in/en/document-category/land-acquisition-details/page/21/",
+      "listing_title": "Land Acquisition – Development of Kattakkada junction and ring road – reach 3 – 11(1) notification – publishing – reg",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s313fe9d84310e77f13a6d184dbf1232f3/uploads/2025/06/2025062123.pdf",
+        "page": 1,
+        "sha256": "fb4d5d45da2c3e8300601487fbdf7f925949744c0f9288d50ffe25aee2d1051c",
+        "listed_on": "2025-06-21",
+        "gazetted_on": "2025-06-19",
+        "issue": 2244
+      },
+      "status": "selected",
+      "original_due": "2026-06-18",
+      "checkpoint": "2026-05-19",
+      "split": "evaluation"
+    },
+    {
+      "id": "N096",
+      "name": "Madhupaalam Bridge",
+      "district": "Thiruvananthapuram",
+      "reference": "Kerala EOG 2025/2276",
+      "group": "eog-2025-2276",
+      "listing": "https://trivandrum.nic.in/en/document-category/land-acquisition-details/page/21/",
+      "listing_title": "Land Acquisition – Construction of Madhupaalam & Approach road – 11(1) notification – publishing – reg",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s313fe9d84310e77f13a6d184dbf1232f3/uploads/2025/06/2025062628.pdf",
+        "page": 1,
+        "sha256": "e257773ed318d19b80161bb033d3913b456415cb8686ea8a5c71ae531b6ba5b7",
+        "listed_on": "2025-06-25",
+        "gazetted_on": "2025-06-21",
+        "issue": 2276
+      },
+      "status": "selected",
+      "original_due": "2026-06-20",
+      "checkpoint": "2026-05-21",
+      "split": "evaluation"
+    },
+    {
+      "id": "N097",
+      "name": "IURWTS Chilavannur Bund Road Bridge",
+      "district": "Ernakulam",
+      "reference": "C11-982/24",
+      "group": "kochi-iurwts",
+      "listing": "https://ernakulam.nic.in/en/document-category/general-projects/page/7/",
+      "listing_title": "IURWTS Projects – Land Acquisition 11(1) Notification – Chilavannur Bund Road Bridge Development – reg",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2025/07/2025070727.pdf",
+        "page": 1,
+        "sha256": "e5b0913e55936e57af44a976696d7f53b1e1372c7f90fab6a29605d01ca409ca",
+        "listed_on": "2025-07-07",
+        "gazetted_on": "2025-07-03",
+        "issue": 2466
+      },
+      "status": "prior_project",
+      "note": "Same IURWTS project family as the prior public readiness Puravankara case"
+    },
+    {
+      "id": "N098",
+      "name": "Oradampalam–Vylongara Bypass (additional)",
+      "district": "Malappuram",
+      "reference": "DCMPM/11470/2018-LA3",
+      "group": "oradampalam-vylongara",
+      "listing": "https://malappuram.nic.in/en/document-category/notification/page/8/",
+      "listing_title": "Land Aquisition- Construction of Oradampalam -Vylongara Bypass- Publication of Additional 11(1) notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2025/07/17522267326432.pdf",
+        "page": 1,
+        "sha256": "bf1497a7d2015bd71afad2e31ca7742a960b3359f187c530d3733232992021dc",
+        "listed_on": "2025-07-11",
+        "gazetted_on": "2025-07-02",
+        "issue": 2434
+      },
+      "status": "supplemental_scope",
+      "note": "Additional parcels; not the first notice of a separately verified original scope."
+    },
+    {
+      "id": "N099",
+      "name": "Kochi Metro Phase 2, Padamugal LHS and Chembumukku RHS",
+      "district": "Ernakulam",
+      "reference": "C12-1194/24",
+      "group": "kochi-metro-phase-2",
+      "listing": "https://ernakulam.nic.in/en/document-category/metro-projects/page/6/",
+      "listing_title": "Kochi Metro Rail Project – Phase 2 – Land acquisition for stations from J.L.N Stadium to Kakkanad Infopark- Padamugal (LHS) Metro Station, Chembumukku (RHS) Metro Station 11(1) Notification – Regarding",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2025/07/17528309419624.pdf",
+        "page": 1,
+        "sha256": "328a9a2353766aa2987ae93fb7b339fcee3e6c1d44de6676c2034d5e29b66e22",
+        "listed_on": "2025-07-18",
+        "gazetted_on": "2025-07-14",
+        "issue": 2596
+      },
+      "status": "selected",
+      "original_due": "2026-07-13",
+      "checkpoint": "2026-06-13",
+      "split": "evaluation"
+    },
+    {
+      "id": "N100",
+      "name": "Pattambi Bridge",
+      "district": "Palakkad",
+      "reference": "DCPKD/112081/2022-C1",
+      "group": "eog-2025-2767",
+      "listing": "https://palakkad.nic.in/en/documents/page/5/",
+      "listing_title": "LA – Pattambi Bridge 11(1) – Notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2025/07/17538689284862.pdf",
+        "page": 1,
+        "sha256": "bb2e8ab85eff514dc5e02f5a2f858b27cd92da7992e803786d043e3436a74bea",
+        "listed_on": "2025-07-30",
+        "gazetted_on": "2025-07-28",
+        "issue": 2767
+      },
+      "status": "selected",
+      "original_due": "2026-07-27",
+      "checkpoint": "2026-06-27",
+      "split": "evaluation"
+    },
+    {
+      "id": "N101",
+      "name": "Susheelappadi railway overbridge",
+      "district": "Palakkad",
+      "reference": "DCPKD/1375/2024-C4",
+      "group": "eog-2025-2824",
+      "listing": "https://palakkad.nic.in/en/documents/page/5/",
+      "listing_title": "LA-Susheelappadi 11(1) – reg",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2025/08/17540381125711.pdf",
+        "page": 1,
+        "sha256": "6e4e931d5df31ecbcafe16dac3dfe43a2d3a32fbb165393281dae4a2a29fb840",
+        "listed_on": "2025-08-01",
+        "gazetted_on": "2025-07-31",
+        "issue": 2824
+      },
+      "status": "prior_project",
+      "note": "Prior public deadline readiness sample"
+    },
+    {
+      "id": "N102",
+      "name": "IURWTS Tagore Lane pumping station",
+      "district": "Ernakulam",
+      "reference": "C11-1038/2023",
+      "group": "kochi-iurwts",
+      "listing": "https://ernakulam.nic.in/en/document-category/metro-projects/page/6/",
+      "listing_title": "Kochi Metro Rail Project – IURWTS Project – Construction of Tagore Lane Wet Well Pumping station -11(1) Gazette notification – Reg.",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2025/08/17541157602560.pdf",
+        "page": 1,
+        "sha256": "75bcdbfddc24c622b3edb5bf90d3c10d110472cf8b6d57bd74ebd08d444038d0",
+        "listed_on": "2025-08-02",
+        "gazetted_on": "2025-08-01",
+        "issue": 2829
+      },
+      "status": "prior_project",
+      "note": "Same IURWTS project family as the prior public readiness Puravankara case"
+    },
+    {
+      "id": "N103",
+      "name": "Pookaithakadavu Bridge (additional)",
+      "district": "Malappuram",
+      "reference": "DCMPM/4389/2020-LA4",
+      "group": "pookaithakadavu-bridge",
+      "listing": "https://malappuram.nic.in/en/document-category/notification/page/8/",
+      "listing_title": "LA- Malappuram District- Ponnani Taluk- Ponnani Nagaram, Veliyamkode Villages- Pookaithakadavu Bridge across the river Ezham Puzha and Approach Road- Additional 11(1) Gazette Notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2025/08/17546504878732.pdf",
+        "page": 1,
+        "sha256": "435b39a2b4cb350f45d1f124982f4282b42e8f5e0b5ab4cc368c2880ed294db2",
+        "listed_on": "2025-08-08",
+        "gazetted_on": "2025-08-02",
+        "issue": 2850
+      },
+      "status": "supplemental_scope",
+      "note": "Additional parcels; not the first notice of a separately verified original scope."
+    },
+    {
+      "id": "N104",
+      "name": "Kunnamkulam municipal road junction improvement",
+      "district": "Thrissur",
+      "reference": "DCTSR/81/2023-E1",
+      "group": "eog-2025-2878",
+      "listing": "https://thrissur.nic.in/en/document-category/notification/page/5/",
+      "listing_title": "Kerala Government Extraordinary Gazette – 2878 Volume – 14 – Preliminary notification published under Section 11(1) of the RFCT LARR Act",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3149e9677a5989fd342ae44213df68868/uploads/2025/08/17546436085600.pdf",
+        "page": 1,
+        "sha256": "82c99b65993683031624304e1700bf3d67bcf5a5f8c5b6148f8617b2dd23c6f9",
+        "listed_on": "2025-08-08",
+        "gazetted_on": "2025-08-06",
+        "issue": 2878
+      },
+      "status": "selected",
+      "original_due": "2026-08-05",
+      "checkpoint": "2026-07-06",
+      "split": "evaluation"
+    },
+    {
+      "id": "N105",
+      "name": "Sivagiri Thoduve Bridge",
+      "district": "Thiruvananthapuram",
+      "reference": "K2-536361/2023",
+      "group": "eog-2025-2905",
+      "listing": "https://trivandrum.nic.in/en/document-category/land-acquisition-details/page/18/",
+      "listing_title": "Land Acquisition – Construction of Sivagiri thoduve bridge & Approach road – 11(1) notification – publishing – reg",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s313fe9d84310e77f13a6d184dbf1232f3/uploads/2025/08/17553250472365.pdf",
+        "page": 1,
+        "sha256": "4b172e54049d5c653c2bda9b36892a9e163f3bd317707176387d5c1236774813",
+        "listed_on": "2025-08-16",
+        "gazetted_on": "2025-08-07",
+        "issue": 2905
+      },
+      "status": "selected",
+      "original_due": "2026-08-06",
+      "checkpoint": "2026-07-07",
+      "split": "evaluation"
+    },
+    {
+      "id": "N106",
+      "name": "IURWTS Mooleppadam pumping station",
+      "district": "Ernakulam",
+      "reference": "C11-1033/23",
+      "group": "kochi-iurwts",
+      "listing": "https://ernakulam.nic.in/en/document-category/metro-projects/page/5/",
+      "listing_title": "IURWTS Project – Mooleppadam– Wet Well Pump House Construction – Land Acquisition – 11(1) Gazette Notification – Regarding.",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2025/08/17556825921236.pdf",
+        "page": 1,
+        "sha256": "8af7fc64538db0762c795b2fbcfdc0b150d14704b3bad48127b4ebc1fe7e7b17",
+        "listed_on": "2025-08-20",
+        "gazetted_on": "2025-07-30",
+        "issue": 2806
+      },
+      "status": "prior_project",
+      "note": "Same IURWTS project family as the prior public readiness Puravankara case"
+    },
+    {
+      "id": "N107",
+      "name": "IURWTS Puravankara pumping station",
+      "district": "Ernakulam",
+      "reference": "C11-1034/23",
+      "group": "kochi-iurwts",
+      "listing": "https://ernakulam.nic.in/en/document-category/metro-projects/page/6/",
+      "listing_title": "IURWTS Project – Puravankara – Wet Well Pump House Construction – Land Acquisition – 11(1) Gazette Notification – Regarding.",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2025/08/17556807794495.pdf",
+        "page": 1,
+        "sha256": "5e4b67dcc4984f12f4571e7c618b946bb8595d8a849dcb7e5a9861d3dd61514d",
+        "listed_on": "2025-08-20",
+        "gazetted_on": "2025-08-01",
+        "issue": 2831
+      },
+      "status": "prior_project",
+      "note": "Same IURWTS project family as the prior public readiness Puravankara case"
+    },
+    {
+      "id": "N108",
+      "name": "Coastal Highway Ernakulam Stretch 2",
+      "district": "Ernakulam",
+      "reference": "G.O.(P) 299/2025/RD",
+      "group": "kerala-coastal-highway",
+      "listing": "https://ernakulam.nic.in/en/document-category/general-projects/page/5/",
+      "listing_title": "18/08/25: LA for Integrated Development of Coastal Highway with cycle track in Ernakulam district – 11(1) Notification for Stretch 2-reg",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2025/08/17561272359418.pdf",
+        "page": 1,
+        "sha256": "4725986607a655e81040bed19c7a1de5d0c7192602134e31f6b3363c1f8aef50",
+        "listed_on": "2025-08-25",
+        "gazetted_on": "2025-08-18",
+        "issue": 2993
+      },
+      "status": "prior_project",
+      "note": "Same Coastal Highway programme as the prior public readiness Pozhiyoor–Kovalam case"
+    },
+    {
+      "id": "N109",
+      "name": "Parvathy Puthanar development",
+      "district": "Thiruvananthapuram",
+      "reference": "G.O.(P) 317/2025/RD",
+      "group": "eog-2025-3043",
+      "listing": "https://trivandrum.nic.in/en/document-category/land-acquisition-details/page/17/",
+      "listing_title": "Land Acquisition – Development of Parvathy Puthanar – 11(1) notification – publishing – reg",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s313fe9d84310e77f13a6d184dbf1232f3/uploads/2025/08/17565335412066.pdf",
+        "page": 1,
+        "sha256": "6b07543722c38494209ed1237476f5f310e6f88bb83974e85e885c1801aa3a27",
+        "listed_on": "2025-08-29",
+        "gazetted_on": "2025-08-22",
+        "issue": 3043
+      },
+      "status": "selected",
+      "original_due": "2026-08-21",
+      "checkpoint": "2026-07-22",
+      "split": "evaluation"
+    },
+    {
+      "id": "N110",
+      "name": "IURWTS Edappally Canal and stations",
+      "district": "Ernakulam",
+      "reference": "C11-2698/2021",
+      "group": "kochi-iurwts",
+      "listing": "https://ernakulam.nic.in/en/document-category/metro-projects/page/5/",
+      "listing_title": "IURWTS Project – Land Acquisition for Edappally Canal development and construction of stations – 11(1) notification-reg",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2025/09/17567273693303.pdf",
+        "page": 1,
+        "sha256": "3bcb0d23dd87df06e7e80e526798118efe86d4f7ecd5168678571d63fd83c8cc",
+        "listed_on": "2025-09-01",
+        "gazetted_on": "2025-08-20",
+        "issue": 3015
+      },
+      "status": "prior_project",
+      "note": "Same IURWTS project family as the prior public readiness Puravankara case"
+    },
+    {
+      "id": "N111",
+      "name": "Kottuvally–Chemmayam Bridge",
+      "district": "Ernakulam",
+      "reference": "DCEKM/6439/2021/C6",
+      "group": "eog-2025-3036",
+      "listing": "https://ernakulam.nic.in/en/document-category/general-projects/page/5/",
+      "listing_title": "22.08.2025 : DCEKM/6439/2021/C6 -11(1) Notification of Kottuvally – Chemmayam Bridge -Reg.",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2025/09/17580222461972.pdf",
+        "page": 1,
+        "sha256": "fc94d17c28079919308ee6af68fea890752f05fe6cbcf82cd5f67aa61c9e1409",
+        "listed_on": "2025-09-16",
+        "gazetted_on": "2025-08-22",
+        "issue": 3036
+      },
+      "status": "prior_project",
+      "note": "Prior public deadline readiness sample"
+    },
+    {
+      "id": "N112",
+      "name": "Athani–Vedimara road, Puthenthodu–Chunkam",
+      "district": "Ernakulam",
+      "reference": "DCEKM/5441/2023-C4",
+      "group": "eog-2025-3313",
+      "listing": "https://ernakulam.nic.in/en/document-category/general-projects/page/4/",
+      "listing_title": "DCEKM/5441/2023-C4 – LA for the widening of curve from Puthenthodu to Chunkam in Athani -Vedimara road – 11(1) notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2025/09/17583513538146.pdf",
+        "page": 1,
+        "sha256": "3cd3753c8ef7fe55be3ae7235446e1c92b04bafb5b86574c06523ac821e84c88",
+        "listed_on": "2025-09-20",
+        "gazetted_on": "2025-09-17",
+        "issue": 3313
+      },
+      "status": "selected",
+      "original_due": "2026-09-16",
+      "checkpoint": "2026-08-17",
+      "split": "evaluation"
+    },
+    {
+      "id": "N113",
+      "name": "IURWTS Vennala STP",
+      "district": "Ernakulam",
+      "reference": "G.O.(P) 285/2025/RD",
+      "group": "kochi-iurwts",
+      "listing": "https://ernakulam.nic.in/en/document-category/metro-projects/page/5/",
+      "listing_title": "IURWTS Project – Land Acquisition for Vennala Sewage Plant(S.T.P) construction – 11(1) Gazette Notification-reg.",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2025/09/17587146738761.pdf",
+        "page": 1,
+        "sha256": "4a9fb10995030b5c43dc149afd2ce5a62b0c989dc2e40181065f3c0325565dea",
+        "listed_on": "2025-09-24",
+        "gazetted_on": "2025-08-02",
+        "issue": 2842
+      },
+      "status": "prior_project",
+      "note": "Same IURWTS project family as the prior public readiness Puravankara case"
+    },
+    {
+      "id": "N114",
+      "name": "Palluruthy 40-foot road",
+      "district": "Ernakulam",
+      "reference": "Kerala EOG 2025/3425",
+      "group": "eog-2025-3425",
+      "listing": "https://ernakulam.nic.in/en/document-category/general-projects/page/4/",
+      "listing_title": "DCEKM/11573/2018-C3 – Palluruthy 40 Feet Road Construction – 11(1) Notification.",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2025/09/17588799545502.pdf",
+        "page": 1,
+        "sha256": "ac6ded1231a7e40f9732e101b1d47797adfa2b373b30681e32cf5667c2fcef94",
+        "listed_on": "2025-09-26",
+        "gazetted_on": "2025-09-26",
+        "issue": 3425
+      },
+      "status": "selected",
+      "original_due": "2026-09-25",
+      "checkpoint": "2026-08-26",
+      "split": "evaluation"
+    },
+    {
+      "id": "N115",
+      "name": "Varkala–Venkulam railway overbridge",
+      "district": "Thiruvananthapuram",
+      "reference": "K13-754578/2024",
+      "group": "eog-2025-3412",
+      "listing": "https://trivandrum.nic.in/en/document-category/land-acquisition-details/page/15/",
+      "listing_title": "Land Acquisition – Construction of railway over bridge in Varkala – Venkulam – 11(1) notification – publishing – reg",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s313fe9d84310e77f13a6d184dbf1232f3/uploads/2025/10/17597243582933.pdf",
+        "page": 1,
+        "sha256": "9bcbab96be28c8ac900705dc99b19c942f4db56bc4525297cc0d542136091967",
+        "listed_on": "2025-10-04",
+        "gazetted_on": "2025-09-25",
+        "issue": 3412
+      },
+      "status": "selected",
+      "original_due": "2026-09-24",
+      "checkpoint": "2026-08-25",
+      "split": "evaluation"
+    },
+    {
+      "id": "N116",
+      "name": "Moothakunnam GLPS",
+      "district": "Ernakulam",
+      "reference": "DCEKM/7928/2023-C7",
+      "group": "eog-2025-3527",
+      "listing": "https://ernakulam.nic.in/en/document-category/general-projects/page/4/",
+      "listing_title": "DCEKM/7928/2023/C7 -11(1) Notification of Moothakunnam GLPS.",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2025/10/17600914244524.pdf",
+        "page": 1,
+        "sha256": "e18a16edc0572aac059e9904a7f0735edadb7bb8342e9e3aef7b332543063a02",
+        "listed_on": "2025-10-10",
+        "gazetted_on": "2025-10-06",
+        "issue": 3527
+      },
+      "status": "selected",
+      "original_due": "2026-10-05",
+      "checkpoint": "2026-09-05",
+      "split": "evaluation"
+    },
+    {
+      "id": "N117",
+      "name": "Coastal Highway Reach 4",
+      "district": "Thiruvananthapuram",
+      "reference": "G.O.(P) 412/2025/RD",
+      "group": "kerala-coastal-highway",
+      "listing": "https://trivandrum.nic.in/en/document-category/land-acquisition-details/page/14/",
+      "listing_title": "Land Acquisition – Development of coastal highway reach 4 road – 11(1) notification – publishing – reg",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s313fe9d84310e77f13a6d184dbf1232f3/uploads/2025/10/17611064884237.pdf",
+        "page": 1,
+        "sha256": "0eb7f0fee18a341412e57c77cefec6d13d415cb1e8e867ce70162d6403d06ff2",
+        "listed_on": "2025-10-21",
+        "gazetted_on": "2025-10-14",
+        "issue": 3646
+      },
+      "status": "prior_project",
+      "note": "Same Coastal Highway programme as the prior public readiness Pozhiyoor–Kovalam case"
+    },
+    {
+      "id": "N118",
+      "name": "Kochi Metro Phase 2, Infopark station",
+      "district": "Ernakulam",
+      "reference": "C12-993/24",
+      "group": "kochi-metro-phase-2",
+      "listing": "https://ernakulam.nic.in/en/document-category/metro-projects/page/5/",
+      "listing_title": "Land Acquisition – Kochi Metro Rail Project – Regarding the construction of Infopark Metro Station – 11(1) Gazette Notification published – Regarding",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2025/10/17612007794810.pdf",
+        "page": 1,
+        "sha256": "5eda576ba259770f366a3174505fb028afb3827ced6e83f9570b37de2594df33",
+        "listed_on": "2025-10-23",
+        "gazetted_on": "2025-10-21",
+        "issue": 3708
+      },
+      "status": "selected",
+      "original_due": "2026-10-20",
+      "checkpoint": "2026-09-20",
+      "split": "evaluation"
+    },
+    {
+      "id": "N119",
+      "name": "Parli–Odannur Bridge",
+      "district": "Palakkad",
+      "reference": "DCPKD/2968/2022-C2",
+      "group": "eog-2025-3896",
+      "listing": "https://palakkad.nic.in/en/documents/page/4/",
+      "listing_title": "parli-odannur -bridge-11(1) notification – reg",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s384d9ee44e457ddef7f2c4f25dc8fa865/uploads/2025/11/17622456811152.pdf",
+        "page": 1,
+        "sha256": "7aea3c9df10084bd3181cda377ea8f16c46ae122c20177e745c32fb768c9e445",
+        "listed_on": "2025-11-04",
+        "gazetted_on": "2025-11-03",
+        "issue": 3896
+      },
+      "status": "selected",
+      "original_due": "2026-11-02",
+      "checkpoint": "2026-10-03",
+      "split": "evaluation"
+    },
+    {
+      "id": "N120",
+      "name": "Kochi Metro Phase 2, Chembumukku LHS",
+      "district": "Ernakulam",
+      "reference": "C12-1194/24(3)",
+      "group": "kochi-metro-phase-2",
+      "listing": "https://ernakulam.nic.in/en/document-category/metro-projects/page/4/",
+      "listing_title": "Land Acquisition for construction of Chembumukku (LHS) Station -11(1) Notification-Reg",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2025/11/17627602118638.pdf",
+        "page": 1,
+        "sha256": "6cd2b2bd67f17e988e9ccaf9874a148a7d8c30b0e6d95fd36c39a23a792f3e8b",
+        "listed_on": "2025-11-10",
+        "gazetted_on": "2025-11-07",
+        "issue": 3951
+      },
+      "status": "selected",
+      "original_due": "2026-11-06",
+      "checkpoint": "2026-10-07",
+      "split": "evaluation"
+    },
+    {
+      "id": "N121",
+      "name": "Kochi Metro Phase 2, Chembumukku LHS (repost)",
+      "district": "Ernakulam",
+      "reference": "C12-1194/24(3)",
+      "group": "kochi-metro-phase-2",
+      "listing": "https://ernakulam.nic.in/en/document-category/metro-projects/page/4/",
+      "listing_title": "Kochi Metro Rail Project – Phase 2-Land Acquisition for stations from J.L.N Stadium to Kakkanad Infopark -Chembumukku (LHS) Metro Station 11(1) Notification-Reg.",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2025/11/17630126333079.pdf",
+        "page": 1,
+        "sha256": "64b03ce994123dba6026fa10aefb8acc26ab1e3c30802036155f49fd0ff94870",
+        "listed_on": "2025-11-13",
+        "gazetted_on": "2025-11-07",
+        "issue": 3951
+      },
+      "status": "repost",
+      "note": "Same Gazette 3951 and Chembumukku LHS scope as N120."
+    },
+    {
+      "id": "N122",
+      "name": "Ponnani–Padinjarekkara hanging bridge (additional)",
+      "district": "Malappuram",
+      "reference": "DCMPM/38/2021-LA4",
+      "group": "eog-2025-4007",
+      "listing": "https://malappuram.nic.in/en/document-category/notification/page/5/",
+      "listing_title": "LA-Malappuram District- Ponnani -Tirur Taluk- Ponnani Padinjarekkara Hanging Bridge and Approach Road-Additional 11(1) gazette notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s382aa4b0af34c2313a562076992e50aa3/uploads/2025/11/17633559061113.pdf",
+        "page": 1,
+        "sha256": "a9e9311d9ee5312acd57113046d5d6881ece710f31584db33236758ad964e9a2",
+        "listed_on": "2025-11-17",
+        "gazetted_on": "2025-11-12",
+        "issue": 4007
+      },
+      "status": "supplemental_scope",
+      "note": "Additional parcels; not the first notice of a separately verified original scope."
+    },
+    {
+      "id": "N123",
+      "name": "Kothad–Chenur Bridge",
+      "district": "Ernakulam",
+      "reference": "DCEKM/45/2025-C4",
+      "group": "eog-2025-4293",
+      "listing": "https://ernakulam.nic.in/en/document-category/general-projects/page/3/",
+      "listing_title": "DCEKM/45/2025-C4 – LA for the Construction of Kothad – Chenur Bridge – 11(1) notification",
+      "document": {
+        "url": "https://cdn.s3waas.gov.in/s3621bf66ddb7c962aa0d22ac97d69b793/uploads/2025/12/17669926385974.pdf",
+        "page": 1,
+        "sha256": "455b27a9513129d35c2b2d7770e0787df0be04897b6c8b435615ceb1c260676a",
+        "listed_on": "2025-12-29",
+        "gazetted_on": "2025-12-20",
+        "issue": 4293
+      },
+      "status": "selected",
+      "original_due": "2026-12-19",
+      "checkpoint": "2026-11-19",
+      "split": "evaluation"
+    }
+  ]
+}
