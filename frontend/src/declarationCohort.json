@@ -20,6 +20,15 @@
     "noticeListed": "2024-09-11",
     "declarationListed": "2025-10-23",
     "observation": {
+      "availableOn": "2025-08-21",
+      "listedOn": "2025-08-21",
+      "basis": "District listing",
+      "detail": "Approval of the draft rehabilitation and resettlement package cites the same file and Gazette 2918.",
+      "url": "https://cdn.s3waas.gov.in/s3757b505cfd34c64c85ca5b5690ee5293/uploads/2025/08/17558377787352.pdf",
+      "page": 1,
+      "sha256": "1a99714bc043aa8227dca0d38811480455f339fd71c9e064cd6d8b1716249ea9"
+    },
+    "revision": {
       "availableOn": "2025-08-29",
       "listedOn": "2025-09-11",
       "basis": "Gazette publication",

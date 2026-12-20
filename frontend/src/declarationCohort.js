@@ -1,20 +1,27 @@
 import histories from './idukkiHistory.json' with {type:'json'}
 import review from './declarationCohort.json' with {type:'json'}
+import screening from './declarationScreening.json' with {type:'json'}
 
-export const declarationCohort = histories.map(history => {
+export const reviewedOn = screening.reviewedOn
+
+const completedHistories = histories.map(history => {
   const evidence = review[history.reference]
   const observation = evidence.observation && {
     ...evidence.observation,
     url: evidence.observation.url ?? history.extension?.url,
   }
-  return {...history, ...evidence, observation}
+  const revision = history.extension && {...(evidence.revision ?? observation), url: history.extension.url}
+  return {...history, ...evidence, observation, revision}
 })
 
+export const declarationCohort = [...completedHistories, ...screening.items]
+
 export function reviewDeclaration(row, districtOnly = false) {
+  if (!row.originalDue) return 'Excluded'
   if (!row.published) return 'Unresolved'
   const observed = districtOnly ? row.observation?.listedOn : row.observation?.availableOn
   const notice = districtOnly ? row.noticeListed : row.initial
-  if (!row.originalDue || !row.observation?.url || !observed ||
+  if (!notice || !row.observation?.url || !observed ||
       observed <= notice || observed >= row.originalDue || observed >= row.published) {
     return 'Excluded'
   }

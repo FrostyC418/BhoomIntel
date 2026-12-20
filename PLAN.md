@@ -21,6 +21,6 @@ Phase 7's offline evaluator is implemented. The ledger no longer publishes explo
 
 ## Next checkpoint
 
-Expand the declaration cohort beyond the three selected Idukki cases, including proceedings without known completions and observations that were available before the deadline without relying on later district reposts. For full handover, continue collecting non-confidential original plans, dated progress and verified outcomes through the ledger. Do not validate or release probabilities from the pilot alone.
+The Idukki follow-up screened six proceedings: three labeled, one unresolved and two excluded without verified deadline anchors. A contemporaneous district report now supports Ramakkalmedu independently of the later extension repost. Next, find comparable dated observations and primary declaration records for a larger, separately selected cohort. Continue collecting non-confidential original handover plans, dated progress and verified outcomes through the ledger. Do not validate or release probabilities from this sample alone.
 
 See the [README](README.md) for local setup, source references, evidence reproduction, and test commands.

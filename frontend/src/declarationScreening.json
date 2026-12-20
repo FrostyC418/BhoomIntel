@@ -1,0 +1,56 @@
+{
+  "reviewedOn": "2026-12-20",
+  "items": [
+    {
+      "reference": "DCIDK/880/2021-C7",
+      "name": "Mankulam Hydro Electric Project",
+      "initial": "2026-01-24",
+      "initialIssue": "308",
+      "noticeListed": "2026-02-18",
+      "noticeUrl": "https://cdn.s3waas.gov.in/s3757b505cfd34c64c85ca5b5690ee5293/uploads/2026/02/17713907209441.pdf",
+      "noticeSha256": "47611ac086a420e9565e9c971d44e185f066c8b3f3b3aa1b59e6781c267b014d",
+      "originalDue": "2027-01-23",
+      "deadlineBasis": "Derived unextended baseline from Gazette 308; no case-specific expiry verified.",
+      "context": {
+        "url": "https://cdn.s3waas.gov.in/s3757b505cfd34c64c85ca5b5690ee5293/uploads/2025/07/17532660723308.pdf",
+        "page": 1,
+        "listedOn": "2025-07-23",
+        "sha256": "564ac5d62fd73da6e13ca4ebf1e22c12fee46d005ab059696d3bebb82e77750a",
+        "detail": "Same-file acquisition permission predates the Section 11 notice; it is not a post-notice observation."
+      },
+      "outcomeNote": "No matching declaration verified in the reviewed sources."
+    },
+    {
+      "reference": "DCIDK/4288/2022-C7",
+      "name": "Peermade Taluk Hospital",
+      "noticeListed": "2026-11-30",
+      "noticeUrl": "https://cdn.s3waas.gov.in/s3757b505cfd34c64c85ca5b5690ee5293/uploads/2026/11/17960384295708.pdf",
+      "noticeSha256": "f06c0e214631a786d71c963d0838e2cc43bda315a86d9427b5de1749429985e5",
+      "deadlineBasis": "The district copy is signed 29 October 2026, but no Gazette publication date was verified.",
+      "context": {
+        "url": "https://cdn.s3waas.gov.in/s3757b505cfd34c64c85ca5b5690ee5293/uploads/2026/09/17891234085315.pdf",
+        "page": 1,
+        "listedOn": "2026-09-11",
+        "sha256": "c93f5a8f8d64684bfc8f1f3621b69626eccadc488adc33170506b894d0d608b0",
+        "detail": "Earlier same-file Collector order on the social impact assessment, not a post-notice observation."
+      },
+      "outcomeNote": "Deadline anchor and declaration not verified."
+    },
+    {
+      "reference": "C7-16097/10",
+      "name": "Mariyil Kalungu bridge approach road",
+      "noticeListed": "2020-12-11",
+      "noticeUrl": "https://cdn.s3waas.gov.in/s3757b505cfd34c64c85ca5b5690ee5293/uploads/2020/12/2020121154.pdf",
+      "noticeSha256": "cc6391a52aec157d26b8c4521b7f1145782d4dd626872a1a98aa7c6a30a122a1",
+      "deadlineBasis": "The district copy is signed 11 December 2020, but no Gazette publication date was verified.",
+      "context": {
+        "url": "https://cdn.s3waas.gov.in/s3757b505cfd34c64c85ca5b5690ee5293/uploads/2022/11/2022111469-1.pdf",
+        "page": 1,
+        "listedOn": "2022-11-11",
+        "sha256": "fdb70ef267f43918b963a7196b744c5807f379d4588228f86957a4355caae2c0",
+        "detail": "An award cites Gazette 3537 (2 December 2021); this is a follow-up lead, not a matched declaration or proof of handover."
+      },
+      "outcomeNote": "Deadline anchor, contemporaneous observation and primary declaration not verified."
+    }
+  ]
+}
