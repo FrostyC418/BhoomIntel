@@ -42,13 +42,13 @@ app = FastAPI(title="BhoomIntel | Land acquisition monitor", lifespan=lifespan)
 
 @app.middleware("http")
 async def access(request:Request, call_next):
+    if request.client is None or request.client.host not in ("127.0.0.1","::1","testclient"):
+        return JSONResponse({"detail":"Local workspace only"},status_code=403)
     if users is not None:
         try:
             request.state.actor=await asyncio.to_thread(authorize,users,await basic(request),request.method)
         except HTTPException as exc:
             return JSONResponse({"detail":exc.detail},status_code=exc.status_code,headers=exc.headers)
-    elif request.client is None or request.client.host not in ("127.0.0.1","::1","testclient"):
-        return JSONResponse({"detail":"Local workspace only"},status_code=403)
     response=await call_next(request)
     if request.url.path.startswith("/api/"):
         response.headers["Cache-Control"]="no-store"

@@ -9,7 +9,7 @@ From this folder, in separate PowerShell terminals. The local release checks use
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -m uvicorn predict_risk:app --host 127.0.0.1 --port 8000
+.\.venv\Scripts\python.exe -m uvicorn predict_risk:app --host 127.0.0.1 --port 8000 --no-proxy-headers
 ```
 
 For the evidence reproduction commands below, use the same virtual environment: replace `python` with `.\.venv\Scripts\python.exe` or activate the environment first.
@@ -35,7 +35,9 @@ The API checks the first pages of seven district sources about every five minute
 
 Save for review uses this browser's local storage. Desktop alerts are opt-in per open Overview session for new or changed project alerts, not an email service. Exported project history retains linked district PDFs but not the original user audit metadata. Back up the local database separately.
 
-To enable named access, run python accounts.py NAME editor in an interactive terminal, choose a unique password, then repeat with other names and role viewer as needed. Reusing a name replaces its role and password. Restart the backend and use the same-origin built app on 127.0.0.1:8000, not the Vite development server. The browser prompts for HTTP Basic credentials. Protect .operators.json with OS permissions. Do not expose HTTP Basic over an unencrypted network. The local mode is not a public deployment. Viewer writes are denied; each saved report logs the account or local identity in its transaction. Legacy reports have no actor.
+To enable named access, run python accounts.py NAME editor in an interactive terminal, choose a unique password, then repeat with other names and role viewer as needed. Reusing a name replaces its role and password. Restart the backend and use the same-origin built app on 127.0.0.1:8000, not the Vite development server. The browser prompts for HTTP Basic credentials. Protect .operators.json with OS permissions. Named accounts do not allow non-loopback clients. Run directly on loopback with proxy headers disabled as shown above; this is not a public deployment.
+
+Viewers can read the ledger but cannot import projects or append reports. Editors can do both, subject to normal validation and the write header. Each saved report logs the authenticated account in the same transaction, or `local` when named access is off. Legacy reports without an actor remain unattributed. The log does not record denied requests or browser-only alert reviews.
 
 ## Local ledger
 
@@ -53,7 +55,7 @@ The existing Overview counts and filters individual deadlines, not projects. Eac
 
 Mark a project’s alerts reviewed after checking its reports. Review lasts for the open tracker, does not resolve an alert or edit the ledger, and resets when a new report or a changed alert arrives. In-app alerts refresh on focus and about every minute; desktop alerts remain opt-in on Overview. The tracker compares states, districts and deadline quarters using known handover outcomes, and possession pace compares the last report with a straight-line plan. Neither is a forecast.
 
-The tracker works without model validation. Remaining local-release work is access hardening, packaging and rerunning the clean-checkout checks on the eventual release revision; see the [release plan](PLAN.md#release-work-that-does-not-require-probabilities).
+The tracker works without model validation. Remaining local-release work is packaging and rerunning the clean-checkout checks on the eventual release revision; see the [release plan](PLAN.md#release-work-that-does-not-require-probabilities).
 
 A report source entered as a standalone HTTP or HTTPS URL is clickable in alert review and report history. Plain-text citations are preserved.
 
@@ -63,9 +65,11 @@ The ledger reports documented outcomes with an earlier observation, but does not
 
 ### Back up and restore the ledger
 
-1. Stop the API before copying the database. Copy the file identified by BHOOMINTEL_DB (default: acquisitions.sqlite3 in the project folder) to a dated backup. If SQLite journal sidecars remain after shutdown, do not copy the database alone; use a SQLite backup tool to produce a consistent snapshot. If you use named access, keep a separate protected copy of .operators.json.
-2. Set BHOOMINTEL_DB to a **copy** of the backup and start the API on loopback. Check that representative projects show their report history, timestamps, and actors. With named access enabled, check that a viewer can read but not write. Leave the active database untouched until the copy is verified.
-3. After verification, stop the API, retain the previous database, and point BHOOMINTEL_DB to the verified copy before restarting. JSON export is useful for transferring project history, but it does not preserve audit actors or upload timestamps.
+1. Use SQLite's backup facility to save the database identified by BHOOMINTEL_DB (default: acquisitions.sqlite3 in the project folder) to a new dated file. It includes committed changes in a write-ahead log. For a plain file copy instead, stop the API and any other writers first; if journal sidecars remain, use SQLite backup rather than copying just the main file. If you use named access, keep a separate protected copy of .operators.json; it is not part of the database backup.
+2. Restore to a **new database path** from the backup, not over the live ledger or backup. Check `PRAGMA integrity_check;` returns `ok` on the restored copy. Set BHOOMINTEL_DB to that copy and start the API on loopback. Check project IDs, reports, upload timestamps, and actors. With named access enabled, check that a viewer can read but not write.
+3. If you choose to switch to the restored copy after verification, stop the API first and retain the original database and backup. JSON export transfers project history but does not preserve audit actors or upload timestamps.
+
+The Phase 9 loopback smoke test passed using temporary ledgers and fixture accounts. It verified denied viewer writes, editor attribution, and preservation of project IDs, reports, timestamps and actors after a SQLite backup with committed WAL writes and a separate restore. Reproduce it with `.\.venv\Scripts\python.exe -m unittest -v test_http`; it does not read or write the live ledger.
 
 ## Offline deadline validation (Phase 7)
 
@@ -145,7 +149,7 @@ After building the frontend, open a separate terminal at the repository root and
 
 ```powershell
 $env:BHOOMINTEL_DB = Join-Path ([System.IO.Path]::GetTempPath()) ("bhoomintel-smoke-" + [guid]::NewGuid() + ".sqlite3")
-.\.venv\Scripts\python.exe -m uvicorn predict_risk:app --host 127.0.0.1 --port 4192
+.\.venv\Scripts\python.exe -m uvicorn predict_risk:app --host 127.0.0.1 --port 4192 --no-proxy-headers
 ```
 
 Open [the isolated tracker](http://127.0.0.1:4192/?tracker=1). Confirm it starts empty. In this test-only ledger, create or import a project with a Survey target four days ago, a Declaration target two days ago, and a full handover target three days ahead. Use a report from three days ago with both milestones explicitly open and possession below the total. On Overview verify one entry in each category: Survey confirmed overdue, Declaration outcome unverified, and full handover due soon. Check that each entry shows its own deadline, the dated report and source, the distinct evidence gap for Declaration, and a next action.
