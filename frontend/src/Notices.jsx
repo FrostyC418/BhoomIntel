@@ -1,7 +1,7 @@
 ﻿import {useEffect,useState} from 'react'
 import {ExternalLink,RefreshCw} from 'lucide-react'
 import AlertSwitch from './AlertSwitch'
-import {compare,priority,alertReason} from './monitor'
+import {DeadlineQueue} from './Monitoring'
 
 const dateText=value=>new Date(value).toLocaleString('en-IN',{dateStyle:'medium',timeStyle:'short',timeZone:'Asia/Kolkata'})
 const advice={
@@ -42,7 +42,6 @@ export default function Notices({api,start,data,openTracker}){
   const byUrl=new Map(items.map(i=>[i.url,i]))
   const projects=data?.projects??[]
   const linked=new Map(projects.filter(x=>x.plan.notice).map(x=>[x.plan.notice,x.id]))
-  const alerts=projects.filter(x=>priority(x)<4).sort(compare)
   const signals=[...new Set(items.map(x=>x.signal))].sort()
   const groups={
     Latest:items.filter(i=>i.latest),
@@ -58,13 +57,11 @@ export default function Notices({api,start,data,openTracker}){
   }
   return <section className="notices">
     <div className="deskhead">
-      <div><small>PROJECT MONITORING</small><h2>{!data?'Connecting to tracker…':!projects.length?'No verified plans yet':alerts.length+' projects need attention'}</h2>
-        <p>{projects.length?projects.length+' tracked · '+projects.filter(x=>x.risk!=null).length+' handover forecasts':'Start from a notice below. Add the original handover deadline and a dated progress report to check the schedule.'}</p>
+      <div><h2>{!data?'Local tracker':!projects.length?'No tracked projects yet':projects.length+' tracked '+(projects.length===1?'project':'projects')}</h2>
+        {!projects.length&&<p>Start from a notice below. Add an original handover deadline and a dated progress report to check the schedule.</p>}
         <button onClick={()=>openTracker(null)}>Open tracker →</button><AlertSwitch projects={projects}/></div>
-      <div><small>HANDOVER MODEL</small><h2>{data?.model.status??'Unavailable'}</h2>
-        <p>{data?data.model.eligible+' documented outcomes with earlier reports.':'Waiting for records.'} Notice dates alone cannot establish a delay.</p></div>
     </div>
-    {alerts.slice(0,5).map(x=><button className="alertrow" key={x.id} onClick={()=>openTracker(x.id)}>{x.plan.name} · {alertReason(x)} →</button>)}
+    {data&&<DeadlineQueue projects={projects} openTracker={openTracker}/>}
     <div className="heading"><h2>Acquisition evidence · Kerala and Maharashtra</h2>
       <button disabled={state==='loading'} onClick={()=>{setState('loading');refresh(n=>n+1)}}><RefreshCw size={15}/> Refresh listings</button></div>
     <p>{sources.length} district sources · First pages checked every five minutes by the server. Archive coverage varies. Extensions refer to notices, not necessarily late handovers.</p>

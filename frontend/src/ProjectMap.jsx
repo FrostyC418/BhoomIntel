@@ -32,7 +32,7 @@ function Pins({projects,selected,focus,onSelect}) {
     const active=items.includes(selected)
     const position=map.unproject([x,y],zoom)
     const high=items.filter(i=>band(i)==='HIGH').length
-    const label=grouped ? count+' projects · '+high+' high risk' :
+    const label=grouped ? count+' projects'+(p.markerLabel?'':' · '+high+' high risk') :
       p.project_id+' · '+p.state+' · '+(p.markerLabel??(p.daysLeft<0?'Overdue':p.risk_score+'% delay risk'))
     const size=grouped?38:active?24:17
     return <Marker key={zoom+'-'+p.project_id+'-'+count} position={position} title={label}

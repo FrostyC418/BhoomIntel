@@ -3,8 +3,8 @@ import Extensions from './Extensions'
 import {Research,Experiment} from './Research'
 import StageHistory from './StageHistory'
 import Notices from './Notices'
-import {Forecast,Overview,StageFields,LocalMap} from './Monitoring'
-import {priority,compare,stages,status,alertReason,alertAction,reviewKey} from './monitor'
+import {DeadlineList,MilestoneStatus,ReportSource,TrackerSummary,StageFields,LocalMap} from './Monitoring'
+import {stages,handoverStatus,deadlineItems,compareDeadlines,reviewKey} from './monitor'
 import {useEffect,useState} from 'react'
 import {Route,Plus,Database,ChevronRight,Download} from 'lucide-react'
 import evidence from './evidence.json'
@@ -52,11 +52,6 @@ function exportData(rows){
   a.download='acquisition-history.json'
   a.click()
   setTimeout(()=>URL.revokeObjectURL(url),2000)
-}
-
-function ReportSource({evidence}){
-  if(!/^https?:\/\/\S+$/i.test(evidence))return evidence
-  return <a href={evidence} target="_blank" rel="noreferrer">{evidence}</a>
 }
 
 function PublicData({tab,start}){
@@ -138,12 +133,13 @@ export default function Ledger(){
     return ()=>{active=false;window.removeEventListener('focus',onFocus);clearTimeout(tick)}
   },[reload])
   const matching=(data?.projects??[]).filter(x=>[x.plan.reference,x.plan.name,x.plan.district,x.plan.state].join(' ').toLowerCase().includes(query.trim().toLowerCase()))
-    .sort(compare)
-  const rows=alerts?matching.filter(x=>priority(x)<4):matching
+    .sort((a,b)=>a.plan.deadline.localeCompare(b.plan.deadline)||a.plan.reference.localeCompare(b.plan.reference))
+  const active=matching.filter(x=>deadlineItems(x).length)
+  const rows=alerts?active:matching
   const selected=rows.find(x=>x.id===current)||rows[0]
-  const selectedAlert=selected && priority(selected)<4
-  const selectedKey=selectedAlert ? reviewKey(selected) : null
-  const reviewedCount=matching.filter(x=>priority(x)<4 && reviewed.has(reviewKey(x))).length
+  const selectedItems=selected ? deadlineItems(selected).sort(compareDeadlines) : []
+  const selectedKey=selectedItems.length ? reviewKey(selected) : null
+  const reviewedCount=active.filter(x=>reviewed.has(reviewKey(x))).length
 
   function toggleReview(){
     setReviewed(previous=>{
@@ -211,28 +207,27 @@ export default function Ledger(){
               const file=e.target.files[0];e.target.value=''
               if(file)try{await save('',JSON.parse(await file.text()))}catch{setMessage('Invalid JSON. Use an exported history file.')}
             }}/></label></div>
-          <Overview rows={matching} alerts={alerts} setAlerts={setAlerts} reviewedCount={reviewedCount}/>
-          <p>Alerts flag confirmed misses, deadlines due within 7 days, missing confirmation, and below-plan possession. Pace is measured at the report date, not a probability.</p>
+          <TrackerSummary rows={matching} alerts={alerts} setAlerts={setAlerts} reviewedCount={reviewedCount}/>
           <LocalMap rows={rows} selected={selected} onSelect={setCurrent}/>
           {!selected?<div className="empty">{!data?(offline?'No tracker data could be loaded. Reconnect to the local API to view projects.':'Loading local projects…'):alerts&&matching.length?'No active alerts.':query?'No matching project.':'No local records yet. Add a project or choose Track in Kerala acquisitions.'}</div>:
           <div className="split">
             <div className="list">{rows.map(x=><button key={x.id} aria-pressed={x.id===selected.id} onClick={()=>{setCurrent(x.id);if(innerWidth<760)document.querySelector('.record').scrollIntoView()}}>
-              <span>{x.plan.name}<small>{x.plan.district} · {status(x)}{priority(x)<4 && reviewed.has(reviewKey(x)) && ' · Reviewed'}{x.risk!=null && " · "+x.risk+"%"}</small></span><ChevronRight size={16}/></button>)}</div>
+              <span>{x.plan.name}<small>{x.plan.district} · Handover: {handoverStatus(x)}
+                {deadlineItems(x).length>0 && (reviewed.has(reviewKey(x))?' · Alerts reviewed':' · Deadline alerts')}</small></span><ChevronRight size={16}/></button>)}</div>
             <article className="record"><h2>{selected.plan.name}</h2>
               <p>{selected.plan.reference} · {selected.plan.district}, {selected.plan.state}</p>
-              <div className="tiles"><div>Status · {data.as_of}<strong>{status(selected)}</strong></div><div>Possession · {selected.observations.at(-1).observed}<strong>{selected.schedule.progress}%</strong></div></div>
-              <p>Plan: {selected.plan.start} to {selected.plan.deadline} · {selected.plan.area} ha · {selected.plan.source}</p>
+              <div className="tiles"><div>Full land handover · {data.as_of}<strong>{handoverStatus(selected)}</strong></div><div>Possession · {selected.observations.at(-1).observed}<strong>{selected.schedule.progress}%</strong></div></div>
+              <p>Plan: {selected.plan.start} to {selected.plan.deadline} · {selected.plan.area} ha · <ReportSource evidence={selected.plan.source}/></p>
               {selected.plan.notice&&<a href={selected.plan.notice} target="_blank" rel="noreferrer">Original district notice</a>}
-              {selectedAlert&&<section className="notice" aria-label="Alert review">
-                <strong>{alertReason(selected)}</strong>
-                <p>{alertAction(selected)}</p>
-                <p>Latest report ({selected.observations.at(-1).observed}): <ReportSource evidence={selected.observations.at(-1).evidence}/></p>
+              {selectedKey&&<section aria-label="Alert review">
+                <h2>Alert review</h2>
+                <DeadlineList items={selectedItems}/>
                 <button disabled={offline} aria-pressed={reviewed.has(selectedKey)} onClick={toggleReview}>
-                  {reviewed.has(selectedKey)?'Mark as unreviewed':'Mark alert reviewed'}
+                  {reviewed.has(selectedKey)?'Mark as unreviewed':'Mark project alerts reviewed'}
                 </button>
                 <small>Review is for this open tracker only. It does not resolve the alert or change the record.</small>
               </section>}
-              <Forecast entry={selected}/>
+              <MilestoneStatus milestones={selected.milestones}/>
               {selected.schedule.variance!=null?<p>Handover: {selected.observations.at(-1).completed} · {Math.abs(selected.schedule.variance)} days {selected.schedule.variance>0?'late':selected.schedule.variance<0?'early':'from target'}</p>:
               <>{selected.days_left>0&&selected.schedule.needed!=null&&<p>Plan at last report: {selected.schedule.expected}%. Required from that report: {selected.schedule.needed} ha/day.</p>}
               <button disabled={offline} className="primary" onClick={()=>start({update:true,id:selected.id,version:selected.observations.length,name:selected.plan.name,targets:selected.plan.targets,actual:selected.observations.at(-1).milestones})}>Add progress or handover</button></>}

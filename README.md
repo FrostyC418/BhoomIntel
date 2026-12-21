@@ -43,7 +43,17 @@ Choose Track on a public record or use Add project. Verify the total area **to a
 
 History is appended in acquisitions.sqlite3 (override BHOOMINTEL_DB). Export history as JSON before switching machines. Import accepts a JSON array of objects with plan and observations matching POST /api/acquisitions in the API docs. Duplicate references or bad records reject the batch. Export includes filtered records only; import does not preserve database IDs or upload timestamps. POST requests require X-BhoomIntel: local, a browser request guard, **not authentication**.
 
-The tracker checks deadlines against the current date in India. A past deadline with no later report requires verification, not an assumed miss. Pace uses the last report and a straight-line plan, not an ML probability. Alerts are in-app only (refresh on focus and every minute); they include deadlines within seven days. Compare states, districts and deadline quarters using known handover outcomes only. Mark an active alert reviewed in the tracker after checking its dated report. Review is browser-session state, not an audit entry or a resolution; a new report or a changed alert requires another review.
+### Deadline follow-up (Phase 8)
+
+The existing Overview counts and filters individual deadlines, not projects. Each row identifies a planned acquisition milestone or full land handover and shows its original deadline, the latest dated report and source (with any evidence gap), and one next action. **Review in tracker** opens that project’s alert review with the same evidence.
+
+- **Due soon:** Still open and due today or within the next seven calendar days, using the current date in India.
+- **Confirmed overdue:** A dated report records the specific target as still open after its deadline. A later completion is recorded as completed late, not still overdue.
+- **Needs verification:** The deadline has passed, but there is neither a verified completion date nor a report confirming the target was still open after the deadline. This is an unverified outcome, not a confirmed miss.
+
+Mark a project’s alerts reviewed after checking its reports. Review lasts for the open tracker, does not resolve an alert or edit the ledger, and resets when a new report or a changed alert arrives. In-app alerts refresh on focus and about every minute; desktop alerts remain opt-in on Overview. The tracker compares states, districts and deadline quarters using known handover outcomes, and possession pace compares the last report with a straight-line plan. Neither is a forecast.
+
+The tracker works without model validation. Remaining local-release work is access hardening, packaging and rerunning the clean-checkout checks on the eventual release revision; see the [release plan](PLAN.md#release-work-that-does-not-require-probabilities).
 
 A report source entered as a standalone HTTP or HTTPS URL is clickable in alert review and report history. Plain-text citations are preserved.
 
@@ -59,7 +69,7 @@ The ledger reports documented outcomes with an earlier observation, but does not
 
 ## Offline deadline validation (Phase 7)
 
-**Current step: cohort assembly, not model evaluation.** The first independent notice-first review has 4 eligible training groups (all late) and 0 eligible evaluation groups; the earlier ten-case readiness sample separately has 3 and 0. The cohorts are not pooled. A source-reviewed cohort must pass the evidence thresholds before a model is fitted or compared with the baseline. Track the remaining steps in [the Phase 7 checklist](PLAN.md#progress-checklist).
+**Paused, not complete.** The broader notice-first review produced only **1 of 30 required training groups** (late) and **0 of 10 required evaluation groups**. The district, ten-case and earlier COMPOSE reviews remain separate. No model was fitted and live probabilities stay disabled. Reopen Phase 7 only with a newly source-reviewed cohort for one target: verified original deadlines, dated observations available at the 30-day checkpoint, and verified outcomes for the same scope. It must meet the chronological and related-group rules and have at least 30 eligible training groups and 10 eligible untouched evaluation groups, with both labels on each side. Retain unresolved cases for coverage. This would justify offline evaluation, not deployment. See [the Phase 7 checklist](PLAN.md#progress-checklist).
 
 The target is late completion against the **original** deadline, inclusive: actual completion on or before it is on time; later completion or a dated report explicitly still open after it is late. A lapsed deadline with no later evidence is unresolved. Evaluate each milestone and full handover separately. The statutory declaration research pilot does not substitute for a ledger milestone or handover cohort.
 
@@ -138,7 +148,9 @@ $env:BHOOMINTEL_DB = Join-Path ([System.IO.Path]::GetTempPath()) ("bhoomintel-sm
 .\.venv\Scripts\python.exe -m uvicorn predict_risk:app --host 127.0.0.1 --port 4192
 ```
 
-Open [the isolated tracker](http://127.0.0.1:4192/?tracker=1). Confirm it starts empty. In this test-only ledger, import a history with a report dated before a past target; verify that duplicate import is rejected and the old report does not establish a miss. Review the alert, then append an open report dated after the target. Verify the confirmed overdue status, the reset review state, and that export retains both reports.
+Open [the isolated tracker](http://127.0.0.1:4192/?tracker=1). Confirm it starts empty. In this test-only ledger, create or import a project with a Survey target four days ago, a Declaration target two days ago, and a full handover target three days ahead. Use a report from three days ago with both milestones explicitly open and possession below the total. On Overview verify one entry in each category: Survey confirmed overdue, Declaration outcome unverified, and full handover due soon. Check that each entry shows its own deadline, the dated report and source, the distinct evidence gap for Declaration, and a next action.
+
+Use **Review in tracker** and mark the project’s alerts reviewed. Append a report dated today that confirms Declaration is still open. Verify the move to confirmed overdue, the reset review state, and that export retains both reports. If importing, verify duplicate import is rejected.
 
 Stop the API and use Reconnect to check the stale-data warning and disabled writes. Verify that the Evidence Lab still opens in the loaded tab. Restart with only the Uvicorn command so the temporary database path stays the same, then check that Reconnect clears the warning and Model checks explains why forecasts are unavailable. Stop the smoke API and close its terminal when done.
 

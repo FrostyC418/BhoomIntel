@@ -59,7 +59,9 @@
 .ledger .comparison button[aria-pressed=true],.ledger .tiles button[aria-pressed=true]{background:var(--green);color:white}
 .ledger .local-map small,.ledger td small{display:block;margin-top:5px;color:#486274}
 .ledger .local-map .geo{margin-top:14px;border-radius:8px;overflow:hidden}
-.ledger .UNSCORED{--tone:#7c599b}
+.ledger .DUE_SOON{--tone:#0c7868}
+.ledger .UNVERIFIED{--tone:#85518f}
+.ledger .OPEN{--tone:#526978}
 .ledger .notices article{background:white;border:1px solid var(--edge);border-radius:12px;margin:10px 0;padding:18px;display:flex;align-items:center;justify-content:space-between;gap:20px}
 .ledger .notices article button{flex:none}
 .ledger .notices article a{display:block;color:#163c54;text-decoration:none;overflow-wrap:anywhere;margin-top:5px}
@@ -70,7 +72,7 @@
 .ledger .notices small{color:#456273}
 .ledger .switches{flex-wrap:wrap}
 @media(max-width:680px){.ledger .notices article{align-items:start;flex-direction:column;gap:10px}}
-.ledger .deskhead{display:grid;grid-template-columns:1.4fr 1fr;background:#12334a;color:white;border-radius:16px;gap:25px;padding:26px;margin:24px 0 16px}
+.ledger .deskhead{background:#12334a;color:white;border-radius:16px;padding:26px;margin:24px 0 16px}
 .ledger .deskhead p{color:#d0e1ea;margin:6px 0 12px}
 .ledger .deskhead h2{margin:6px 0;color:white;font-size:23px}
 .ledger .deskhead button,.ledger .deskhead small{color:#81ebd4}
@@ -83,7 +85,17 @@
 .ledger .notices article summary{font-size:13px;margin-top:9px;cursor:pointer}
 .ledger .notices article details a{font-size:14px;font-weight:500;text-decoration:underline;padding:4px 0}
 .ledger .notices .extended{color:#9b4515;background:#fff0db;padding:3px 7px;border-radius:4px}
-.ledger .alertrow{padding:10px;background:#fff2dd;width:100%;margin:4px 0;border-radius:6px}
+.ledger .deadline-list{list-style:none;padding:0;margin:12px 0 18px;display:grid;gap:8px}
+.ledger .deadline-list li{margin:0;display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:16px;min-width:0;overflow-wrap:anywhere;background:white;border:1px solid var(--edge);border-radius:9px;padding:13px 16px;font-size:14px}
+.ledger .deadline-list b{display:block}
+.ledger .deadline-list p{margin:4px 0 0}
+.ledger .deadline-list button{margin-top:8px}
+.ledger .deadline-list .deadline-state{width:fit-content;border-radius:4px;padding:2px 7px;margin:0 0 5px;background:#e4f5f2;color:#076052;font-weight:650}
+.ledger .deadline-list .deadline-state[data-state=overdue]{background:#fff0db;color:#713812}
+.ledger .deadline-list .deadline-state[data-state=unverified]{background:#f0e9f6;color:#694174}
+.ledger .deadline-filters button[aria-pressed=true] strong{color:inherit}
+.ledger [aria-label="Alert review"] .deadline-list li{grid-template-columns:1fr}
+@media(max-width:760px){.ledger .deadline-list li{grid-template-columns:1fr;gap:8px}}
 @media(max-width:760px){.ledger .deskhead{grid-template-columns:1fr;padding:18px;gap:14px}.ledger .notices .tiles{grid-template-columns:1fr 1fr;gap:8px}.ledger .notices .doc-actions{display:flex;flex-wrap:wrap}.ledger .notices .tiles button{padding:10px}}
 .ledger .pdf-hints{background:#edf6f5;padding:14px;border-radius:9px;margin:12px 0}
 .ledger .pdf-hints p{margin:4px 0}

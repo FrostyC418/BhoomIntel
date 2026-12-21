@@ -1,19 +1,57 @@
-﻿export const stages = ['Notification','Survey','Objections','Declaration','Compensation']
+export const stages = ['Notification','Survey','Objections','Declaration','Compensation']
 export const status = x => x.current_status ?? x.schedule.status
-export const high = x => x.risk>=65 || x.milestones?.some(m=>m.prediction?.percent>=65)
-export function priority(x) {
-  if (x.observations.at(-1).completed) return 5
-  if (status(x)==='Overdue') return 0
-  if (soon(x)||['Verify handover','Due today'].includes(status(x)) ||
-      x.milestones?.some(m=>soon(m)||['Overdue','Due today','Verify completion'].includes(m.status))) return 1
-  if (high(x)) return 2
-  if (status(x)==='Behind pace') return 3
-  return 4
+export const deadlineLabels = {
+  soon: 'Due soon',
+  overdue: 'Confirmed overdue',
+  unverified: 'Needs verification',
 }
-export function compare(a,b) {
-  return priority(a)-priority(b) || (b.risk??-1)-(a.risk??-1) ||
-    a.plan.deadline.localeCompare(b.plan.deadline) || a.plan.reference.localeCompare(b.plan.reference)
+const deadlineOrder = ['overdue', 'soon', 'unverified']
+const byDate = (a,b) => a.deadline.localeCompare(b.deadline)
+
+export function deadlineState(target) {
+  if (target.completed) return null
+  if (target.status === 'Overdue') return 'overdue'
+  if (['Verify handover','Verify completion'].includes(target.status)) return 'unverified'
+  if (target.status === 'Due today' || (target.days_left > 0 && target.days_left <= 7)) return 'soon'
+  return null
 }
+
+export function deadlineStatus(target) {
+  const state = deadlineState(target)
+  if (state === 'soon') return target.days_left === 0 ? 'Due today' : 'Due in '+target.days_left+' days'
+  return state === 'unverified' ? 'Outcome unverified' : deadlineLabels[state] ?? target.status
+}
+
+function handover(x) {
+  return {name:'Full land handover',deadline:x.plan.deadline,completed:x.observations.at(-1).completed,
+    days_left:x.days_left,status:status(x)}
+}
+
+export const handoverStatus = x => deadlineStatus(handover(x))
+
+export function deadlineItems(project) {
+  const report = project.observations.at(-1)
+  return [handover(project), ...(project.milestones ?? [])].flatMap(target => {
+    const state = deadlineState(target)
+    return state ? [{...target,state,report,project}] : []
+  })
+}
+
+export const compareDeadlines = (a,b) => deadlineOrder.indexOf(a.state)-deadlineOrder.indexOf(b.state) || byDate(a,b)
+
+export function deadlineAction(item) {
+  const handover = item.name === 'Full land handover'
+  if (item.state === 'overdue') return handover
+    ? 'Confirm a recovery date for the outstanding parcels.'
+    : 'Ask the responsible office for a recovery date for '+item.name+'.'
+  if (item.state === 'unverified') return handover
+    ? 'Obtain a dated record confirming full possession or parcels still outstanding after the deadline.'
+    : 'Obtain a dated record confirming '+item.name+' completion or that it remained open after the deadline.'
+  return handover
+    ? 'Check remaining parcels with the responsible office before the handover deadline.'
+    : 'Confirm the scheduled '+item.name+' date with the responsible office.'
+}
+
 export function summarize(rows,kind) {
   const groups=new Map()
   for(const x of rows) {
@@ -24,52 +62,29 @@ export function summarize(rows,kind) {
     const g=groups.get(id)??{key,total:0,open:0,alerts:0,known:0,late:0}
     g.total++
     if(!last.completed)g.open++
-    if(priority(x)<4)g.alerts++
+    if(deadlineItems(x).length)g.alerts++
     if(last.completed||last.observed>x.plan.deadline){
       g.known++
       if(!last.completed||last.completed>x.plan.deadline)g.late++
     }
     groups.set(id,g)
   }
-  return [...groups.values()].sort((a,b)=>kind==='Quarter'?a.key.localeCompare(b.key):b.alerts-a.alerts||a.key.localeCompare(b.key))
+  return [...groups.values()].sort((a,b)=>kind==='Quarter'?a.key.localeCompare(b.key):a.key.localeCompare(b.key))
 }
 
-export const soon = x => x.days_left>0 && x.days_left<=7 && !x.completed
 export function mapPoints(rows){
+  const bands = {overdue:'OVERDUE',soon:'DUE_SOON',unverified:'UNVERIFIED'}
   return rows.filter(x=>!x.observations.at(-1).completed &&
     Number.isFinite(x.plan.latitude) && Number.isFinite(x.plan.longitude)).map(x=>({
     id:x.id,project_id:x.plan.reference,state:x.plan.state,
     latitude:x.plan.latitude,longitude:x.plan.longitude,
-    risk_level:status(x)==='Overdue'?'OVERDUE':x.risk==null?'UNSCORED':
-      x.risk>=65?'HIGH':x.risk>=35?'MODERATE':'LOW',
-    markerLabel:status(x)+(x.risk==null?' · No handover score':' · '+x.risk+'% handover risk')
+    risk_level:bands[deadlineState(handover(x))] ?? 'OPEN',
+    markerLabel:handoverStatus(x)
   }))
 }
 
-// A new report or a material change to any alert requires another review.
+// Countdown changes within Due soon do not reset review; new reports and status changes do.
 export function reviewKey(x) {
-  const last=x.observations.at(-1)
-  return JSON.stringify([x.plan.reference,last.observed,x.observations.length,
-    status(x),soon(x),x.risk??null,
-    x.milestones?.map(m=>[m.name,m.status,soon(m),m.prediction?.percent??null])??[]])
-}
-
-export function alertAction(x) {
-  if(status(x)==='Overdue')return 'Confirm outstanding parcels and record a recovery date.'
-  const stage=x.milestones?.find(m=>soon(m)||['Overdue','Due today','Verify completion'].includes(m.status))
-  if(stage)return 'Check the source for '+stage.name+' and record a dated progress report.'
-  if(soon(x)||['Verify handover','Due today'].includes(status(x)))return 'Confirm full possession against the original deadline and record the evidence.'
-  if(status(x)==='Behind pace')return 'Check which parcels remain and reconcile the latest possession report with the plan.'
-  return 'Review the dated report before deciding whether a follow-up is needed.'
-}
-
-export function alertReason(x){
-  if(status(x)==='Overdue')return 'Handover overdue'
-  const stage=x.milestones?.find(m=>soon(m)||['Overdue','Due today','Verify completion'].includes(m.status))
-  if(stage)return stage.name+' · '+(soon(stage)?'Due '+stage.deadline:stage.status)
-  if(soon(x))return 'Handover due '+x.plan.deadline
-  if(['Verify handover','Due today'].includes(status(x)))return status(x)
-  if(x.risk>=65)return x.risk+'% handover risk'
-  const flagged=x.milestones?.find(m=>m.prediction?.percent>=65)
-  return flagged?flagged.name+' · '+flagged.prediction.percent+'% risk':status(x)
+  return JSON.stringify([x.plan.reference,x.observations.at(-1).observed,x.observations.length,
+    deadlineItems(x).map(m=>[m.name,m.deadline,m.state,m.status])])
 }
