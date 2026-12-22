@@ -1,6 +1,14 @@
 ﻿# BhoomIntel
 
-Local acquisition monitor. Use only non-confidential project-level records. Default mode trusts local users; optional accounts are described below. No encryption at rest or tamper-proof audit guarantees. Keep both services on loopback. No government credentials are needed.
+BhoomIntel is a local dashboard for tracking land acquisition deadlines and reviewing the public evidence behind them.
+
+- **Deadline dashboard:** See what is due soon, what is confirmed overdue, and what still needs verification. Acquisition milestones and full land handover are tracked separately.
+- **Project ledger:** Import projects or add one from a public record, then log dated progress reports and export the history. Saving a report updates the dashboard and alerts.
+- **Public notice desk:** While the backend is running, it checks selected district websites about every five minutes. New notices appear for review; they do not automatically change project records.
+
+Built with React, Vite, FastAPI, and SQLite. No paid services or government credentials are needed. This is a local tracker, not a hosted service or a prediction tool: deadline probabilities are disabled because the research cohort did not meet the validation requirements.
+
+Use only non-confidential project-level records. Keep both services on loopback. Default mode trusts local users; optional accounts are described below. The ledger is not encrypted at rest, and its audit history is not tamper-proof.
 
 ## Run
 
@@ -132,6 +140,12 @@ The [evaluator input](history/phase7/cohort.json) pins every admitted notice, pr
 **Release decision:** Phase 7 remains open. Neither split meets the independent-group requirement, and the four training pairs are all late. No model was fitted, so there is no held-out baseline comparison, Brier score, calibration or useful lead-time estimate. Forecasts remain disabled. These files are offline statutory declaration research, not evidence of ledger milestone completion or full land handover.
 
 ## Verify
+
+### Local release verification
+
+The application source at commit `a805b01` was verified from a clean Windows checkout using Python 3.13, Node.js 24, and Edge. Dependency consistency, 28 backend tests, 20 frontend tests, lint, the production build, and the bundled source inventory check passed.
+
+Browser and API checks used temporary ledgers. They covered valid, invalid, and duplicate imports; deadline status updates and alert resets; stale data and reconnect; viewer/editor permissions and report attribution; and backup restoration. Forecasts stayed disabled. Live district refresh and four model-fitting tests were not run in that release check.
 
 ```powershell
 .\.venv\Scripts\python.exe -m unittest discover -v
